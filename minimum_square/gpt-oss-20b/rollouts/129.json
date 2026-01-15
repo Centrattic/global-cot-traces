@@ -1,0 +1,26 @@
+{
+  "cot_content": "The problem: Given x + y = 10, find minimum of x^2 + y^2. Classic optimization. By symmetry, the minimum occurs when x = y = 5. Then x^2 + y^2 = 25 + 25 = 50. So answer 50. But let's double-check: For x + y = c, the minimum of x^2 + y^2 occurs at x = y = c/2, giving x^2 + y^2 = 2*(c/2)^2 = c^2/2 = 100/2 = 50. Yes.\n\nThus answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "The problem: Given x + y = 10, find minimum of x^2 + y^2. Classic optimization. By symmetry, the minimum occurs when x = y = 5. Then x^2 + y^2 = 25 + 25 = 50. So answer 50. But let's double-check: For x + y = c, the minimum of x^2 + y^2 occurs at x = y = c/2, giving x^2 + y^2 = 2*(c/2)^2 = c^2/2 = 100/2 = 50. Yes.\n\nThus answer: 50."
+  ],
+  "seed": 129,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "The problem: Given x + y = 10,",
+    "find minimum of x^2 + y^2.",
+    "Classic optimization.",
+    "By symmetry, the minimum occurs when x = y = 5.",
+    "Then x^2 + y^2 = 25 + 25 = 50.",
+    "So answer 50.",
+    "But let's double-check:",
+    "For x + y = c, the minimum of x^2 + y^2 occurs at x = y = c/2, giving x^2 + y^2 = 2*(c/2)^2 = c^2/2 = 100/2 = 50.",
+    "Yes.",
+    "Thus answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

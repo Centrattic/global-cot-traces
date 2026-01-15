@@ -1,0 +1,29 @@
+{
+  "cot_content": "We need least pulls to rescue majority (3 out of 4). Constraints: Carl can't sit with snail. Sammy wants alone. So we can rescue Sammy alone first? Pull up bucket, take Sammy out. That's one pull. Left: Albert, Carl, Bobby. Need majority: 2 more. Need to avoid Carl with snail but snail already out. So can pull up both remaining together? That's second pull. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need least pulls to rescue majority (3 out of 4). Constraints: Carl can't sit with snail. Sammy wants alone. So we can rescue Sammy alone first? Pull up bucket, take Sammy out. That's one pull. Left: Albert, Carl, Bobby. Need majority: 2 more. Need to avoid Carl with snail but snail already out. So can pull up both remaining together? That's second pull. So answer 2."
+  ],
+  "seed": 33,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need least pulls to rescue majority",
+    "(3 out of 4).",
+    "Constraints: Carl can't sit with snail.",
+    "Sammy wants alone.",
+    "So we can rescue Sammy alone first?",
+    "Pull up bucket,",
+    "take Sammy out.",
+    "That's one pull.",
+    "Left: Albert, Carl, Bobby.",
+    "Need majority: 2 more.",
+    "Need to avoid Carl with snail but snail already out.",
+    "So can pull up both remaining together?",
+    "That's second pull.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

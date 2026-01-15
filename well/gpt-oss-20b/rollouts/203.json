@@ -1,0 +1,33 @@
+{
+  "cot_content": "We need interpret puzzle. Albert rescuing Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments in the well all to herself. Want least number of times Albert will have to pull up bucket to rescue majority of group. Majority of group = at least 2 of 3. So need rescue at least 2 of them. Constraints: can't put Carl with snail together. So can't have both in same bucket. Also Sammy wants a few moments alone: maybe she must be rescued alone first? So need at least two pulls: first pull for Sammy alone, second pull for Carl and Bobby together? But Carl and Bobby can share? Beetle and cricket fine. So answer likely 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret puzzle. Albert rescuing Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments in the well all to herself. Want least number of times Albert will have to pull up bucket to rescue majority of group. Majority of group = at least 2 of 3. So need rescue at least 2 of them. Constraints: can't put Carl with snail together. So can't have both in same bucket. Also Sammy wants a few moments alone: maybe she must be rescued alone first? So need at least two pulls: first pull for Sammy alone, second pull for Carl and Bobby together? But Carl and Bobby can share? Beetle and cricket fine. So answer likely 2."
+  ],
+  "seed": 203,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret puzzle.",
+    "Albert rescuing Carl (cricket),",
+    "Bobby (beetle), Sammy (snail).",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "Sammy wants a few moments in the well all to herself.",
+    "Want least number of times Albert will have to pull up bucket to rescue majority of group.",
+    "Majority of group = at least 2 of 3.",
+    "So need rescue at least 2 of them.",
+    "Constraints: can't put Carl with snail together.",
+    "So can't have both in same bucket.",
+    "Also Sammy wants a few moments alone:",
+    "maybe she must be rescued alone first?",
+    "So need at least two pulls:",
+    "first pull for Sammy alone,",
+    "second pull for Carl and Bobby together?",
+    "But Carl and Bobby can share?",
+    "Beetle and cricket fine.",
+    "So answer likely 2."
+  ],
+  "correctness": true
+}

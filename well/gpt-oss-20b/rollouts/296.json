@@ -1,0 +1,38 @@
+{
+  "cot_content": "We need interpret: Albert pulls up bucket to rescue majority of group. Group: Carl, Bobby, Sammy = 3. Majority >1.5 => at least 2. Constraints: Carl can't sit in a bucket with a snail (Sammy). So Carl and Sammy cannot be in same bucket. Sammy wants a few moments in the well all to herself -> she needs to be alone? Probably she wants to be alone in bucket? She wants a few moments alone before rescue. So we need minimal pulls to rescue at least 2 of them. Could rescue Bobby alone first? Pull up bucket with Bobby only => 1 pull. Then pull up again with Sammy alone? But Sammy wants alone anyway. That would be 2 pulls. Could we rescue Bobby and Sammy together? They can be together? No restriction between Bobby and Sammy. But Sammy wants alone moments, but maybe she can share? Likely she wants alone. So need separate for Sammy. So minimum 2 pulls.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: Albert pulls up bucket to rescue majority of group. Group: Carl, Bobby, Sammy = 3. Majority >1.5 => at least 2. Constraints: Carl can't sit in a bucket with a snail (Sammy). So Carl and Sammy cannot be in same bucket. Sammy wants a few moments in the well all to herself -> she needs to be alone? Probably she wants to be alone in bucket? She wants a few moments alone before rescue. So we need minimal pulls to rescue at least 2 of them. Could rescue Bobby alone first? Pull up bucket with Bobby only => 1 pull. Then pull up again with Sammy alone? But Sammy wants alone anyway. That would be 2 pulls. Could we rescue Bobby and Sammy together? They can be together? No restriction between Bobby and Sammy. But Sammy wants alone moments, but maybe she can share? Likely she wants alone. So need separate for Sammy. So minimum 2 pulls."
+  ],
+  "seed": 296,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "Albert pulls up bucket to rescue majority of group.",
+    "Group: Carl, Bobby, Sammy = 3.",
+    "Majority >1.5 => at least 2.",
+    "Constraints: Carl can't sit in a bucket with a snail (Sammy).",
+    "So Carl and Sammy cannot be in same bucket.",
+    "Sammy wants a few moments in the well all to herself -> she needs to be alone?",
+    "Probably she wants to be alone in bucket?",
+    "She wants a few moments alone before rescue.",
+    "So we need minimal pulls to rescue at least 2 of them.",
+    "Could rescue Bobby alone first?",
+    "Pull up bucket with Bobby only => 1 pull.",
+    "Then pull up again with Sammy alone?",
+    "But Sammy wants alone anyway.",
+    "That would be 2 pulls.",
+    "Could we rescue Bobby and Sammy together?",
+    "They can be together?",
+    "No restriction between Bobby and Sammy.",
+    "But Sammy wants alone moments,",
+    "but maybe she can share?",
+    "Likely she wants alone.",
+    "So need separate for Sammy.",
+    "So minimum 2 pulls."
+  ],
+  "correctness": true
+}

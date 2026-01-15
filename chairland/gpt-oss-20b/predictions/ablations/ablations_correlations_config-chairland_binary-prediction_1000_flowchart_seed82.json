@@ -1,0 +1,71 @@
+{
+  "timestamp": "2025-12-27T19:37:48.524899",
+  "flowchart_name": "config-chairland_binary-prediction_1000_flowchart",
+  "correlations": {
+    "current": {
+      "correlation": 0.5414557119283561,
+      "p_value": 1.0469347323638966e-16,
+      "n_points": 201,
+      "correlation_common": 0.5363646225754697,
+      "p_value_common": 2.708903053822887e-16,
+      "n_points_common": 200
+    },
+    "strict_substring": {
+      "correlation": 0.45431646560747285,
+      "p_value": 1.2497972931104603e-11,
+      "n_points": 201,
+      "correlation_common": 0.44658674582583935,
+      "p_value_common": 3.395016589353782e-11,
+      "n_points_common": 200
+    },
+    "unweighted": {
+      "correlation": 0.5387039346578271,
+      "p_value": 1.900623823637861e-16,
+      "n_points": 200,
+      "correlation_common": 0.5387039346578271,
+      "p_value_common": 1.900623823637861e-16,
+      "n_points_common": 200
+    },
+    "ignore_entropy": {
+      "correlation": 0.4787446290288231,
+      "p_value": 6.542994381528246e-13,
+      "n_points": 201,
+      "correlation_common": 0.4694380486278159,
+      "p_value_common": 2.3494143405764582e-12,
+      "n_points_common": 200
+    },
+    "no_balance": {
+      "correlation": 0.5311062795794153,
+      "p_value": 5.027882442570203e-16,
+      "n_points": 201,
+      "correlation_common": 0.5260165068170699,
+      "p_value_common": 1.2574141996790938e-15,
+      "n_points_common": 200
+    },
+    "no_sliding": {
+      "correlation": 0.5417601287627125,
+      "p_value": 1.1913268618867485e-16,
+      "n_points": 200,
+      "correlation_common": 0.5418410398531651,
+      "p_value_common": 1.176609051632112e-16,
+      "n_points_common": 200
+    },
+    "use_all_rollouts": {
+      "correlation": 0.5609396634591621,
+      "p_value": 4.693993937891808e-18,
+      "n_points": 201,
+      "correlation_common": 0.5542885210648356,
+      "p_value_common": 1.6692324542964677e-17,
+      "n_points_common": 200
+    }
+  },
+  "ablation_methods": [
+    "current",
+    "strict_substring",
+    "unweighted",
+    "ignore_entropy",
+    "no_balance",
+    "no_sliding",
+    "use_all_rollouts"
+  ]
+}

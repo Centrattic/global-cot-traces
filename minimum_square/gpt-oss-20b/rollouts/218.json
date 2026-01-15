@@ -1,0 +1,23 @@
+{
+  "cot_content": "We have sum fixed, want minimize sum of squares. For given sum S, minimize x^2+y^2 occurs when x=y=S/2. So x=y=5. Then x^2+y^2=25+25=50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We have sum fixed, want minimize sum of squares. For given sum S, minimize x^2+y^2 occurs when x=y=S/2. So x=y=5. Then x^2+y^2=25+25=50. So answer: 50."
+  ],
+  "seed": 218,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We have sum fixed,",
+    "want minimize sum of squares.",
+    "For given sum S,",
+    "minimize x^2+y^2 occurs when x=y=S/2.",
+    "So x=y=5.",
+    "Then x^2+y^2=25+25=50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

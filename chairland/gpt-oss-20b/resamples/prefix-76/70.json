@@ -1,0 +1,37 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair.Need to decide if chair needs shoes. Problem states \"In chairland, everything wears shoes.\" So chair must wear shoes. Mary has enough shoes for herself and stool. Stool no longer needs shoes, but that doesn't affect. She has enough for herself and stool. She needs extra for chair. Each item presumably 2 shoes. She needs 2 extra. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair.Need to decide if chair needs shoes.",
+    "Problem states \"In chairland, everything wears shoes.\" So chair must wear shoes.",
+    "Mary has enough shoes for herself and stool.",
+    "Stool no longer needs shoes, but that doesn't affect.",
+    "She has enough for herself and stool.",
+    "She needs extra for chair.",
+    "Each item presumably 2 shoes.",
+    "She needs 2 extra.",
+    "Output 2."
+  ],
+  "seed": 70,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-76",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair.",
+    "Need to decide if chair needs shoes.",
+    "Problem states \"In chairland,",
+    "everything wears shoes.\"",
+    "So chair must wear shoes.",
+    "Mary has enough shoes for herself and stool.",
+    "Stool no longer needs shoes,",
+    "but that doesn't affect.",
+    "She has enough for herself and stool.",
+    "She needs extra for chair.",
+    "Each item presumably 2 shoes.",
+    "She needs 2 extra.",
+    "Output 2."
+  ],
+  "correctness": false
+}

@@ -1,0 +1,39 @@
+{
+  "cot_content": "We need interpret: Albert has a bucket. He can pull up, maybe drop back? He rescues items. Conditions: Carl can't sit in a bucket with a snail => cannot be together. Sammy wants a few moments in the well all to herself => she wants to be alone? Probably she wants to be the only one in bucket? So we need rescue majority of group (which is 3). So need to rescue at least 2? Majority of 3 is 2. Need least pulls. We cannot have Carl and Sammy together. So we need to rescue two of them in same bucket. Options: rescue Carl and Bobby together (ok). Sammy separately. That's 2 pulls. Could we do in 1 pull? If we pull up with bucket empty and drop? No. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: Albert has a bucket. He can pull up, maybe drop back? He rescues items. Conditions: Carl can't sit in a bucket with a snail => cannot be together. Sammy wants a few moments in the well all to herself => she wants to be alone? Probably she wants to be the only one in bucket? So we need rescue majority of group (which is 3). So need to rescue at least 2? Majority of 3 is 2. Need least pulls. We cannot have Carl and Sammy together. So we need to rescue two of them in same bucket. Options: rescue Carl and Bobby together (ok). Sammy separately. That's 2 pulls. Could we do in 1 pull? If we pull up with bucket empty and drop? No. So answer 2."
+  ],
+  "seed": 108,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "Albert has a bucket.",
+    "He can pull up,",
+    "maybe drop back?",
+    "He rescues items.",
+    "Conditions: Carl can't sit in a bucket with a snail =>",
+    "cannot be together.",
+    "Sammy wants a few moments in the well all to herself =>",
+    "she wants to be alone?",
+    "Probably she wants to be the only one in bucket?",
+    "So we need rescue majority of group",
+    "(which is 3).",
+    "So need to rescue at least 2?",
+    "Majority of 3 is 2.",
+    "Need least pulls.",
+    "We cannot have Carl and Sammy together.",
+    "So we need to rescue two of them in same bucket.",
+    "Options: rescue Carl and Bobby together (ok).",
+    "Sammy separately.",
+    "That's 2 pulls.",
+    "Could we do in 1 pull?",
+    "If we pull up with bucket empty and drop?",
+    "No.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

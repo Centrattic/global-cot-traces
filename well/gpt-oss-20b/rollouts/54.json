@@ -1,0 +1,34 @@
+{
+  "cot_content": "We need interpret puzzle. Albert rescuing 4? Actually Carl, Bobby, Sammy. That's 3? Wait list: Albert is rescuing Carl the cricket, Bobby the beetle, and Sammy the snail from the bottom. So 3 animals. Conditions: Carl can't sit in a bucket with a snail. So Carl can't be in same bucket as Sammy. Sammy wants a few moments in the well all to herself -> she wants to be alone. So she must be rescued alone. So we need to rescue majority of group? Majority of group would be 2 of 3? So need to rescue majority. We need least number of times Albert pulls up bucket. Approach: First pull up with Sammy alone (1). Then pull up with Carl and Bobby together (2). So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret puzzle. Albert rescuing 4? Actually Carl, Bobby, Sammy. That's 3? Wait list: Albert is rescuing Carl the cricket, Bobby the beetle, and Sammy the snail from the bottom. So 3 animals. Conditions: Carl can't sit in a bucket with a snail. So Carl can't be in same bucket as Sammy. Sammy wants a few moments in the well all to herself -> she wants to be alone. So she must be rescued alone. So we need to rescue majority of group? Majority of group would be 2 of 3? So need to rescue majority. We need least number of times Albert pulls up bucket. Approach: First pull up with Sammy alone (1). Then pull up with Carl and Bobby together (2). So answer 2."
+  ],
+  "seed": 54,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret puzzle.",
+    "Albert rescuing 4?",
+    "Actually Carl, Bobby, Sammy.",
+    "That's 3?",
+    "Wait list: Albert is rescuing Carl the cricket,",
+    "Bobby the beetle,",
+    "and Sammy the snail from the bottom.",
+    "So 3 animals.",
+    "Conditions: Carl can't sit in a bucket with a snail.",
+    "So Carl can't be in same bucket as Sammy.",
+    "Sammy wants a few moments in the well all to herself -> she wants to be alone.",
+    "So she must be rescued alone.",
+    "So we need to rescue majority of group?",
+    "Majority of group would be 2 of 3?",
+    "So need to rescue majority.",
+    "We need least number of times Albert pulls up bucket.",
+    "Approach: First pull up with Sammy alone (1).",
+    "Then pull up with Carl and Bobby together (2).",
+    "So answer 2."
+  ],
+  "correctness": true
+}

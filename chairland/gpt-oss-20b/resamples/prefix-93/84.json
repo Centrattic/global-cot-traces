@@ -1,0 +1,27 @@
+{
+  "cot_content": "Mary and stool already have shoes, so extra for chair?We need determine 2 or 0. If Mary and stool no longer need shoes, then extra shoes for chair? If chair also no longer needs? unclear. Likely 0.",
+  "response_content": "0",
+  "sentences": [
+    "Mary and stool already have shoes, so extra for chair?We need determine 2 or 0.",
+    "If Mary and stool no longer need shoes, then extra shoes for chair?",
+    "If chair also no longer needs?",
+    "unclear.",
+    "Likely 0."
+  ],
+  "seed": 84,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-93",
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "so extra for chair?",
+    "We need determine 2 or 0.",
+    "If Mary and stool no longer need shoes,",
+    "then extra shoes for chair?",
+    "If chair also no longer needs?",
+    "unclear.",
+    "Likely 0."
+  ],
+  "correctness": true
+}

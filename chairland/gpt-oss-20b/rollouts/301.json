@@ -1,0 +1,37 @@
+{
+  "cot_content": "We need to parse: In chairland, everything wears shoes. Mary has enough shoes to dress up herself and her stool. So she has shoes sufficient for Mary and stool. How many extra shoes will she need to dress up her chair? She and stool no longer need shoes. So she has shoes for her and stool, but wants to dress chair. She currently has enough for Mary and stool, but not chair. How many extra shoes needed? Likely 2 shoes for chair. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to parse: In chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "So she has shoes sufficient for Mary and stool.",
+    "How many extra shoes will she need to dress up her chair?",
+    "She and stool no longer need shoes.",
+    "So she has shoes for her and stool, but wants to dress chair.",
+    "She currently has enough for Mary and stool, but not chair.",
+    "How many extra shoes needed?",
+    "Likely 2 shoes for chair.",
+    "Output 2."
+  ],
+  "seed": 301,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to parse:",
+    "In chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "So she has shoes sufficient for Mary and stool.",
+    "How many extra shoes will she need to dress up her chair?",
+    "She and stool no longer need shoes.",
+    "So she has shoes for her and stool,",
+    "but wants to dress chair.",
+    "She currently has enough for Mary and stool,",
+    "but not chair.",
+    "How many extra shoes needed?",
+    "Likely 2 shoes for chair.",
+    "Output 2."
+  ],
+  "correctness": false
+}

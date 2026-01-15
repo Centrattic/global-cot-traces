@@ -1,0 +1,26 @@
+{
+  "cot_content": "We are asked: Given x + y = 10, find minimum of x^2 + y^2. It's a standard problem: minimize sum of squares under sum constraint. Let x = t, y = 10 - t. Then f(t) = t^2 + (10 - t)^2 = t^2 + 100 - 20t + t^2 = 2t^2 - 20t + 100. Vertex at t = (20)/(4) = 5. So min f = 2*25 - 20*5 + 100 = 50 - 100 + 100 = 50. Alternatively, x=y=5 gives 5^2+5^2=50. So answer 50.",
+  "response_content": "50",
+  "sentences": [
+    "We are asked: Given x + y = 10, find minimum of x^2 + y^2. It's a standard problem: minimize sum of squares under sum constraint. Let x = t, y = 10 - t. Then f(t) = t^2 + (10 - t)^2 = t^2 + 100 - 20t + t^2 = 2t^2 - 20t + 100. Vertex at t = (20)/(4) = 5. So min f = 2*25 - 20*5 + 100 = 50 - 100 + 100 = 50. Alternatively, x=y=5 gives 5^2+5^2=50. So answer 50."
+  ],
+  "seed": 277,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We are asked:",
+    "Given x + y = 10, find minimum of x^2 + y^2.",
+    "It's a standard problem:",
+    "minimize sum of squares under sum constraint.",
+    "Let x = t, y = 10 - t.",
+    "Then f(t) = t^2 + (10 - t)^2 = t^2 + 100 - 20t + t^2 = 2t^2 - 20t + 100.",
+    "Vertex at t = (20)/(4) = 5.",
+    "So min f = 2*25 - 20*5 + 100 = 50 - 100 + 100 = 50.",
+    "Alternatively, x=y=5 gives 5^2+5^2=50.",
+    "So answer 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"0\", 9, \"4\"]"
+}

@@ -1,0 +1,23 @@
+{
+  "cot_content": "Mary and stool already have shoes, so extra needed for chair: 0.Need 0 or 2. She has enough shoes for herself and stool, so none needed for chair. answer 0.",
+  "response_content": "0",
+  "sentences": [
+    "Mary and stool already have shoes, so extra needed for chair: 0.Need 0 or 2.",
+    "She has enough shoes for herself and stool, so none needed for chair.",
+    "answer 0."
+  ],
+  "seed": 70,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-28",
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "so extra needed for chair: 0.",
+    "Need 0 or 2.",
+    "She has enough shoes for herself and stool,",
+    "so none needed for chair.",
+    "answer 0."
+  ],
+  "correctness": true
+}

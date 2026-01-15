@@ -1,0 +1,35 @@
+{
+  "cot_content": "We have scenario: In chairland, everything wears shoes. Mary has enough shoes to dress up herself and her stool.We need extra shoes for chair. She already used enough for herself and stool. In chairland everything wears shoes, so chair also needs shoes. She currently has enough for herself and stool, but not chair. How many extra shoes needed? Likely 2 shoes (one for each side). So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have scenario: In chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.We need extra shoes for chair.",
+    "She already used enough for herself and stool.",
+    "In chairland everything wears shoes, so chair also needs shoes.",
+    "She currently has enough for herself and stool, but not chair.",
+    "How many extra shoes needed?",
+    "Likely 2 shoes (one for each side).",
+    "So answer 2."
+  ],
+  "seed": 6,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-83",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have scenario:",
+    "In chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "We need extra shoes for chair.",
+    "She already used enough for herself and stool.",
+    "In chairland everything wears shoes,",
+    "so chair also needs shoes.",
+    "She currently has enough for herself and stool,",
+    "but not chair.",
+    "How many extra shoes needed?",
+    "Likely 2 shoes",
+    "(one for each side).",
+    "So answer 2."
+  ],
+  "correctness": false
+}

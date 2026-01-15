@@ -1,0 +1,62 @@
+{
+  "timestamp": "2025-12-29T19:00:24.215728",
+  "flowchart_name": "config-chairland_binary-prediction_1000_flowchart",
+  "correlations": {
+    "current": {
+      "correlation": 0.5910958183272188,
+      "p_value": 4.8390436744257974e-20,
+      "n_points": 198,
+      "correlation_common": 0.6022474153806785,
+      "p_value_common": 3.976167054440794e-21,
+      "n_points_common": 200
+    },
+    "strict_substring": {
+      "correlation": 0.5370305776745516,
+      "p_value": 2.911100350839666e-16,
+      "n_points": 199,
+      "correlation_common": 0.5437791866275602,
+      "p_value_common": 8.727217285679585e-17,
+      "n_points_common": 200
+    },
+    "unweighted": {
+      "correlation": 0.5823544001674779,
+      "p_value": 1.4955223137184007e-19,
+      "n_points": 200,
+      "correlation_common": 0.5823544001674779,
+      "p_value_common": 1.4955223137184007e-19,
+      "n_points_common": 200
+    },
+    "ignore_entropy": {
+      "correlation": 0.4611282729545835,
+      "p_value": 6.34944642620003e-12,
+      "n_points": 200,
+      "correlation_common": 0.46139896307746486,
+      "p_value_common": 6.1496941999441805e-12,
+      "n_points_common": 200
+    },
+    "no_sliding": {
+      "correlation": 0.4856977495242326,
+      "p_value": 4.678916945872858e-13,
+      "n_points": 197,
+      "correlation_common": 0.5046213547427653,
+      "p_value_common": 2.5588109975178527e-14,
+      "n_points_common": 200
+    },
+    "use_all_rollouts": {
+      "correlation": 0.5405827423016024,
+      "p_value": 1.197587601603631e-16,
+      "n_points": 201,
+      "correlation_common": 0.5329423398359975,
+      "p_value_common": 4.526906499536905e-16,
+      "n_points_common": 200
+    }
+  },
+  "ablation_methods": [
+    "current",
+    "strict_substring",
+    "unweighted",
+    "ignore_entropy",
+    "no_sliding",
+    "use_all_rollouts"
+  ]
+}

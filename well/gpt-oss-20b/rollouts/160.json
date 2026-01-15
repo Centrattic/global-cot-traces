@@ -1,0 +1,32 @@
+{
+  "cot_content": "We need interpret: majority of the group means at least 2 of 3? They are Carl, Bobby, Sammy. Need rescue majority. Constraints: Carl can't sit in a bucket with a snail (Sammy). So cannot rescue Carl and Sammy together. Sammy wants a few moments alone before? Means she wants to be alone? Probably she must be taken alone first. So steps: First pull up bucket with Sammy alone. Then pull up bucket with Carl and Bobby together? Carl can with Bobby. So total pulls 2. Could we do 1 pull? If we put all three but violates rule. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: majority of the group means at least 2 of 3? They are Carl, Bobby, Sammy. Need rescue majority. Constraints: Carl can't sit in a bucket with a snail (Sammy). So cannot rescue Carl and Sammy together. Sammy wants a few moments alone before? Means she wants to be alone? Probably she must be taken alone first. So steps: First pull up bucket with Sammy alone. Then pull up bucket with Carl and Bobby together? Carl can with Bobby. So total pulls 2. Could we do 1 pull? If we put all three but violates rule. So answer 2."
+  ],
+  "seed": 160,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "majority of the group means at least 2 of 3?",
+    "They are Carl,",
+    "Bobby, Sammy.",
+    "Need rescue majority.",
+    "Constraints: Carl can't sit in a bucket with a snail (Sammy).",
+    "So cannot rescue Carl and Sammy together.",
+    "Sammy wants a few moments alone before?",
+    "Means she wants to be alone?",
+    "Probably she must be taken alone first.",
+    "So steps: First pull up bucket with Sammy alone.",
+    "Then pull up bucket with Carl and Bobby together?",
+    "Carl can with Bobby.",
+    "So total pulls 2.",
+    "Could we do 1 pull?",
+    "If we put all three but violates rule.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

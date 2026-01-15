@@ -1,0 +1,40 @@
+{
+  "cot_content": "We have Mary and stool each had shoes. She now doesn't need shoes for them. She has enough shoes to dress herself and stool. Now we need extra shoes for chair. She has shoes for herself and stool, but those are no longer needed. So she has those shoes unused?We need decide 2 or 0. If she has enough shoes to dress herself and stool, that means she has 2 pairs? She has enough to cover herself and stool. Now need chair, so need extra shoes. She already has those shoes but no longer needed. So extra shoes needed is 0.",
+  "response_content": "0",
+  "sentences": [
+    "We have Mary and stool each had shoes.",
+    "She now doesn't need shoes for them.",
+    "She has enough shoes to dress herself and stool.",
+    "Now we need extra shoes for chair.",
+    "She has shoes for herself and stool, but those are no longer needed.",
+    "So she has those shoes unused?We need decide 2 or 0.",
+    "If she has enough shoes to dress herself and stool, that means she has 2 pairs?",
+    "She has enough to cover herself and stool.",
+    "Now need chair, so need extra shoes.",
+    "She already has those shoes but no longer needed.",
+    "So extra shoes needed is 0."
+  ],
+  "seed": 4,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-100",
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We have Mary and stool each had shoes.",
+    "She now doesn't need shoes for them.",
+    "She has enough shoes to dress herself and stool.",
+    "Now we need extra shoes for chair.",
+    "She has shoes for herself and stool,",
+    "but those are no longer needed.",
+    "So she has those shoes unused?",
+    "We need decide 2 or 0.",
+    "If she has enough shoes to dress herself and stool,",
+    "that means she has 2 pairs?",
+    "She has enough to cover herself and stool.",
+    "Now need chair,",
+    "so need extra shoes.",
+    "She already has those shoes but no longer needed.",
+    "So extra shoes needed is 0."
+  ],
+  "correctness": true
+}

@@ -1,0 +1,33 @@
+{
+  "cot_content": "We have 4 creatures: Albert? Actually Albert pulling bucket. Rescuing Carl, Bobby, Sammy. Constraints: Carl can't sit in bucket with snail (Sammy). So Carl cannot be with Sammy together. Sammy wants a few moments to herself meaning Sammy must go alone? Probably she must be rescued alone separate from others. So we need to bring them up, but can't have Carl with Sammy. So we can rescue Bobby with Carl together? That's fine. So we need to pull bucket twice: first pull up with Sammy alone, then pull up with Carl and Bobby together. That's two pulls. Majority of group? 3 rescued. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have 4 creatures: Albert? Actually Albert pulling bucket. Rescuing Carl, Bobby, Sammy. Constraints: Carl can't sit in bucket with snail (Sammy). So Carl cannot be with Sammy together. Sammy wants a few moments to herself meaning Sammy must go alone? Probably she must be rescued alone separate from others. So we need to bring them up, but can't have Carl with Sammy. So we can rescue Bobby with Carl together? That's fine. So we need to pull bucket twice: first pull up with Sammy alone, then pull up with Carl and Bobby together. That's two pulls. Majority of group? 3 rescued. So answer 2."
+  ],
+  "seed": 211,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have 4 creatures: Albert?",
+    "Actually Albert pulling bucket.",
+    "Rescuing Carl, Bobby, Sammy.",
+    "Constraints: Carl can't sit in bucket with snail (Sammy).",
+    "So Carl cannot be with Sammy together.",
+    "Sammy wants a few moments to herself meaning Sammy must go alone?",
+    "Probably she must be rescued alone separate from others.",
+    "So we need to bring them up,",
+    "but can't have Carl with Sammy.",
+    "So we can rescue Bobby with Carl together?",
+    "That's fine.",
+    "So we need to pull bucket twice:",
+    "first pull up with Sammy alone,",
+    "then pull up with Carl and Bobby together.",
+    "That's two pulls.",
+    "Majority of group?",
+    "3 rescued.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

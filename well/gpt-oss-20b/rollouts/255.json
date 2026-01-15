@@ -1,0 +1,40 @@
+{
+  "cot_content": "We have 4 creatures: Albert (human?), Carl (cricket), Bobby (beetle), Sammy (snail). Conditions: Carl can't sit in a bucket with a snail (so cannot be in same bucket pull as Sammy). Sammy wants a few moments in the well all to herself (so Sammy must be rescued alone? Or alone in bucket? She wants some time alone, so she can't be with others in the bucket? Likely she must be pulled alone. We want majority of group rescued: majority of 4 is 3. So need at least 3 rescued. Pull up bucket multiple times. Each pull can carry some subset? Likely bucket can hold multiple? But constraints. Need least pulls. If we can do 2 pulls: e.g., Pull 1: Sammy alone. Pull 2: Carl, Bobby together (since snail not present). That's 3 rescued. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have 4 creatures: Albert (human?), Carl (cricket), Bobby (beetle), Sammy (snail). Conditions: Carl can't sit in a bucket with a snail (so cannot be in same bucket pull as Sammy). Sammy wants a few moments in the well all to herself (so Sammy must be rescued alone? Or alone in bucket? She wants some time alone, so she can't be with others in the bucket? Likely she must be pulled alone. We want majority of group rescued: majority of 4 is 3. So need at least 3 rescued. Pull up bucket multiple times. Each pull can carry some subset? Likely bucket can hold multiple? But constraints. Need least pulls. If we can do 2 pulls: e.g., Pull 1: Sammy alone. Pull 2: Carl, Bobby together (since snail not present). That's 3 rescued. So answer 2."
+  ],
+  "seed": 255,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have 4 creatures:",
+    "Albert (human?)",
+    ", Carl (cricket), Bobby (beetle),",
+    "Sammy (snail).",
+    "Conditions: Carl can't sit in a bucket with a snail",
+    "(so cannot be in same bucket pull as Sammy).",
+    "Sammy wants a few moments in the well all to herself (so Sammy must be rescued alone?",
+    "Or alone in bucket?",
+    "She wants some time alone,",
+    "so she can't be with others in the bucket?",
+    "Likely she must be pulled alone.",
+    "We want majority of group rescued:",
+    "majority of 4 is 3.",
+    "So need at least 3 rescued.",
+    "Pull up bucket multiple times.",
+    "Each pull can carry some subset?",
+    "Likely bucket can hold multiple?",
+    "But constraints.",
+    "Need least pulls.",
+    "If we can do 2 pulls:",
+    "e.g., Pull 1: Sammy alone.",
+    "Pull 2: Carl, Bobby together",
+    "(since snail not present).",
+    "That's 3 rescued.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

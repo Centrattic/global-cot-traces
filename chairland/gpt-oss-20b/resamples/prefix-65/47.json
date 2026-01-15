@@ -1,0 +1,36 @@
+{
+  "cot_content": "Problem: Mary has enough shoes to dress up herself and her stool. Now she wants to dress up her chair. She and stool no longer need shoes. How many extra shoes will she need? So currently she has enough for both her and stool. Now she doesn't need them,We need answer 2 or 0. She currently has shoes for herself and stool. She doesn't need them now. To dress chair, need 2 shoes. So extra needed 2.",
+  "response_content": "2",
+  "sentences": [
+    "Problem: Mary has enough shoes to dress up herself and her stool.",
+    "Now she wants to dress up her chair.",
+    "She and stool no longer need shoes.",
+    "How many extra shoes will she need?",
+    "So currently she has enough for both her and stool.",
+    "Now she doesn't need them,We need answer 2 or 0.",
+    "She currently has shoes for herself and stool.",
+    "She doesn't need them now.",
+    "To dress chair, need 2 shoes.",
+    "So extra needed 2."
+  ],
+  "seed": 47,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-65",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Problem: Mary has enough shoes to dress up herself and her stool.",
+    "Now she wants to dress up her chair.",
+    "She and stool no longer need shoes.",
+    "How many extra shoes will she need?",
+    "So currently she has enough for both her and stool.",
+    "Now she doesn't need them,",
+    "We need answer 2 or 0.",
+    "She currently has shoes for herself and stool.",
+    "She doesn't need them now.",
+    "To dress chair,",
+    "need 2 shoes.",
+    "So extra needed 2."
+  ],
+  "correctness": false
+}

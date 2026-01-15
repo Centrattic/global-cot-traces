@@ -1,0 +1,41 @@
+{
+  "cot_content": "We have scenario: In chairland, everything wears shoes. Mary has enough shoes to dress up herself and her stool.She can dress up herself and stool. Chairs need shoes too. She has enough for herself and stool. How many extra shoes for chair? If she only has enough for herself and stool, she needs extra for chair. But maybe she has enough for both? The question: She has enough shoes to dress up herself and her stool. That implies she has enough for both. So extra for chair? She needs 2 more shoes. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have scenario: In chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.She can dress up herself and stool.",
+    "Chairs need shoes too.",
+    "She has enough for herself and stool.",
+    "How many extra shoes for chair?",
+    "If she only has enough for herself and stool, she needs extra for chair.",
+    "But maybe she has enough for both?",
+    "The question: She has enough shoes to dress up herself and her stool.",
+    "That implies she has enough for both.",
+    "So extra for chair?",
+    "She needs 2 more shoes.",
+    "So answer 2."
+  ],
+  "seed": 87,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-83",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have scenario:",
+    "In chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "She can dress up herself and stool.",
+    "Chairs need shoes too.",
+    "She has enough for herself and stool.",
+    "How many extra shoes for chair?",
+    "If she only has enough for herself and stool,",
+    "she needs extra for chair.",
+    "But maybe she has enough for both?",
+    "The question: She has enough shoes to dress up herself and her stool.",
+    "That implies she has enough for both.",
+    "So extra for chair?",
+    "She needs 2 more shoes.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

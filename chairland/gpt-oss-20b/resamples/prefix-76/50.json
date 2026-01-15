@@ -1,0 +1,41 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair.We need to decide between 2 or 0. Mary and stool don't need shoes. Chair needs shoes? In chairland everything wears shoes. So chair needs shoes. Mary has shoes enough to dress herself and stool. She has enough for herself and stool, but not chair. So she needs extra shoes for chair. How many? A chair presumably needs two shoes? Probably 2. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair.We need to decide between 2 or 0.",
+    "Mary and stool don't need shoes.",
+    "Chair needs shoes?",
+    "In chairland everything wears shoes.",
+    "So chair needs shoes.",
+    "Mary has shoes enough to dress herself and stool.",
+    "She has enough for herself and stool, but not chair.",
+    "So she needs extra shoes for chair.",
+    "How many?",
+    "A chair presumably needs two shoes?",
+    "Probably 2.",
+    "Output 2."
+  ],
+  "seed": 50,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-76",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair.",
+    "We need to decide between 2 or 0.",
+    "Mary and stool don't need shoes.",
+    "Chair needs shoes?",
+    "In chairland everything wears shoes.",
+    "So chair needs shoes.",
+    "Mary has shoes enough to dress herself and stool.",
+    "She has enough for herself and stool,",
+    "but not chair.",
+    "So she needs extra shoes for chair.",
+    "How many?",
+    "A chair presumably needs two shoes?",
+    "Probably 2.",
+    "Output 2."
+  ],
+  "correctness": false
+}

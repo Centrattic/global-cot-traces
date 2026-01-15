@@ -1,0 +1,28 @@
+{
+  "cot_content": "Mary and stool already have shoes; need for chair? In chairland everything wears shoes,We need answer 2 or 0. If chair needs shoes? She and stool no longer need shoes. So chair needs? Likely 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool already have shoes; need for chair?",
+    "In chairland everything wears shoes,We need answer 2 or 0.",
+    "If chair needs shoes?",
+    "She and stool no longer need shoes.",
+    "So chair needs?",
+    "Likely 2."
+  ],
+  "seed": 22,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-14",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes;",
+    "need for chair?",
+    "In chairland everything wears shoes,",
+    "We need answer 2 or 0.",
+    "If chair needs shoes?",
+    "She and stool no longer need shoes.",
+    "So chair needs?",
+    "Likely 2."
+  ],
+  "correctness": false
+}

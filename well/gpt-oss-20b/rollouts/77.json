@@ -1,0 +1,41 @@
+{
+  "cot_content": "We interpret: group: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail => can't be with Sammy in same bucket. Sammy wants a few moments in the well all to herself => she cannot be with others? Actually wants moments alone, so must be rescued alone. So we need to rescue majority of group (at least 2). We can bring bucket up multiple times. We can bring one person at a time? Or multiple? We need minimal pulls. First pull: we can bring Sammy alone (since she wants alone). That's 1 pull. Now remaining: Carl and Bobby. They can share bucket together? No restrictions. So bring them together in second pull. So total pulls 2. If we tried 1 pull, can't bring all 3 because Carl can't with Sammy. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We interpret: group: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail => can't be with Sammy in same bucket. Sammy wants a few moments in the well all to herself => she cannot be with others? Actually wants moments alone, so must be rescued alone. So we need to rescue majority of group (at least 2). We can bring bucket up multiple times. We can bring one person at a time? Or multiple? We need minimal pulls. First pull: we can bring Sammy alone (since she wants alone). That's 1 pull. Now remaining: Carl and Bobby. They can share bucket together? No restrictions. So bring them together in second pull. So total pulls 2. If we tried 1 pull, can't bring all 3 because Carl can't with Sammy. So answer 2."
+  ],
+  "seed": 77,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We interpret: group:",
+    "Carl (cricket), Bobby (beetle),",
+    "Sammy (snail).",
+    "Constraints: Carl can't sit in a bucket with a snail =>",
+    "can't be with Sammy in same bucket.",
+    "Sammy wants a few moments in the well all to herself =>",
+    "she cannot be with others?",
+    "Actually wants moments alone,",
+    "so must be rescued alone.",
+    "So we need to rescue majority of group",
+    "(at least 2).",
+    "We can bring bucket up multiple times.",
+    "We can bring one person at a time?",
+    "Or multiple?",
+    "We need minimal pulls.",
+    "First pull: we can bring Sammy alone",
+    "(since she wants alone).",
+    "That's 1 pull.",
+    "Now remaining: Carl and Bobby.",
+    "They can share bucket together?",
+    "No restrictions.",
+    "So bring them together in second pull.",
+    "So total pulls 2.",
+    "If we tried 1 pull,",
+    "can't bring all 3 because Carl can't with Sammy.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

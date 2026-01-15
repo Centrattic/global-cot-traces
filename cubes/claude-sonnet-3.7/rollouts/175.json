@@ -1,0 +1,18 @@
+{
+  "cot_content": "Let's use the identity for $a^3 + b^3$. We have:\n\n$a^3 + b^3 = (a + b)",
+  "response_content": "",
+  "sentences": [
+    "Let's use the identity for $a^3 + b^3$. We have:\n\n$a^3 + b^3 = (a + b)"
+  ],
+  "seed": 175,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "Let's use the identity for $a^3 + b^3$.",
+    "We have: $a^3 + b^3 = (a + b)"
+  ],
+  "correctness": false,
+  "multi_algorithm": "None"
+}

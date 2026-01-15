@@ -1,0 +1,25 @@
+{
+  "cot_content": "We need to determine whether the series sum_{n=1}^\\infty n^2/(n^3+1) converges. For large n, n^2/(n^3+1) ~ n^2/n^3 = 1/n. So behaves like harmonic series diverges. But more precisely, as n large, 1/(n+1/n^2)? Wait compute: n^2/(n^3+1) = 1/(n + 1/n^2). For large n, approximately 1/n. So the series diverges like harmonic series. So answer 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to determine whether the series sum_{n=1}^\\infty n^2/(n^3+1) converges. For large n, n^2/(n^3+1) ~ n^2/n^3 = 1/n. So behaves like harmonic series diverges. But more precisely, as n large, 1/(n+1/n^2)? Wait compute: n^2/(n^3+1) = 1/(n + 1/n^2). For large n, approximately 1/n. So the series diverges like harmonic series. So answer 0."
+  ],
+  "seed": 50,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to determine whether the series sum_{n=1}^\\infty n^2/(n^3+1) converges.",
+    "For large n, n^2/(n^3+1) ~ n^2/n^3 = 1/n.",
+    "So behaves like harmonic series diverges.",
+    "But more precisely,",
+    "as n large, 1/(n+1/n^2)?",
+    "Wait compute: n^2/(n^3+1) = 1/(n + 1/n^2).",
+    "For large n, approximately 1/n.",
+    "So the series diverges like harmonic series.",
+    "So answer 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\", 6, \"D\", 8, \"B\"]"
+}

@@ -1,0 +1,33 @@
+{
+  "cot_content": "We need to determine convergence of sum from n=1 to infinity of n^2/(n^3+1). The general term behaves like n^2 / n^3 = 1/n for large n. So series behaves like harmonic series, diverges. But check more precisely: n^2/(n^3+1) ~ 1/n for large n, so diverges. So answer 0.\n\nBut we want only one number: 1 if yes (converges), 0 if no. So 0.\n\nCheck if any subtlety: maybe compare to 1/n? For n large, n^2/(n^3+1) > n^2/(n^3 + n^3) = n^2/(2n^3)=1/(2n). So term >= 1/(2n). So diverges by comparison. So indeed diverges. So result 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to determine convergence of sum from n=1 to infinity of n^2/(n^3+1). The general term behaves like n^2 / n^3 = 1/n for large n. So series behaves like harmonic series, diverges. But check more precisely: n^2/(n^3+1) ~ 1/n for large n, so diverges. So answer 0.\n\nBut we want only one number: 1 if yes (converges), 0 if no. So 0.\n\nCheck if any subtlety: maybe compare to 1/n? For n large, n^2/(n^3+1) > n^2/(n^3 + n^3) = n^2/(2n^3)=1/(2n). So term >= 1/(2n). So diverges by comparison. So indeed diverges. So result 0."
+  ],
+  "seed": 142,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to determine convergence of sum from n=1 to infinity of n^2/(n^3+1).",
+    "The general term behaves like n^2 / n^3 = 1/n for large n.",
+    "So series behaves like harmonic series, diverges.",
+    "But check more precisely:",
+    "n^2/(n^3+1) ~ 1/n for large n, so diverges.",
+    "So answer 0.",
+    "But we want only one number:",
+    "1 if yes (converges),",
+    "0 if no.",
+    "So 0.",
+    "Check if any subtlety:",
+    "maybe compare to 1/n?",
+    "For n large, n^2/(n^3+1) > n^2/(n^3 + n^3) = n^2/(2n^3)=1/(2n).",
+    "So term >= 1/(2n).",
+    "So diverges by comparison.",
+    "So indeed diverges.",
+    "So result 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\", 5, \"D\"]"
+}

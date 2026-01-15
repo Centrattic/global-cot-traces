@@ -1,0 +1,26 @@
+{
+  "cot_content": "Mary and stool already have shoes? She has enough to dress herself and stool. After they don't need shoes, she needs shoes for chair. If chair needs shoes, she has currently none left? Probably 2 shoes.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool already have shoes?",
+    "She has enough to dress herself and stool.",
+    "After they don't need shoes, she needs shoes for chair.",
+    "If chair needs shoes, she has currently none left?",
+    "Probably 2 shoes."
+  ],
+  "seed": 968,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes?",
+    "She has enough to dress herself and stool.",
+    "After they don't need shoes,",
+    "she needs shoes for chair.",
+    "If chair needs shoes,",
+    "she has currently none left?",
+    "Probably 2 shoes."
+  ],
+  "correctness": false
+}

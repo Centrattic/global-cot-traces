@@ -1,0 +1,37 @@
+{
+  "cot_content": "We need to interpret problem: Albert rescuing Carl (cricket), Bobby (beetle), Sammy (snail). Conditions: Carl can't sit in a bucket with a snail (so cannot be in same bucket as Sammy). Sammy wants a few moments in the well all to herself (so wants to be alone). Need least number of bucket pulls to rescue majority of group. Majority of 3 is 2. So need to rescue at least 2. We can pick which two. Constraints: can't have Carl and Sammy together, so cannot rescue both together. So we can rescue Carl and Bobby together. That requires pulling bucket once containing both. That rescues 2, majority. Is there any constraint about Sammy alone? She wants moments alone, so we could rescue her later alone. But we only need majority, so one pull suffices. So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We need to interpret problem: Albert rescuing Carl (cricket), Bobby (beetle), Sammy (snail). Conditions: Carl can't sit in a bucket with a snail (so cannot be in same bucket as Sammy). Sammy wants a few moments in the well all to herself (so wants to be alone). Need least number of bucket pulls to rescue majority of group. Majority of 3 is 2. So need to rescue at least 2. We can pick which two. Constraints: can't have Carl and Sammy together, so cannot rescue both together. So we can rescue Carl and Bobby together. That requires pulling bucket once containing both. That rescues 2, majority. Is there any constraint about Sammy alone? She wants moments alone, so we could rescue her later alone. But we only need majority, so one pull suffices. So answer 1."
+  ],
+  "seed": 135,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We need to interpret problem:",
+    "Albert rescuing Carl (cricket),",
+    "Bobby (beetle), Sammy (snail).",
+    "Conditions: Carl can't sit in a bucket with a snail",
+    "(so cannot be in same bucket as Sammy).",
+    "Sammy wants a few moments in the well all to herself",
+    "(so wants to be alone).",
+    "Need least number of bucket pulls to rescue majority of group.",
+    "Majority of 3 is 2.",
+    "So need to rescue at least 2.",
+    "We can pick which two.",
+    "Constraints: can't have Carl and Sammy together,",
+    "so cannot rescue both together.",
+    "So we can rescue Carl and Bobby together.",
+    "That requires pulling bucket once containing both.",
+    "That rescues 2, majority.",
+    "Is there any constraint about Sammy alone?",
+    "She wants moments alone,",
+    "so we could rescue her later alone.",
+    "But we only need majority,",
+    "so one pull suffices.",
+    "So answer 1."
+  ],
+  "correctness": false
+}

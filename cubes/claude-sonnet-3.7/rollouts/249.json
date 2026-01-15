@@ -1,0 +1,20 @@
+{
+  "cot_content": "We need to find $a^3 + b^3$.\n\nWe know that $a + b = 7$ and $ab = 10$.\n\nLet's use the identity $a^3 + b^3 = (a + b)^3 - 3ab(a + b)$.\n\nWe have $",
+  "response_content": "",
+  "sentences": [
+    "We need to find $a^3 + b^3$.\n\nWe know that $a + b = 7$ and $ab = 10$.\n\nLet's use the identity $a^3 + b^3 = (a + b)^3 - 3ab(a + b)$.\n\nWe have $"
+  ],
+  "seed": 249,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "We need to find $a^3 + b^3$.",
+    "We know that $a + b = 7$ and $ab = 10$.",
+    "Let's use the identity $a^3 + b^3 = (a + b)^3 - 3ab(a + b)$.",
+    "We have $"
+  ],
+  "correctness": false,
+  "multi_algorithm": "None"
+}

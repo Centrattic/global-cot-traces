@@ -1,0 +1,41 @@
+{
+  "cot_content": "We need to interpret. Chairland, everything wears shoes. Mary has enough shoes to dress up herself and her stool. How many extra shoes will she need to dress up her chair? She and the stool no longer need shoes. So initially Mary and stool had shoes. So she had enough shoes to dress herself and stool. Now they no longer need shoes, only chair. So how many extra shoes needed? We need determine if chair needs 2 shoes? Chair has 2 legs? Probably 2 shoes. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to interpret.",
+    "Chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "How many extra shoes will she need to dress up her chair?",
+    "She and the stool no longer need shoes.",
+    "So initially Mary and stool had shoes.",
+    "So she had enough shoes to dress herself and stool.",
+    "Now they no longer need shoes, only chair.",
+    "So how many extra shoes needed?",
+    "We need determine if chair needs 2 shoes?",
+    "Chair has 2 legs?",
+    "Probably 2 shoes.",
+    "So answer 2."
+  ],
+  "seed": 163,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to interpret.",
+    "Chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "How many extra shoes will she need to dress up her chair?",
+    "She and the stool no longer need shoes.",
+    "So initially Mary and stool had shoes.",
+    "So she had enough shoes to dress herself and stool.",
+    "Now they no longer need shoes,",
+    "only chair.",
+    "So how many extra shoes needed?",
+    "We need determine if chair needs 2 shoes?",
+    "Chair has 2 legs?",
+    "Probably 2 shoes.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

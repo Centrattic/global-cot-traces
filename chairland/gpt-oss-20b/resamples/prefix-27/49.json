@@ -1,0 +1,27 @@
+{
+  "cot_content": "Mary and stool have shoes but no longer need them.We need determine extra shoes to dress chair. She has enough shoes for herself and stool but they no longer need shoes. So she has shoes but doesn't need for them. Need shoes for chair. Each person needs 2 shoes? So extra: 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool have shoes but no longer need them.We need determine extra shoes to dress chair.",
+    "She has enough shoes for herself and stool but they no longer need shoes.",
+    "So she has shoes but doesn't need for them.",
+    "Need shoes for chair.",
+    "Each person needs 2 shoes?",
+    "So extra: 2."
+  ],
+  "seed": 49,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-27",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool have shoes but no longer need them.",
+    "We need determine extra shoes to dress chair.",
+    "She has enough shoes for herself and stool but they no longer need shoes.",
+    "So she has shoes but doesn't need for them.",
+    "Need shoes for chair.",
+    "Each person needs 2 shoes?",
+    "So extra: 2."
+  ],
+  "correctness": false
+}

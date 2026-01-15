@@ -1,0 +1,34 @@
+{
+  "cot_content": "Mary and stool already have shoes; they no longer need shoes,We need decide extra shoes needed to dress up chair. They already have shoes? In chairland everything wears shoes. Mary and stool no longer need shoes. So chair still needs shoes? They have enough shoes to dress up herself and her stool. That uses some shoes. Extra shoes needed for chair? Probably 0.",
+  "response_content": "0",
+  "sentences": [
+    "Mary and stool already have shoes; they no longer need shoes,We need decide extra shoes needed to dress up chair.",
+    "They already have shoes?",
+    "In chairland everything wears shoes.",
+    "Mary and stool no longer need shoes.",
+    "So chair still needs shoes?",
+    "They have enough shoes to dress up herself and her stool.",
+    "That uses some shoes.",
+    "Extra shoes needed for chair?",
+    "Probably 0."
+  ],
+  "seed": 15,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-58",
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes;",
+    "they no longer need shoes,",
+    "We need decide extra shoes needed to dress up chair.",
+    "They already have shoes?",
+    "In chairland everything wears shoes.",
+    "Mary and stool no longer need shoes.",
+    "So chair still needs shoes?",
+    "They have enough shoes to dress up herself and her stool.",
+    "That uses some shoes.",
+    "Extra shoes needed for chair?",
+    "Probably 0."
+  ],
+  "correctness": true
+}

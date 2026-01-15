@@ -1,0 +1,38 @@
+{
+  "cot_content": "We need to interpret: group: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail. So Carl and Sammy cannot be together. Sammy wants a few moments in the well all to herself – meaning she needs a moment alone? Maybe she wants to be alone in the bucket? So we need to rescue majority of group: majority of 3 is 2? So rescue at least 2 individuals. We can do in 1 pull up if we can bring two together respecting constraints. But Carl cannot be with Sammy, but Carl and Bobby can, Bobby and Sammy can? No restriction between beetle and snail. So we can pick Carl+Bobby in bucket one go. That rescues 2. So 1. However Sammy wants moments all to herself: she might need to be alone pulled up? But majority is 2, we can rescue 2 quickly. So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We need to interpret: group: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail. So Carl and Sammy cannot be together. Sammy wants a few moments in the well all to herself – meaning she needs a moment alone? Maybe she wants to be alone in the bucket? So we need to rescue majority of group: majority of 3 is 2? So rescue at least 2 individuals. We can do in 1 pull up if we can bring two together respecting constraints. But Carl cannot be with Sammy, but Carl and Bobby can, Bobby and Sammy can? No restriction between beetle and snail. So we can pick Carl+Bobby in bucket one go. That rescues 2. So 1. However Sammy wants moments all to herself: she might need to be alone pulled up? But majority is 2, we can rescue 2 quickly. So answer 1."
+  ],
+  "seed": 292,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We need to interpret:",
+    "group: Carl (cricket),",
+    "Bobby (beetle), Sammy (snail).",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "So Carl and Sammy cannot be together.",
+    "Sammy wants a few moments in the well all to herself – meaning she needs a moment alone?",
+    "Maybe she wants to be alone in the bucket?",
+    "So we need to rescue majority of group:",
+    "majority of 3 is 2?",
+    "So rescue at least 2 individuals.",
+    "We can do in 1 pull up if we can bring two together respecting constraints.",
+    "But Carl cannot be with Sammy,",
+    "but Carl and Bobby can,",
+    "Bobby and Sammy can?",
+    "No restriction between beetle and snail.",
+    "So we can pick Carl+Bobby in bucket one go.",
+    "That rescues 2.",
+    "So 1.",
+    "However Sammy wants moments all to herself:",
+    "she might need to be alone pulled up?",
+    "But majority is 2,",
+    "we can rescue 2 quickly.",
+    "So answer 1."
+  ],
+  "correctness": false
+}

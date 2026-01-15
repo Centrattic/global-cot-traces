@@ -1,0 +1,40 @@
+{
+  "cot_content": "We have 4: Albert, Carl, Bobby, Sammy? Actually Albert rescues them. Constraints: Carl can't sit in a bucket with a snail (Sammy). Sammy wants a few moments alone. Need majority of group rescued? Majority of 4 is 3. Need to rescue at least 3. Pull up bucket times? If we pull once: maybe bring Albert, Bobby, Sammy? Can't bring Carl because with snail. So first pull: Albert, Bobby, Sammy. But Sammy wants alone time? She wants a few moments alone maybe can't be with others. So maybe cannot bring her with others. So need two pulls: first pull Albert and Bobby, second pull Albert and Sammy? But need majority 3: Albert, Bobby, Sammy. That's 2 pulls. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have 4: Albert, Carl, Bobby, Sammy? Actually Albert rescues them. Constraints: Carl can't sit in a bucket with a snail (Sammy). Sammy wants a few moments alone. Need majority of group rescued? Majority of 4 is 3. Need to rescue at least 3. Pull up bucket times? If we pull once: maybe bring Albert, Bobby, Sammy? Can't bring Carl because with snail. So first pull: Albert, Bobby, Sammy. But Sammy wants alone time? She wants a few moments alone maybe can't be with others. So maybe cannot bring her with others. So need two pulls: first pull Albert and Bobby, second pull Albert and Sammy? But need majority 3: Albert, Bobby, Sammy. That's 2 pulls. So answer 2."
+  ],
+  "seed": 1,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have 4: Albert,",
+    "Carl, Bobby, Sammy?",
+    "Actually Albert rescues them.",
+    "Constraints: Carl can't sit in a bucket with a snail (Sammy).",
+    "Sammy wants a few moments alone.",
+    "Need majority of group rescued?",
+    "Majority of 4 is 3.",
+    "Need to rescue at least 3.",
+    "Pull up bucket times?",
+    "If we pull once:",
+    "maybe bring Albert,",
+    "Bobby, Sammy?",
+    "Can't bring Carl because with snail.",
+    "So first pull:",
+    "Albert, Bobby, Sammy.",
+    "But Sammy wants alone time?",
+    "She wants a few moments alone maybe can't be with others.",
+    "So maybe cannot bring her with others.",
+    "So need two pulls:",
+    "first pull Albert and Bobby,",
+    "second pull Albert and Sammy?",
+    "But need majority 3:",
+    "Albert, Bobby, Sammy.",
+    "That's 2 pulls.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

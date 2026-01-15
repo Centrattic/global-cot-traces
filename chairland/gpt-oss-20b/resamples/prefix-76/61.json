@@ -1,0 +1,36 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair.We need decide answer 2 or 0. The story: Mary has enough shoes to dress herself and her stool. They no longer need shoes. Only chair needs shoes. How many extra shoes will she need? If she has enough for herself and stool, but not chair. She needs shoes for chair. Likely 2 shoes (left and right). So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair.We need decide answer 2 or 0.",
+    "The story: Mary has enough shoes to dress herself and her stool.",
+    "They no longer need shoes.",
+    "Only chair needs shoes.",
+    "How many extra shoes will she need?",
+    "If she has enough for herself and stool, but not chair.",
+    "She needs shoes for chair.",
+    "Likely 2 shoes (left and right).",
+    "So answer 2."
+  ],
+  "seed": 61,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-76",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair.",
+    "We need decide answer 2 or 0.",
+    "The story: Mary has enough shoes to dress herself and her stool.",
+    "They no longer need shoes.",
+    "Only chair needs shoes.",
+    "How many extra shoes will she need?",
+    "If she has enough for herself and stool,",
+    "but not chair.",
+    "She needs shoes for chair.",
+    "Likely 2 shoes",
+    "(left and right).",
+    "So answer 2."
+  ],
+  "correctness": false
+}

@@ -1,0 +1,24 @@
+{
+  "cot_content": "We need number of extra shoes to dress up her chair. She already has enough shoes for herself and stool. She doesn't need shoes now. So extra shoes? She needs 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need number of extra shoes to dress up her chair.",
+    "She already has enough shoes for herself and stool.",
+    "She doesn't need shoes now.",
+    "So extra shoes?",
+    "She needs 0."
+  ],
+  "seed": 766,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need number of extra shoes to dress up her chair.",
+    "She already has enough shoes for herself and stool.",
+    "She doesn't need shoes now.",
+    "So extra shoes?",
+    "She needs 0."
+  ],
+  "correctness": true
+}

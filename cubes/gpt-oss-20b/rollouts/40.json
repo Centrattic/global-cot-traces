@@ -1,0 +1,23 @@
+{
+  "cot_content": "We have a+b=7, ab=10. We need a^3 + b^3. Standard identity: a^3 + b^3 = (a+b)^3 - 3ab(a+b). So compute: (7)^3 - 3*10*7 = 343 - 210 = 133. So answer: 133.\n\nBut ensure no extraneous? Provide steps.",
+  "response_content": "Using the identity  \n\n\\[\na^{3}+b^{3}=(a+b)^{3}-3ab(a+b),\n\\]\n\nplug in the given values:\n\n\\[\n(a+b)^{3}=7^{3}=343,\n\\]\n\\[\n3ab(a+b)=3 \\times 10 \\times 7 = 210.\n\\]\n\nHence\n\n\\[\na^{3}+b^{3}=343-210=133.\n\\]\n\n\\[\n\\boxed{133}\n\\]",
+  "sentences": [
+    "We have a+b=7, ab=10. We need a^3 + b^3. Standard identity: a^3 + b^3 = (a+b)^3 - 3ab(a+b). So compute: (7)^3 - 3*10*7 = 343 - 210 = 133. So answer: 133.\n\nBut ensure no extraneous? Provide steps."
+  ],
+  "seed": 40,
+  "prompt_index": "cubes",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "133",
+  "chunked_cot_content": [
+    "We have a+b=7, ab=10.",
+    "We need a^3 + b^3.",
+    "Standard identity: a^3 + b^3 = (a+b)^3 - 3ab(a+b).",
+    "So compute: (7)^3 - 3*10*7 = 343 - 210 = 133.",
+    "So answer: 133.",
+    "But ensure no extraneous?",
+    "Provide steps."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"0\", 4, \"3\"]"
+}

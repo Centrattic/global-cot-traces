@@ -1,0 +1,23 @@
+{
+  "cot_content": "We have x+y=10. Minimize x^2+y^2. For real numbers. Use symmetry: For given sum, sum of squares is minimized when x=y=5. Then sum of squares = 25+25=50. Answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We have x+y=10. Minimize x^2+y^2. For real numbers. Use symmetry: For given sum, sum of squares is minimized when x=y=5. Then sum of squares = 25+25=50. Answer: 50."
+  ],
+  "seed": 47,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We have x+y=10.",
+    "Minimize x^2+y^2.",
+    "For real numbers.",
+    "Use symmetry: For given sum,",
+    "sum of squares is minimized when x=y=5.",
+    "Then sum of squares = 25+25=50.",
+    "Answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"3\"]"
+}

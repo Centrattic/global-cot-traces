@@ -1,0 +1,28 @@
+{
+  "cot_content": "The problem: Given x + y = 10, find minimum of x^2 + y^2. We need to find the minimal value of the sum of squares given linear constraint.\n\nClassic: For given sum S, x^2 + y^2 is minimized when x = y = S/2. So minimal value is 2*(S/2)^2 = 2*(S^2/4) = S^2/2 = 10^2 / 2 = 100/2 = 50.\n\nThus answer: 50.\n\nCheck: x=y=5 => x^2+y^2=25+25=50. For any other pair like x=0,y=10 => 0+100=100, bigger. So minimum is 50.\n\nTherefore answer: 50.\n\nReturn only number.",
+  "response_content": "50",
+  "sentences": [
+    "The problem: Given x + y = 10, find minimum of x^2 + y^2. We need to find the minimal value of the sum of squares given linear constraint.\n\nClassic: For given sum S, x^2 + y^2 is minimized when x = y = S/2. So minimal value is 2*(S/2)^2 = 2*(S^2/4) = S^2/2 = 10^2 / 2 = 100/2 = 50.\n\nThus answer: 50.\n\nCheck: x=y=5 => x^2+y^2=25+25=50. For any other pair like x=0,y=10 => 0+100=100, bigger. So minimum is 50.\n\nTherefore answer: 50.\n\nReturn only number."
+  ],
+  "seed": 67,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "The problem: Given x + y = 10,",
+    "find minimum of x^2 + y^2.",
+    "We need to find the minimal value of the sum of squares given linear constraint.",
+    "Classic: For given sum S,",
+    "x^2 + y^2 is minimized when x = y = S/2.",
+    "So minimal value is 2*(S/2)^2 = 2*(S^2/4) = S^2/2 = 10^2 / 2 = 100/2 = 50.",
+    "Thus answer: 50.",
+    "Check: x=y=5 => x^2+y^2=25+25=50.",
+    "For any other pair like x=0,y=10 => 0+100=100, bigger.",
+    "So minimum is 50.",
+    "Therefore answer: 50.",
+    "Return only number."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"1\", 8, \"4\"]"
+}

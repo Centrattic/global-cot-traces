@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-01-06T21:22:18.679044",
+  "flowchart_name": "config-waffle-prediction_1000_sentences_flowchart",
+  "correlations": {
+    "current": {
+      "correlation": 0.5275602327948754,
+      "p_value": 1.0033690355969338e-15,
+      "n_points": 200,
+      "correlation_common": 0.5282108137752511,
+      "p_value_common": 9.120173341592846e-16,
+      "n_points_common": 200
+    },
+    "use_balance": {
+      "correlation": 0.5269980445447555,
+      "p_value": 1.089467008768416e-15,
+      "n_points": 200,
+      "correlation_common": 0.5276539052713629,
+      "p_value_common": 9.89684995333683e-16,
+      "n_points_common": 200
+    },
+    "strict_substring": {
+      "correlation": 0.4141565378702494,
+      "p_value": 1.0854191286445025e-09,
+      "n_points": 200,
+      "correlation_common": 0.41514440307303535,
+      "p_value_common": 9.819288580954409e-10,
+      "n_points_common": 200
+    },
+    "unweighted": {
+      "correlation": 0.5148361525806591,
+      "p_value": 6.233297131386624e-15,
+      "n_points": 200,
+      "correlation_common": 0.5148361525806591,
+      "p_value_common": 6.233297131386624e-15,
+      "n_points_common": 200
+    },
+    "ignore_entropy": {
+      "correlation": 0.32586929369035433,
+      "p_value": 2.2171394936925463e-06,
+      "n_points": 202,
+      "correlation_common": 0.30605174359971077,
+      "p_value_common": 1.0465923600813762e-05,
+      "n_points_common": 200
+    },
+    "no_sliding": {
+      "correlation": 0.43736682585834274,
+      "p_value": 8.468738080457748e-11,
+      "n_points": 201,
+      "correlation_common": 0.43176291526595345,
+      "p_value_common": 1.7316831740972878e-10,
+      "n_points_common": 200
+    },
+    "use_all_rollouts": {
+      "correlation": 0.39157074831604777,
+      "p_value": 8.288000659908245e-09,
+      "n_points": 202,
+      "correlation_common": 0.37171087514065565,
+      "p_value_common": 5.98429301653654e-08,
+      "n_points_common": 200
+    }
+  },
+  "ablation_methods": [
+    "current",
+    "use_balance",
+    "strict_substring",
+    "unweighted",
+    "ignore_entropy",
+    "no_sliding",
+    "use_all_rollouts"
+  ]
+}

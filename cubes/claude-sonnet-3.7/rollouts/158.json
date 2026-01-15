@@ -1,0 +1,20 @@
+{
+  "cot_content": "I'll solve this step by step. \n\nWe know that $a + b = 7$ and $ab = 10$.\n\nI need to find $a^3 + b^3$.\n\nI can use the formula $a^3 + b^3 =",
+  "response_content": "",
+  "sentences": [
+    "I'll solve this step by step. \n\nWe know that $a + b = 7$ and $ab = 10$.\n\nI need to find $a^3 + b^3$.\n\nI can use the formula $a^3 + b^3 ="
+  ],
+  "seed": 158,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "I'll solve this step by step.",
+    "We know that $a + b = 7$ and $ab = 10$.",
+    "I need to find $a^3 + b^3$.",
+    "I can use the formula $a^3 + b^3 ="
+  ],
+  "correctness": false,
+  "multi_algorithm": "None"
+}

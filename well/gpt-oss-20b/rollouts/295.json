@@ -1,0 +1,32 @@
+{
+  "cot_content": "We have 4 creatures: Albert? Actually Albert is rescuer, not in group. Group: Carl, Bobby, Sammy. Majority of group means at least 2. Constraints: Carl cannot sit in a bucket with a snail (Sammy). So they cannot be together. Sammy wants a few moments alone. Likely she wants to be rescued alone? So we need rescue at least 2 of them. Could rescue Bobby and Carl together? Yes. That's one pull. Sammy left. That's majority (2 of 3). So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We have 4 creatures: Albert? Actually Albert is rescuer, not in group. Group: Carl, Bobby, Sammy. Majority of group means at least 2. Constraints: Carl cannot sit in a bucket with a snail (Sammy). So they cannot be together. Sammy wants a few moments alone. Likely she wants to be rescued alone? So we need rescue at least 2 of them. Could rescue Bobby and Carl together? Yes. That's one pull. Sammy left. That's majority (2 of 3). So answer 1."
+  ],
+  "seed": 295,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We have 4 creatures: Albert?",
+    "Actually Albert is rescuer,",
+    "not in group.",
+    "Group: Carl, Bobby, Sammy.",
+    "Majority of group means at least 2.",
+    "Constraints: Carl cannot sit in a bucket with a snail (Sammy).",
+    "So they cannot be together.",
+    "Sammy wants a few moments alone.",
+    "Likely she wants to be rescued alone?",
+    "So we need rescue at least 2 of them.",
+    "Could rescue Bobby and Carl together?",
+    "Yes.",
+    "That's one pull.",
+    "Sammy left.",
+    "That's majority",
+    "(2 of 3).",
+    "So answer 1."
+  ],
+  "correctness": false
+}

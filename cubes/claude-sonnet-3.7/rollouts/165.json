@@ -1,0 +1,21 @@
+{
+  "cot_content": "I'll solve this step by step.\n\nWe have:\n- a + b = 7\n- ab = 10\n\nI want to find $a^3 + b^3$.\n\nI'll use the formula: $a^3 + b^3 = (a+b)^3 - 3ab(a+b)$",
+  "response_content": "",
+  "sentences": [
+    "I'll solve this step by step.\n\nWe have:\n- a + b = 7\n- ab = 10\n\nI want to find $a^3 + b^3$.\n\nI'll use the formula: $a^3 + b^3 = (a+b)^3 - 3ab(a+b)$"
+  ],
+  "seed": 165,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "I'll solve this step by step.",
+    "We have: - a + b = 7",
+    "- ab = 10",
+    "I want to find $a^3 + b^3$.",
+    "I'll use the formula: $a^3 + b^3 = (a+b)^3 - 3ab(a+b)$"
+  ],
+  "correctness": false,
+  "multi_algorithm": "[\"0\"]"
+}

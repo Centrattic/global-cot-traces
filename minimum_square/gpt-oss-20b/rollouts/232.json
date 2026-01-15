@@ -1,0 +1,22 @@
+{
+  "cot_content": "We need to minimize x^2 + y^2 subject to x + y = 10, x and y real numbers. Classic: center of circle. Min occurs when x=y=5. Then sum of squares = 2*25 = 50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to minimize x^2 + y^2 subject to x + y = 10, x and y real numbers. Classic: center of circle. Min occurs when x=y=5. Then sum of squares = 2*25 = 50. So answer: 50."
+  ],
+  "seed": 232,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to minimize x^2 + y^2 subject to x + y = 10,",
+    "x and y real numbers.",
+    "Classic: center of circle.",
+    "Min occurs when x=y=5.",
+    "Then sum of squares = 2*25 = 50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

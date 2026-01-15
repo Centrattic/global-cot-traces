@@ -1,0 +1,28 @@
+{
+  "cot_content": "The problem: Given x + y = 10, find minimum of x^2 + y^2. We can use that for fixed sum, the sum of squares is minimized when x = y = 5. Then sum squares = 5^2 + 5^2 = 50. Alternatively, use the identity: x^2 + y^2 = (x+y)^2 - 2xy. With x+y fixed at 10, we need to maximize xy to minimize sum of squares. For x+y fixed, product xy is maximized when x=y. So min sum squares = 10^2 - 2*(25) = 100 - 50 = 50. So answer: 50.\n\nThus output only \"50\".",
+  "response_content": "50",
+  "sentences": [
+    "The problem: Given x + y = 10, find minimum of x^2 + y^2. We can use that for fixed sum, the sum of squares is minimized when x = y = 5. Then sum squares = 5^2 + 5^2 = 50. Alternatively, use the identity: x^2 + y^2 = (x+y)^2 - 2xy. With x+y fixed at 10, we need to maximize xy to minimize sum of squares. For x+y fixed, product xy is maximized when x=y. So min sum squares = 10^2 - 2*(25) = 100 - 50 = 50. So answer: 50.\n\nThus output only \"50\"."
+  ],
+  "seed": 15,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "The problem: Given x + y = 10,",
+    "find minimum of x^2 + y^2.",
+    "We can use that for fixed sum,",
+    "the sum of squares is minimized when x = y = 5.",
+    "Then sum squares = 5^2 + 5^2 = 50.",
+    "Alternatively, use the identity: x^2 + y^2 = (x+y)^2 - 2xy.",
+    "With x+y fixed at 10,",
+    "we need to maximize xy to minimize sum of squares.",
+    "For x+y fixed, product xy is maximized when x=y.",
+    "So min sum squares = 10^2 - 2*(25) = 100 - 50 = 50.",
+    "So answer: 50.",
+    "Thus output only \"50\"."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"3\", 5, \"4\", 8, \"1\", 11, \"4\"]"
+}

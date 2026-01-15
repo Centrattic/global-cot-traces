@@ -1,0 +1,40 @@
+{
+  "cot_content": "We need number of extra shoes to dress chair. She had enough for herself and stool, but they no longer need shoes, so she can use those. So she has shoes for 2 items. Chair needs shoes? In chairland everything wears shoes. Chair needs shoes. So need 2? Actually she had enough for herself and stool, meaning she had shoes for 2 items. Now she doesn't need them, so she has 2 extra shoes. She will need 2 more to dress chair. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need number of extra shoes to dress chair.",
+    "She had enough for herself and stool, but they no longer need shoes, so she can use those.",
+    "So she has shoes for 2 items.",
+    "Chair needs shoes?",
+    "In chairland everything wears shoes.",
+    "Chair needs shoes.",
+    "So need 2?",
+    "Actually she had enough for herself and stool, meaning she had shoes for 2 items.",
+    "Now she doesn't need them, so she has 2 extra shoes.",
+    "She will need 2 more to dress chair.",
+    "So answer 2."
+  ],
+  "seed": 995,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need number of extra shoes to dress chair.",
+    "She had enough for herself and stool,",
+    "but they no longer need shoes,",
+    "so she can use those.",
+    "So she has shoes for 2 items.",
+    "Chair needs shoes?",
+    "In chairland everything wears shoes.",
+    "Chair needs shoes.",
+    "So need 2?",
+    "Actually she had enough for herself and stool,",
+    "meaning she had shoes for 2 items.",
+    "Now she doesn't need them,",
+    "so she has 2 extra shoes.",
+    "She will need 2 more to dress chair.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

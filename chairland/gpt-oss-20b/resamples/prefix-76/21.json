@@ -1,0 +1,27 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair.We need extra shoes for chair. She has enough for herself and stool, they don't need. Chair needs shoes. Each person needs 2 shoes. So need 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair.We need extra shoes for chair.",
+    "She has enough for herself and stool, they don't need.",
+    "Chair needs shoes.",
+    "Each person needs 2 shoes.",
+    "So need 2."
+  ],
+  "seed": 21,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-76",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair.",
+    "We need extra shoes for chair.",
+    "She has enough for herself and stool,",
+    "they don't need.",
+    "Chair needs shoes.",
+    "Each person needs 2 shoes.",
+    "So need 2."
+  ],
+  "correctness": false
+}

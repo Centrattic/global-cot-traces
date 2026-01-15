@@ -1,0 +1,28 @@
+{
+  "cot_content": "We need to determine convergence of sum_{n=1}^{∞} n^2/(n^3+1). As n large, n^2/(n^3+1) ~ n^2/n^3 = 1/n. So behaves like harmonic series diverging. But need check if the series diverges or converges? The general term behaves like 1/n, so diverges. But it's positive series; limit test: if series of 1/n diverges, then ours diverges. More formally: compare with 1/(2n) for large n: for n>1, n^3+1 < 2n^3 => n^2/(n^3+1) > n^2/(2n^3) = 1/(2n). So sum diverges. So answer: 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to determine convergence of sum_{n=1}^{∞} n^2/(n^3+1). As n large, n^2/(n^3+1) ~ n^2/n^3 = 1/n. So behaves like harmonic series diverging. But need check if the series diverges or converges? The general term behaves like 1/n, so diverges. But it's positive series; limit test: if series of 1/n diverges, then ours diverges. More formally: compare with 1/(2n) for large n: for n>1, n^3+1 < 2n^3 => n^2/(n^3+1) > n^2/(2n^3) = 1/(2n). So sum diverges. So answer: 0."
+  ],
+  "seed": 261,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to determine convergence of sum_{n=1}^{∞} n^2/(n^3+1).",
+    "As n large, n^2/(n^3+1) ~ n^2/n^3 = 1/n.",
+    "So behaves like harmonic series diverging.",
+    "But need check if the series diverges or converges?",
+    "The general term behaves like 1/n,",
+    "so diverges.",
+    "But it's positive series;",
+    "limit test: if series of 1/n diverges,",
+    "then ours diverges.",
+    "More formally: compare with 1/(2n) for large n: for n>1, n^3+1 < 2n^3 => n^2/(n^3+1) > n^2/(2n^3) = 1/(2n).",
+    "So sum diverges.",
+    "So answer: 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\", 10, \"F\"]"
+}

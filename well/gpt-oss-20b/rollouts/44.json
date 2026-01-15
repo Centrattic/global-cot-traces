@@ -1,0 +1,33 @@
+{
+  "cot_content": "We need interpret: Three animals: Carl (cricket), Bobby (beetle), Sammy (snail). Albert rescues them from well using bucket. Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments in the well all to herself. Majority of the group means at least 2 of 3. Need least number of pulls to rescue majority. Likely need 1 pull? But constraints: can't combine Carl and snail together. So need separate pulls: either pull snail alone, then pull beetle+cricket? Beetle can be with cricket fine. So two pulls. But could do snail alone (Sammy), then beetle+cricket together second pull. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: Three animals: Carl (cricket), Bobby (beetle), Sammy (snail). Albert rescues them from well using bucket. Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments in the well all to herself. Majority of the group means at least 2 of 3. Need least number of pulls to rescue majority. Likely need 1 pull? But constraints: can't combine Carl and snail together. So need separate pulls: either pull snail alone, then pull beetle+cricket? Beetle can be with cricket fine. So two pulls. But could do snail alone (Sammy), then beetle+cricket together second pull. So answer 2."
+  ],
+  "seed": 44,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "Three animals: Carl (cricket),",
+    "Bobby (beetle), Sammy (snail).",
+    "Albert rescues them from well using bucket.",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "Sammy wants a few moments in the well all to herself.",
+    "Majority of the group means at least 2 of 3.",
+    "Need least number of pulls to rescue majority.",
+    "Likely need 1 pull?",
+    "But constraints: can't combine Carl and snail together.",
+    "So need separate pulls:",
+    "either pull snail alone,",
+    "then pull beetle+cricket?",
+    "Beetle can be with cricket fine.",
+    "So two pulls.",
+    "But could do snail alone (Sammy),",
+    "then beetle+cricket together second pull.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

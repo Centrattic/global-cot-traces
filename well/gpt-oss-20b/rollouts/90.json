@@ -1,0 +1,38 @@
+{
+  "cot_content": "We have 4 individuals: Albert, Carl, Bobby, Sammy. They are all in well? Albert rescues them? Constraints: Carl can't sit in a bucket with a snail. So Carl and Sammy cannot be together in bucket. Sammy wants a few moments in the well all to herself: meaning Sammy must stay alone in bucket alone once? She wants moments alone. Probably she needs one trip alone. Majority of group: majority of 4 is 3. So need to rescue at least 3. We want minimal pulls. Option 1: Pull up bucket once with all 4? But Carl can't with snail. So not allowed. Option 2: Two pulls: first pull Sammy alone, then pull rest (Carl, Bobby, Albert) together. That rescues 3. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have 4 individuals: Albert, Carl, Bobby, Sammy. They are all in well? Albert rescues them? Constraints: Carl can't sit in a bucket with a snail. So Carl and Sammy cannot be together in bucket. Sammy wants a few moments in the well all to herself: meaning Sammy must stay alone in bucket alone once? She wants moments alone. Probably she needs one trip alone. Majority of group: majority of 4 is 3. So need to rescue at least 3. We want minimal pulls. Option 1: Pull up bucket once with all 4? But Carl can't with snail. So not allowed. Option 2: Two pulls: first pull Sammy alone, then pull rest (Carl, Bobby, Albert) together. That rescues 3. So answer 2."
+  ],
+  "seed": 90,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have 4 individuals:",
+    "Albert, Carl, Bobby, Sammy.",
+    "They are all in well?",
+    "Albert rescues them?",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "So Carl and Sammy cannot be together in bucket.",
+    "Sammy wants a few moments in the well all to herself:",
+    "meaning Sammy must stay alone in bucket alone once?",
+    "She wants moments alone.",
+    "Probably she needs one trip alone.",
+    "Majority of group:",
+    "majority of 4 is 3.",
+    "So need to rescue at least 3.",
+    "We want minimal pulls.",
+    "Option 1: Pull up bucket once with all 4?",
+    "But Carl can't with snail.",
+    "So not allowed.",
+    "Option 2: Two pulls:",
+    "first pull Sammy alone,",
+    "then pull rest (Carl,",
+    "Bobby, Albert) together.",
+    "That rescues 3.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

@@ -1,0 +1,26 @@
+{
+  "cot_content": "We need number of extra shoes needed to dress chair. She has enough shoes to dress herself and stool, and they no longer need shoes. So currently she has shoes for her and stool. If chair also needs shoes, she needs 2 more. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need number of extra shoes needed to dress chair.",
+    "She has enough shoes to dress herself and stool, and they no longer need shoes.",
+    "So currently she has shoes for her and stool.",
+    "If chair also needs shoes, she needs 2 more.",
+    "Output 2."
+  ],
+  "seed": 991,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need number of extra shoes needed to dress chair.",
+    "She has enough shoes to dress herself and stool,",
+    "and they no longer need shoes.",
+    "So currently she has shoes for her and stool.",
+    "If chair also needs shoes,",
+    "she needs 2 more.",
+    "Output 2."
+  ],
+  "correctness": false
+}

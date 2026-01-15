@@ -1,0 +1,21 @@
+{
+  "cot_content": "We need to compute a^3 + b^3 given a+b=7 and ab=10. Use formula: a^3 + b^3 = (a+b)^3 - 3ab(a+b). So compute (7)^3 - 3*10*7 = 343 - 210 = 133. So answer 133. Provide explanation.",
+  "response_content": "Using the identity  \n\n\\[\na^3+b^3=(a+b)^3-3ab(a+b),\n\\]\n\nwe plug in the given values:\n\n\\[\n\\begin{aligned}\na^3+b^3 &= (7)^3-3(10)(7) \\\\\n&= 343-210 \\\\\n&= 133.\n\\end{aligned}\n\\]\n\nSo \\(\\boxed{133}\\).",
+  "sentences": [
+    "We need to compute a^3 + b^3 given a+b=7 and ab=10. Use formula: a^3 + b^3 = (a+b)^3 - 3ab(a+b). So compute (7)^3 - 3*10*7 = 343 - 210 = 133. So answer 133. Provide explanation."
+  ],
+  "seed": 292,
+  "prompt_index": "cubes",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "133",
+  "chunked_cot_content": [
+    "We need to compute a^3 + b^3 given a+b=7 and ab=10.",
+    "Use formula: a^3 + b^3 = (a+b)^3 - 3ab(a+b).",
+    "So compute (7)^3 - 3*10*7 = 343 - 210 = 133.",
+    "So answer 133.",
+    "Provide explanation."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"0\", 3, \"3\"]"
+}

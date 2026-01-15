@@ -1,0 +1,37 @@
+{
+  "cot_content": "We need interpret: group: Albert, Carl, Bobby, Sammy? Actually Albert rescuing them, so group includes Albert? Majority of group meaning at least 3 of 4? Conditions: Carl can't sit in bucket with a snail (Sammy). So can't be together. Sammy wants a few moments in the well all to herself: so she must be alone in bucket? So to rescue majority (>=3) we need rescue Albert plus two others? Albert is always there. So we need rescue at least 2 of the 3 animals. Constraints: can't have Carl and Sammy together. So we can rescue Albert+Carl+Bobby together? But Bobby is beetle, no restriction. So can do one pull up with Albert, Carl, Bobby. Sammy remains. That's majority 3 of 4. So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We need interpret: group: Albert, Carl, Bobby, Sammy? Actually Albert rescuing them, so group includes Albert? Majority of group meaning at least 3 of 4? Conditions: Carl can't sit in bucket with a snail (Sammy). So can't be together. Sammy wants a few moments in the well all to herself: so she must be alone in bucket? So to rescue majority (>=3) we need rescue Albert plus two others? Albert is always there. So we need rescue at least 2 of the 3 animals. Constraints: can't have Carl and Sammy together. So we can rescue Albert+Carl+Bobby together? But Bobby is beetle, no restriction. So can do one pull up with Albert, Carl, Bobby. Sammy remains. That's majority 3 of 4. So answer 1."
+  ],
+  "seed": 8,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "group: Albert, Carl,",
+    "Bobby, Sammy?",
+    "Actually Albert rescuing them,",
+    "so group includes Albert?",
+    "Majority of group meaning at least 3 of 4?",
+    "Conditions: Carl can't sit in bucket with a snail (Sammy).",
+    "So can't be together.",
+    "Sammy wants a few moments in the well all to herself:",
+    "so she must be alone in bucket?",
+    "So to rescue majority (>=3) we need rescue Albert plus two others?",
+    "Albert is always there.",
+    "So we need rescue at least 2 of the 3 animals.",
+    "Constraints: can't have Carl and Sammy together.",
+    "So we can rescue Albert+Carl+Bobby together?",
+    "But Bobby is beetle,",
+    "no restriction.",
+    "So can do one pull up with Albert,",
+    "Carl, Bobby.",
+    "Sammy remains.",
+    "That's majority 3 of 4.",
+    "So answer 1."
+  ],
+  "correctness": false
+}

@@ -1,0 +1,28 @@
+{
+  "cot_content": "The problem: Given x + y = 10, find minimum of x^2 + y^2. It's a standard inequality. For fixed sum, product is maximized when equal, but sum of squares minimized when numbers equal. So x = y = 5. Then x^2 + y^2 = 25 + 25 = 50. So answer: 50.\n\nWe need to output only the answer, a number. Probably \"50\". No extra text.",
+  "response_content": "50",
+  "sentences": [
+    "The problem: Given x + y = 10, find minimum of x^2 + y^2. It's a standard inequality. For fixed sum, product is maximized when equal, but sum of squares minimized when numbers equal. So x = y = 5. Then x^2 + y^2 = 25 + 25 = 50. So answer: 50.\n\nWe need to output only the answer, a number. Probably \"50\". No extra text."
+  ],
+  "seed": 72,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "The problem: Given x + y = 10,",
+    "find minimum of x^2 + y^2.",
+    "It's a standard inequality.",
+    "For fixed sum,",
+    "product is maximized when equal,",
+    "but sum of squares minimized when numbers equal.",
+    "So x = y = 5.",
+    "Then x^2 + y^2 = 25 + 25 = 50.",
+    "So answer: 50.",
+    "We need to output only the answer, a number.",
+    "Probably \"50\".",
+    "No extra text."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"3\", 7, \"4\"]"
+}

@@ -1,0 +1,50 @@
+{
+  "timestamp": "2025-12-27T17:34:48.960574",
+  "flowchart_name": "config-chairland_binary-prediction_1000_flowchart",
+  "correlations": {
+    "current": {
+      "correlation": 0.5389792891272538,
+      "p_value": 1.5314862037407832e-16,
+      "n_points": 201
+    },
+    "strict_substring": {
+      "correlation": 0.48345551618392024,
+      "p_value": 3.6043537099235813e-13,
+      "n_points": 201
+    },
+    "unweighted": {
+      "correlation": 0.5374454481454746,
+      "p_value": 2.300577611293317e-16,
+      "n_points": 200
+    },
+    "ignore_entropy": {
+      "correlation": 0.4301233900472735,
+      "p_value": 1.858580819426145e-10,
+      "n_points": 201
+    },
+    "no_balance": {
+      "correlation": 0.5386664270841717,
+      "p_value": 1.6065219560702776e-16,
+      "n_points": 201
+    },
+    "no_sliding": {
+      "correlation": 0.5600858612647361,
+      "p_value": 6.535841913050645e-18,
+      "n_points": 200
+    },
+    "use_all_rollouts": {
+      "correlation": 0.5555998109598985,
+      "p_value": 1.1216805725073242e-17,
+      "n_points": 201
+    }
+  },
+  "ablation_methods": [
+    "current",
+    "strict_substring",
+    "unweighted",
+    "ignore_entropy",
+    "no_balance",
+    "no_sliding",
+    "use_all_rollouts"
+  ]
+}

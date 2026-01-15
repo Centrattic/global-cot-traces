@@ -1,0 +1,28 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair needs shoes.We need number of extra shoes: chair needs shoes, Mary has enough for herself and stool already, so extra for chair: if chair needs shoes, and she has enough for herself and stool. She has enough for self and stool, so extra for chair: 2 shoes. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair needs shoes.We need number of extra shoes: chair needs shoes, Mary has enough for herself and stool already, so extra for chair: if chair needs shoes, and she has enough for herself and stool.",
+    "She has enough for self and stool, so extra for chair: 2 shoes.",
+    "Output 2."
+  ],
+  "seed": 77,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-18",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair needs shoes.",
+    "We need number of extra shoes:",
+    "chair needs shoes,",
+    "Mary has enough for herself and stool already,",
+    "so extra for chair:",
+    "if chair needs shoes,",
+    "and she has enough for herself and stool.",
+    "She has enough for self and stool,",
+    "so extra for chair: 2 shoes.",
+    "Output 2."
+  ],
+  "correctness": false
+}

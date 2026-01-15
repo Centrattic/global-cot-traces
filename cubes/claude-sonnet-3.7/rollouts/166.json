@@ -1,0 +1,21 @@
+{
+  "cot_content": "Let's recall the formula for $a^3 + b^3$. We have \n$a^3 + b^3 = (a+b)(a^2 - ab + b^2)$\n\nWe know",
+  "response_content": "",
+  "sentences": [
+    "Let's recall the formula for $a^3 + b^3$. We have \n$a^3 + b^3 = (a+b)(a^2 - ab + b^2)$\n\nWe know"
+  ],
+  "seed": 166,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "Let's recall the formula for $a^3 + b^3$.",
+    "We have",
+    "$a^3 + b^3 = (a+b)(a^2 - ab + b^2)",
+    "$",
+    "We know"
+  ],
+  "correctness": false,
+  "multi_algorithm": "[\"1\"]"
+}

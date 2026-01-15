@@ -1,0 +1,25 @@
+{
+  "cot_content": "We need to find minimum of x^2 + y^2 given x + y = 10. That's a standard optimization with constraint linear. Using Cauchy-Schwarz or completion: minimize sum of squares given sum constant => equal distribution. For given sum S, minimum sum of squares is S^2/2 (when x=y=S/2). So S=10, min = 10^2 / 2 = 100 / 2 = 50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to find minimum of x^2 + y^2 given x + y = 10. That's a standard optimization with constraint linear. Using Cauchy-Schwarz or completion: minimize sum of squares given sum constant => equal distribution. For given sum S, minimum sum of squares is S^2/2 (when x=y=S/2). So S=10, min = 10^2 / 2 = 100 / 2 = 50. So answer: 50."
+  ],
+  "seed": 24,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to find minimum of x^2 + y^2 given x + y = 10.",
+    "That's a standard optimization with constraint linear.",
+    "Using Cauchy-Schwarz or completion:",
+    "minimize sum of squares given sum constant =>",
+    "equal distribution.",
+    "For given sum S,",
+    "minimum sum of squares is S^2/2 (when x=y=S/2).",
+    "So S=10, min = 10^2 / 2 = 100 / 2 = 50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"1\", 8, \"4\"]"
+}

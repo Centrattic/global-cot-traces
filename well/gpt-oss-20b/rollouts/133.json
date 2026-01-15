@@ -1,0 +1,41 @@
+{
+  "cot_content": "We need interpret: group of 4? Albert, Carl, Bobby, Sammy? He rescues them from well. Conditions: Carl can't sit in bucket with snail (Sammy). Sammy wants some moments alone, so must be alone in bucket at some times. Need majority of group rescued: majority of 4 is 3. So need rescue at least 3. Min pulls? If we can rescue 3 in 2 pulls? Let's think: Pull1: put Sammy alone => rescue her. Pull2: bucket contains Albert, Carl, Bobby? But Carl can't be with snail; snail already out. So fine. Pull2 rescues remaining 3. So only 2 pulls. Is 1 possible? If all 4 in bucket together, violates rule. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: group of 4? Albert, Carl, Bobby, Sammy? He rescues them from well. Conditions: Carl can't sit in bucket with snail (Sammy). Sammy wants some moments alone, so must be alone in bucket at some times. Need majority of group rescued: majority of 4 is 3. So need rescue at least 3. Min pulls? If we can rescue 3 in 2 pulls? Let's think: Pull1: put Sammy alone => rescue her. Pull2: bucket contains Albert, Carl, Bobby? But Carl can't be with snail; snail already out. So fine. Pull2 rescues remaining 3. So only 2 pulls. Is 1 possible? If all 4 in bucket together, violates rule. So answer 2."
+  ],
+  "seed": 133,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "group of 4?",
+    "Albert, Carl, Bobby, Sammy?",
+    "He rescues them from well.",
+    "Conditions: Carl can't sit in bucket with snail (Sammy).",
+    "Sammy wants some moments alone,",
+    "so must be alone in bucket at some times.",
+    "Need majority of group rescued:",
+    "majority of 4 is 3.",
+    "So need rescue at least 3.",
+    "Min pulls?",
+    "If we can rescue 3 in 2 pulls?",
+    "Let's think: Pull1:",
+    "put Sammy alone =>",
+    "rescue her.",
+    "Pull2: bucket contains Albert,",
+    "Carl, Bobby?",
+    "But Carl can't be with snail;",
+    "snail already out.",
+    "So fine.",
+    "Pull2 rescues remaining 3.",
+    "So only 2 pulls.",
+    "Is 1 possible?",
+    "If all 4 in bucket together,",
+    "violates rule.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

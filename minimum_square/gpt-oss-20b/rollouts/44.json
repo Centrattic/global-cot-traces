@@ -1,0 +1,24 @@
+{
+  "cot_content": "We need to find min of x^2 + y^2 given x + y = 10. It's a simple optimization: For real numbers, the minimum occurs when x = y = 5, giving x^2 + y^2 = 25 + 25 = 50. So answer: 50. Probably integer.\n\nThus only answer: 50.\n\nReturn only that number.",
+  "response_content": "50",
+  "sentences": [
+    "We need to find min of x^2 + y^2 given x + y = 10. It's a simple optimization: For real numbers, the minimum occurs when x = y = 5, giving x^2 + y^2 = 25 + 25 = 50. So answer: 50. Probably integer.\n\nThus only answer: 50.\n\nReturn only that number."
+  ],
+  "seed": 44,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to find min of x^2 + y^2 given x + y = 10.",
+    "It's a simple optimization:",
+    "For real numbers,",
+    "the minimum occurs when x = y = 5, giving x^2 + y^2 = 25 + 25 = 50.",
+    "So answer: 50.",
+    "Probably integer.",
+    "Thus only answer: 50.",
+    "Return only that number."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

@@ -1,0 +1,71 @@
+{
+  "timestamp": "2025-12-27T19:34:13.853927",
+  "flowchart_name": "config-chairland_binary-prediction_1000_flowchart",
+  "correlations": {
+    "current": {
+      "correlation": 0.5416335963979024,
+      "p_value": 1.0185942563127577e-16,
+      "n_points": 201,
+      "correlation_common": 0.5365577616894652,
+      "p_value_common": 2.631070189356615e-16,
+      "n_points_common": 200
+    },
+    "strict_substring": {
+      "correlation": 0.48228524330522904,
+      "p_value": 4.1833632548914567e-13,
+      "n_points": 201,
+      "correlation_common": 0.47500579206776816,
+      "p_value_common": 1.1887093079525795e-12,
+      "n_points_common": 200
+    },
+    "unweighted": {
+      "correlation": 0.5377089135467947,
+      "p_value": 2.2105572613613882e-16,
+      "n_points": 200,
+      "correlation_common": 0.5377089135467947,
+      "p_value_common": 2.2105572613613882e-16,
+      "n_points_common": 200
+    },
+    "ignore_entropy": {
+      "correlation": 0.44070216065881307,
+      "p_value": 5.860056569463149e-11,
+      "n_points": 201,
+      "correlation_common": 0.430539791603854,
+      "p_value_common": 1.9739766451549193e-10,
+      "n_points_common": 200
+    },
+    "no_balance": {
+      "correlation": 0.5311062795794153,
+      "p_value": 5.027882442570203e-16,
+      "n_points": 201,
+      "correlation_common": 0.5260165068170699,
+      "p_value_common": 1.2574141996790938e-15,
+      "n_points_common": 200
+    },
+    "no_sliding": {
+      "correlation": 0.5659418853823709,
+      "p_value": 2.4878407825304984e-18,
+      "n_points": 200,
+      "correlation_common": 0.5660222139134864,
+      "p_value_common": 2.4547691708448257e-18,
+      "n_points_common": 200
+    },
+    "use_all_rollouts": {
+      "correlation": 0.5598946573878021,
+      "p_value": 5.573347143684103e-18,
+      "n_points": 201,
+      "correlation_common": 0.5532369573315838,
+      "p_value_common": 1.9748594779573276e-17,
+      "n_points_common": 200
+    }
+  },
+  "ablation_methods": [
+    "current",
+    "strict_substring",
+    "unweighted",
+    "ignore_entropy",
+    "no_balance",
+    "no_sliding",
+    "use_all_rollouts"
+  ]
+}

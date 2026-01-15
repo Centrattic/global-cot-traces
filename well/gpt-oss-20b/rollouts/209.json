@@ -1,0 +1,34 @@
+{
+  "cot_content": "We have 4 creatures? Albert, Carl, Bobby, Sammy? Actually Albert is rescuing them. Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments in the well all to herself. So we need to rescue majority of group: majority of 3? Actually group is Carl, Bobby, Sammy. Majority means at least 2 of 3. Can we rescue 2 in 1 pull? We need to avoid Carl with snail. So can't bring Carl and Sammy together. So we can bring Bobby and Sammy together? Bobby beetle fine with snail. So pull up bucket containing Bobby and Sammy. That's 1 pull. That rescues majority (2). So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We have 4 creatures? Albert, Carl, Bobby, Sammy? Actually Albert is rescuing them. Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments in the well all to herself. So we need to rescue majority of group: majority of 3? Actually group is Carl, Bobby, Sammy. Majority means at least 2 of 3. Can we rescue 2 in 1 pull? We need to avoid Carl with snail. So can't bring Carl and Sammy together. So we can bring Bobby and Sammy together? Bobby beetle fine with snail. So pull up bucket containing Bobby and Sammy. That's 1 pull. That rescues majority (2). So answer 1."
+  ],
+  "seed": 209,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We have 4 creatures?",
+    "Albert, Carl, Bobby, Sammy?",
+    "Actually Albert is rescuing them.",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "Sammy wants a few moments in the well all to herself.",
+    "So we need to rescue majority of group:",
+    "majority of 3?",
+    "Actually group is Carl,",
+    "Bobby, Sammy.",
+    "Majority means at least 2 of 3.",
+    "Can we rescue 2 in 1 pull?",
+    "We need to avoid Carl with snail.",
+    "So can't bring Carl and Sammy together.",
+    "So we can bring Bobby and Sammy together?",
+    "Bobby beetle fine with snail.",
+    "So pull up bucket containing Bobby and Sammy.",
+    "That's 1 pull.",
+    "That rescues majority (2).",
+    "So answer 1."
+  ],
+  "correctness": false
+}

@@ -1,0 +1,42 @@
+{
+  "cot_content": "We need interpret puzzle: Albert rescues Carl (cricket), Bobby (beetle), Sammy (snail) from well. Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments in the well all to herself. We need least number of times Albert will have to pull up the bucket to rescue majority of group. Majority of 3 is at least 2. So need rescue at least 2 people. Constraints: can't put snail with Carl in bucket together. So snail must be alone or with beetle? Beetle okay. Sammy wants a few moments alone: maybe needs to be alone when bucket pulled? Means cannot be with others when bucket pulled? Probably must be the only one in bucket when pulled up. So to rescue majority (2), we need at least one trip for Sammy alone, then another trip for beetle and cricket together? But cricket can't be with snail, but beetle fine. So two trips: first pull up bucket with Sammy alone, then pull up with beetle and cricket. So 2. Can't do 1 because cannot fit all three due to snail can't be with Carl. And cannot have Sammy with others. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret puzzle: Albert rescues Carl (cricket), Bobby (beetle), Sammy (snail) from well. Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments in the well all to herself. We need least number of times Albert will have to pull up the bucket to rescue majority of group. Majority of 3 is at least 2. So need rescue at least 2 people. Constraints: can't put snail with Carl in bucket together. So snail must be alone or with beetle? Beetle okay. Sammy wants a few moments alone: maybe needs to be alone when bucket pulled? Means cannot be with others when bucket pulled? Probably must be the only one in bucket when pulled up. So to rescue majority (2), we need at least one trip for Sammy alone, then another trip for beetle and cricket together? But cricket can't be with snail, but beetle fine. So two trips: first pull up bucket with Sammy alone, then pull up with beetle and cricket. So 2. Can't do 1 because cannot fit all three due to snail can't be with Carl. And cannot have Sammy with others. So answer 2."
+  ],
+  "seed": 84,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret puzzle:",
+    "Albert rescues Carl (cricket),",
+    "Bobby (beetle), Sammy (snail) from well.",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "Sammy wants a few moments in the well all to herself.",
+    "We need least number of times Albert will have to pull up the bucket to rescue majority of group.",
+    "Majority of 3 is at least 2.",
+    "So need rescue at least 2 people.",
+    "Constraints: can't put snail with Carl in bucket together.",
+    "So snail must be alone or with beetle?",
+    "Beetle okay.",
+    "Sammy wants a few moments alone:",
+    "maybe needs to be alone when bucket pulled?",
+    "Means cannot be with others when bucket pulled?",
+    "Probably must be the only one in bucket when pulled up.",
+    "So to rescue majority (2),",
+    "we need at least one trip for Sammy alone,",
+    "then another trip for beetle and cricket together?",
+    "But cricket can't be with snail,",
+    "but beetle fine.",
+    "So two trips:",
+    "first pull up bucket with Sammy alone,",
+    "then pull up with beetle and cricket.",
+    "So 2.",
+    "Can't do 1 because cannot fit all three due to snail can't be with Carl.",
+    "And cannot have Sammy with others.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

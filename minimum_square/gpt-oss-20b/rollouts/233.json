@@ -1,0 +1,30 @@
+{
+  "cot_content": "We need to find minimum of x^2 + y^2 given x + y = 10. This is a standard problem: for given sum, product is maximized when x=y=5, and sum of squares minimized when x=y. Because x^2 + y^2 = (x+y)^2 - 2xy. For fixed sum S=10, minimize x^2 + y^2 is equivalent to maximize xy. xy is maximized when x=y=5, giving xy=25. Then x^2 + y^2 = 100 - 2*25 = 100 - 50 = 50. Alternatively compute directly: 5^2 + 5^2 = 50. So answer is 50. Only answer, one number.",
+  "response_content": "50",
+  "sentences": [
+    "We need to find minimum of x^2 + y^2 given x + y = 10. This is a standard problem: for given sum, product is maximized when x=y=5, and sum of squares minimized when x=y. Because x^2 + y^2 = (x+y)^2 - 2xy. For fixed sum S=10, minimize x^2 + y^2 is equivalent to maximize xy. xy is maximized when x=y=5, giving xy=25. Then x^2 + y^2 = 100 - 2*25 = 100 - 50 = 50. Alternatively compute directly: 5^2 + 5^2 = 50. So answer is 50. Only answer, one number."
+  ],
+  "seed": 233,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to find minimum of x^2 + y^2 given x + y = 10.",
+    "This is a standard problem:",
+    "for given sum,",
+    "product is maximized when x=y=5,",
+    "and sum of squares minimized when x=y.",
+    "Because x^2 + y^2 = (x+y)^2 - 2xy.",
+    "For fixed sum S=10,",
+    "minimize x^2 + y^2 is equivalent to maximize xy.",
+    "xy is maximized when x=y=5,",
+    "giving xy=25.",
+    "Then x^2 + y^2 = 100 - 2*25 = 100 - 50 = 50.",
+    "Alternatively compute directly: 5^2 + 5^2 = 50.",
+    "So answer is 50.",
+    "Only answer, one number."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\", 8, \"1\", 9, \"4\"]"
+}

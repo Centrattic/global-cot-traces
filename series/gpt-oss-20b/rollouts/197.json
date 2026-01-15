@@ -1,0 +1,31 @@
+{
+  "cot_content": "We need to determine convergence of series sum_{n=1}^∞ n^2/(n^3+1). As n large, n^2/(n^3+1) ~ n^2/n^3 = 1/n. So terms behave like 1/n, harmonic series diverges. But need test: comparison: for n≥1, n^3+1 > n^3, so term < n^2/n^3 = 1/n. Actually 1/(n^3+1) < 1/n^3 so n^2/(n^3+1) >? Wait: n^2/(n^3+1) > n^2/(n^3 + n^3) = n^2/(2n^3)=1/(2n). So it's comparable to 1/n. Since harmonic diverges, this series diverges. So answer 0.\n\nCheck: For large n, n^3+1 ~ n^3, so n^2/(n^3+1) ~ 1/n. So diverges. So output 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to determine convergence of series sum_{n=1}^∞ n^2/(n^3+1). As n large, n^2/(n^3+1) ~ n^2/n^3 = 1/n. So terms behave like 1/n, harmonic series diverges. But need test: comparison: for n≥1, n^3+1 > n^3, so term < n^2/n^3 = 1/n. Actually 1/(n^3+1) < 1/n^3 so n^2/(n^3+1) >? Wait: n^2/(n^3+1) > n^2/(n^3 + n^3) = n^2/(2n^3)=1/(2n). So it's comparable to 1/n. Since harmonic diverges, this series diverges. So answer 0.\n\nCheck: For large n, n^3+1 ~ n^3, so n^2/(n^3+1) ~ 1/n. So diverges. So output 0."
+  ],
+  "seed": 197,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to determine convergence of series sum_{n=1}^∞ n^2/(n^3+1).",
+    "As n large, n^2/(n^3+1) ~ n^2/n^3 = 1/n.",
+    "So terms behave like 1/n,",
+    "harmonic series diverges.",
+    "But need test:",
+    "comparison: for n≥1, n^3+1 > n^3, so term < n^2/n^3 = 1/n.",
+    "Actually 1/(n^3+1) < 1/n^3 so n^2/(n^3+1) >?",
+    "Wait: n^2/(n^3+1) > n^2/(n^3 + n^3) = n^2/(2n^3)=1/(2n).",
+    "So it's comparable to 1/n.",
+    "Since harmonic diverges,",
+    "this series diverges.",
+    "So answer 0.",
+    "Check: For large n, n^3+1 ~ n^3, so n^2/(n^3+1) ~ 1/n.",
+    "So diverges.",
+    "So output 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\", 6, \"F\", 13, \"D\"]"
+}

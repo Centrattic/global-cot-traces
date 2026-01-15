@@ -1,0 +1,41 @@
+{
+  "cot_content": "Mary and stool already have shoes, now they don't need? She has enough shoes to dress up herself and stool. Now they no longer need shoes, so those shoes free. For chair, need 2 shoes. She has 2 extra? Actually she has enough shoes for her and stool; that's 4 shoes. If they don't need shoes,The question: She has enough shoes for herself and stool = 4 shoes. They don't need shoes so those 4 free. Chair needs 2 shoes. She has 4 free, so extra needed 0. Output 0.",
+  "response_content": "0",
+  "sentences": [
+    "Mary and stool already have shoes, now they don't need?",
+    "She has enough shoes to dress up herself and stool.",
+    "Now they no longer need shoes, so those shoes free.",
+    "For chair, need 2 shoes.",
+    "She has 2 extra?",
+    "Actually she has enough shoes for her and stool; that's 4 shoes.",
+    "If they don't need shoes,The question: She has enough shoes for herself and stool = 4 shoes.",
+    "They don't need shoes so those 4 free.",
+    "Chair needs 2 shoes.",
+    "She has 4 free, so extra needed 0.",
+    "Output 0."
+  ],
+  "seed": 33,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-6",
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "now they don't need?",
+    "She has enough shoes to dress up herself and stool.",
+    "Now they no longer need shoes,",
+    "so those shoes free.",
+    "For chair, need 2 shoes.",
+    "She has 2 extra?",
+    "Actually she has enough shoes for her and stool;",
+    "that's 4 shoes.",
+    "If they don't need shoes,",
+    "The question: She has enough shoes for herself and stool = 4 shoes.",
+    "They don't need shoes so those 4 free.",
+    "Chair needs 2 shoes.",
+    "She has 4 free,",
+    "so extra needed 0.",
+    "Output 0."
+  ],
+  "correctness": true
+}

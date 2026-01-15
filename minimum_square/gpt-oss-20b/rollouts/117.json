@@ -1,0 +1,27 @@
+{
+  "cot_content": "We need to find minimum of x^2 + y^2 subject to x + y = 10. This is a simple optimization: given fixed sum, the sum of squares is minimized when numbers are equal: x=y=5. Then sum of squares = 5^2 + 5^2 = 25+25=50. So answer is 50. Double-check: If x=0, y=10 => 0+100=100. If x=10, y=0 => 100. If x=3, y=7 => 9+49=58. So 50 is minimum. Yes.",
+  "response_content": "50",
+  "sentences": [
+    "We need to find minimum of x^2 + y^2 subject to x + y = 10. This is a simple optimization: given fixed sum, the sum of squares is minimized when numbers are equal: x=y=5. Then sum of squares = 5^2 + 5^2 = 25+25=50. So answer is 50. Double-check: If x=0, y=10 => 0+100=100. If x=10, y=0 => 100. If x=3, y=7 => 9+49=58. So 50 is minimum. Yes."
+  ],
+  "seed": 117,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to find minimum of x^2 + y^2 subject to x + y = 10.",
+    "This is a simple optimization:",
+    "given fixed sum,",
+    "the sum of squares is minimized when numbers are equal: x=y=5.",
+    "Then sum of squares = 5^2 + 5^2 = 25+25=50.",
+    "So answer is 50.",
+    "Double-check: If x=0, y=10 => 0+100=100.",
+    "If x=10, y=0 => 100.",
+    "If x=3, y=7 => 9+49=58.",
+    "So 50 is minimum.",
+    "Yes."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

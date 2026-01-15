@@ -1,0 +1,31 @@
+{
+  "cot_content": "Mary and stool already have shoes, so chair needs 2 shoes.The puzzle: Mary has enough shoes to dress herself and stool. She has 2 shoes for herself? Actually Mary needs 2 shoes, stool needs 2, chair needs 2. She has enough for Mary and stool. So she has 4 shoes. To dress chair need 2 more. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool already have shoes, so chair needs 2 shoes.The puzzle: Mary has enough shoes to dress herself and stool.",
+    "She has 2 shoes for herself?",
+    "Actually Mary needs 2 shoes, stool needs 2, chair needs 2.",
+    "She has enough for Mary and stool.",
+    "So she has 4 shoes.",
+    "To dress chair need 2 more.",
+    "So answer 2."
+  ],
+  "seed": 67,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-11",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "so chair needs 2 shoes.",
+    "The puzzle: Mary has enough shoes to dress herself and stool.",
+    "She has 2 shoes for herself?",
+    "Actually Mary needs 2 shoes,",
+    "stool needs 2, chair needs 2.",
+    "She has enough for Mary and stool.",
+    "So she has 4 shoes.",
+    "To dress chair need 2 more.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

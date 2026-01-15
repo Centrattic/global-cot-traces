@@ -1,0 +1,39 @@
+{
+  "cot_content": "We need interpret. Majority of group: 4? Actually group: Albert, Carl, Bobby, Sammy. Albert is rescuing the three others from well. Majority = more than half = at least 3? So need rescue at least 3 of them. Conditions: Carl can't sit in a bucket with a snail (Sammy). So cannot bring Carl and Sammy together. Sammy wants a few moments in the well all to herself => cannot be with others? Likely Sammy can't share bucket with others. So she must be alone. So we need rescue Carl, Bobby, Sammy. We can take Bobby with Carl? Yes. First pull: bucket with Carl and Bobby. Second: Sammy alone. That's 2 pulls. Can we do 1? If we take all three together? Not allowed because Sammy can't share. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret. Majority of group: 4? Actually group: Albert, Carl, Bobby, Sammy. Albert is rescuing the three others from well. Majority = more than half = at least 3? So need rescue at least 3 of them. Conditions: Carl can't sit in a bucket with a snail (Sammy). So cannot bring Carl and Sammy together. Sammy wants a few moments in the well all to herself => cannot be with others? Likely Sammy can't share bucket with others. So she must be alone. So we need rescue Carl, Bobby, Sammy. We can take Bobby with Carl? Yes. First pull: bucket with Carl and Bobby. Second: Sammy alone. That's 2 pulls. Can we do 1? If we take all three together? Not allowed because Sammy can't share. So answer 2."
+  ],
+  "seed": 294,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret.",
+    "Majority of group: 4?",
+    "Actually group: Albert,",
+    "Carl, Bobby, Sammy.",
+    "Albert is rescuing the three others from well.",
+    "Majority = more than half = at least 3?",
+    "So need rescue at least 3 of them.",
+    "Conditions: Carl can't sit in a bucket with a snail (Sammy).",
+    "So cannot bring Carl and Sammy together.",
+    "Sammy wants a few moments in the well all to herself =>",
+    "cannot be with others?",
+    "Likely Sammy can't share bucket with others.",
+    "So she must be alone.",
+    "So we need rescue Carl,",
+    "Bobby, Sammy.",
+    "We can take Bobby with Carl?",
+    "Yes.",
+    "First pull: bucket with Carl and Bobby.",
+    "Second: Sammy alone.",
+    "That's 2 pulls.",
+    "Can we do 1?",
+    "If we take all three together?",
+    "Not allowed because Sammy can't share.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

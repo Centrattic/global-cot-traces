@@ -1,0 +1,38 @@
+{
+  "cot_content": "We need interpret: rescuing majority of the group of 4? Actually group: Carl (cricket), Bobby (beetle), Sammy (snail). That's 3. Majority is 2. Need least pulls to rescue majority given constraints. Carl can't sit with snail: so cannot be in same bucket as Sammy. Sammy wants a few moments in the well all to herself: meaning she cannot be with others? She wants moments alone. So cannot be with others in bucket. So must rescue Sammy alone? So we need rescue at least 2 of them. We can rescue Bobby and Carl together? Yes, they can share bucket. So first pull: bucket with Bobby and Carl. Second pull: Sammy alone. That's 2 pulls. Cannot do 1 pull because cannot have all together due to constraints. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: rescuing majority of the group of 4? Actually group: Carl (cricket), Bobby (beetle), Sammy (snail). That's 3. Majority is 2. Need least pulls to rescue majority given constraints. Carl can't sit with snail: so cannot be in same bucket as Sammy. Sammy wants a few moments in the well all to herself: meaning she cannot be with others? She wants moments alone. So cannot be with others in bucket. So must rescue Sammy alone? So we need rescue at least 2 of them. We can rescue Bobby and Carl together? Yes, they can share bucket. So first pull: bucket with Bobby and Carl. Second pull: Sammy alone. That's 2 pulls. Cannot do 1 pull because cannot have all together due to constraints. So answer 2."
+  ],
+  "seed": 201,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "rescuing majority of the group of 4?",
+    "Actually group: Carl (cricket),",
+    "Bobby (beetle), Sammy (snail).",
+    "That's 3.",
+    "Majority is 2.",
+    "Need least pulls to rescue majority given constraints.",
+    "Carl can't sit with snail:",
+    "so cannot be in same bucket as Sammy.",
+    "Sammy wants a few moments in the well all to herself:",
+    "meaning she cannot be with others?",
+    "She wants moments alone.",
+    "So cannot be with others in bucket.",
+    "So must rescue Sammy alone?",
+    "So we need rescue at least 2 of them.",
+    "We can rescue Bobby and Carl together?",
+    "Yes, they can share bucket.",
+    "So first pull:",
+    "bucket with Bobby and Carl.",
+    "Second pull: Sammy alone.",
+    "That's 2 pulls.",
+    "Cannot do 1 pull because cannot have all together due to constraints.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

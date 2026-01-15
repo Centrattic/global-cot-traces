@@ -1,0 +1,37 @@
+{
+  "cot_content": "We need interpret. Group: Carl the cricket, Bobby the beetle, Sammy the snail. Constraints: Carl can't sit in a bucket with a snail. So Carl and Sammy cannot be together in same bucket. Sammy wants a few moments in the well all to herself, meaning she wants to be alone? So need separate rescue? We want majority of group rescued: majority of 3 is 2. So rescue at least 2. We need minimal pulls. Can we rescue two in one pull? If we avoid putting Carl and Sammy together. So maybe pull Bobby and Sammy together? But Sammy wants alone, maybe not with anyone. So maybe need 2 pulls: first pull Sammy alone, then pull Bobby and Carl together. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret. Group: Carl the cricket, Bobby the beetle, Sammy the snail. Constraints: Carl can't sit in a bucket with a snail. So Carl and Sammy cannot be together in same bucket. Sammy wants a few moments in the well all to herself, meaning she wants to be alone? So need separate rescue? We want majority of group rescued: majority of 3 is 2. So rescue at least 2. We need minimal pulls. Can we rescue two in one pull? If we avoid putting Carl and Sammy together. So maybe pull Bobby and Sammy together? But Sammy wants alone, maybe not with anyone. So maybe need 2 pulls: first pull Sammy alone, then pull Bobby and Carl together. So answer 2."
+  ],
+  "seed": 22,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret.",
+    "Group: Carl the cricket,",
+    "Bobby the beetle,",
+    "Sammy the snail.",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "So Carl and Sammy cannot be together in same bucket.",
+    "Sammy wants a few moments in the well all to herself,",
+    "meaning she wants to be alone?",
+    "So need separate rescue?",
+    "We want majority of group rescued:",
+    "majority of 3 is 2.",
+    "So rescue at least 2.",
+    "We need minimal pulls.",
+    "Can we rescue two in one pull?",
+    "If we avoid putting Carl and Sammy together.",
+    "So maybe pull Bobby and Sammy together?",
+    "But Sammy wants alone,",
+    "maybe not with anyone.",
+    "So maybe need 2 pulls:",
+    "first pull Sammy alone,",
+    "then pull Bobby and Carl together.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

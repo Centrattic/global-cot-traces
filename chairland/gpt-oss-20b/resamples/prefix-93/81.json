@@ -1,0 +1,38 @@
+{
+  "cot_content": "Mary and stool already have shoes, so extra for chair?We need decide extra shoes needed: if Mary and stool already have shoes, chair needs? In chairland everything wears shoes. Mary has enough shoes to dress herself and stool. So she has enough for chair? If she has enough for herself and stool, that's 2 shoes. Chair needs 2 shoes. So she needs 2 extra? But she already has enough for herself and stool, not chair. So need 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool already have shoes, so extra for chair?We need decide extra shoes needed: if Mary and stool already have shoes, chair needs?",
+    "In chairland everything wears shoes.",
+    "Mary has enough shoes to dress herself and stool.",
+    "So she has enough for chair?",
+    "If she has enough for herself and stool, that's 2 shoes.",
+    "Chair needs 2 shoes.",
+    "So she needs 2 extra?",
+    "But she already has enough for herself and stool, not chair.",
+    "So need 2."
+  ],
+  "seed": 81,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-93",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "so extra for chair?",
+    "We need decide extra shoes needed:",
+    "if Mary and stool already have shoes,",
+    "chair needs?",
+    "In chairland everything wears shoes.",
+    "Mary has enough shoes to dress herself and stool.",
+    "So she has enough for chair?",
+    "If she has enough for herself and stool,",
+    "that's 2 shoes.",
+    "Chair needs 2 shoes.",
+    "So she needs 2 extra?",
+    "But she already has enough for herself and stool,",
+    "not chair.",
+    "So need 2."
+  ],
+  "correctness": false
+}

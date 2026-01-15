@@ -1,0 +1,27 @@
+{
+  "cot_content": "We have constraint x+y=10. Want minimize sum of squares. For real numbers, use method: x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy. So maximize xy to minimize sum. For fixed sum 10, product maximized when x=y=5. Then xy=25. So min sum = 100 - 2*25 = 50. Alternatively compute directly: 5^2+5^2=50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We have constraint x+y=10. Want minimize sum of squares. For real numbers, use method: x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy. So maximize xy to minimize sum. For fixed sum 10, product maximized when x=y=5. Then xy=25. So min sum = 100 - 2*25 = 50. Alternatively compute directly: 5^2+5^2=50. So answer: 50."
+  ],
+  "seed": 62,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We have constraint x+y=10.",
+    "Want minimize sum of squares.",
+    "For real numbers,",
+    "use method: x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy.",
+    "So maximize xy to minimize sum.",
+    "For fixed sum 10,",
+    "product maximized when x=y=5.",
+    "Then xy=25.",
+    "So min sum = 100 - 2*25 = 50.",
+    "Alternatively compute directly: 5^2+5^2=50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"1\", 7, \"4\"]"
+}

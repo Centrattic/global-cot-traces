@@ -1,0 +1,31 @@
+{
+  "cot_content": "We need interpret: group: Carl (cricket), Bobby (beetle), Sammy (snail). Conditions: Carl can't sit in a bucket with a snail. So can't be bucket together with Sammy. Sammy wants a few moments in well all to herself meaning she needs to be alone? So must rescue her separately. So we need minimal pulls to rescue majority (2 of 3). We can rescue Sammy alone first: 1 pull. Then need rescue majority: after that we have Carl and Bobby together: allowed. So total pulls: 2? Wait first pull Sammy alone = 1. Then pull bucket with Carl and Bobby together = 2. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: group: Carl (cricket), Bobby (beetle), Sammy (snail). Conditions: Carl can't sit in a bucket with a snail. So can't be bucket together with Sammy. Sammy wants a few moments in well all to herself meaning she needs to be alone? So must rescue her separately. So we need minimal pulls to rescue majority (2 of 3). We can rescue Sammy alone first: 1 pull. Then need rescue majority: after that we have Carl and Bobby together: allowed. So total pulls: 2? Wait first pull Sammy alone = 1. Then pull bucket with Carl and Bobby together = 2. So answer 2."
+  ],
+  "seed": 60,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "group: Carl (cricket),",
+    "Bobby (beetle), Sammy (snail).",
+    "Conditions: Carl can't sit in a bucket with a snail.",
+    "So can't be bucket together with Sammy.",
+    "Sammy wants a few moments in well all to herself meaning she needs to be alone?",
+    "So must rescue her separately.",
+    "So we need minimal pulls to rescue majority",
+    "(2 of 3).",
+    "We can rescue Sammy alone first: 1 pull.",
+    "Then need rescue majority:",
+    "after that we have Carl and Bobby together: allowed.",
+    "So total pulls: 2?",
+    "Wait first pull Sammy alone = 1.",
+    "Then pull bucket with Carl and Bobby together = 2.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

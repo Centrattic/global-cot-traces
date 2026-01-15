@@ -1,0 +1,34 @@
+{
+  "cot_content": "We need to interpret puzzle: Albert rescues Carl, Bobby, Sammy from well. Constraints: Carl can't sit in bucket with a snail. So Carl cannot be in same bucket as Sammy. Also Sammy wants a few moments all to herself: maybe she wants to be alone in the bucket? So she must be alone? So need to rescue majority of group (3). We need minimal pulls. Can we do in 1 pull? You could pick up all three? But Carl can't be with snail, so impossible. Could we do 2 pulls: first pull with Sammy alone, then pull with Carl and Bobby together. That rescues all 3. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to interpret puzzle: Albert rescues Carl, Bobby, Sammy from well. Constraints: Carl can't sit in bucket with a snail. So Carl cannot be in same bucket as Sammy. Also Sammy wants a few moments all to herself: maybe she wants to be alone in the bucket? So she must be alone? So need to rescue majority of group (3). We need minimal pulls. Can we do in 1 pull? You could pick up all three? But Carl can't be with snail, so impossible. Could we do 2 pulls: first pull with Sammy alone, then pull with Carl and Bobby together. That rescues all 3. So answer 2."
+  ],
+  "seed": 163,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to interpret puzzle:",
+    "Albert rescues Carl,",
+    "Bobby, Sammy from well.",
+    "Constraints: Carl can't sit in bucket with a snail.",
+    "So Carl cannot be in same bucket as Sammy.",
+    "Also Sammy wants a few moments all to herself:",
+    "maybe she wants to be alone in the bucket?",
+    "So she must be alone?",
+    "So need to rescue majority of group (3).",
+    "We need minimal pulls.",
+    "Can we do in 1 pull?",
+    "You could pick up all three?",
+    "But Carl can't be with snail,",
+    "so impossible.",
+    "Could we do 2 pulls:",
+    "first pull with Sammy alone,",
+    "then pull with Carl and Bobby together.",
+    "That rescues all 3.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

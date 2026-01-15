@@ -1,0 +1,27 @@
+{
+  "cot_content": "We are asked: Given x + y = 10, find minimum of x^2 + y^2. That's a classic: minimize sum of squares given sum fixed. Use x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy. So minimize x^2 + y^2 means maximize xy. For fixed sum 10, product maximized when x=y=5. Then xy=25, so x^2+y^2=100-2*25=100-50=50. Alternatively, directly: minimize sum of squares occurs when x=y=5. Then x^2+y^2=25+25=50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We are asked: Given x + y = 10, find minimum of x^2 + y^2. That's a classic: minimize sum of squares given sum fixed. Use x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy. So minimize x^2 + y^2 means maximize xy. For fixed sum 10, product maximized when x=y=5. Then xy=25, so x^2+y^2=100-2*25=100-50=50. Alternatively, directly: minimize sum of squares occurs when x=y=5. Then x^2+y^2=25+25=50. So answer: 50."
+  ],
+  "seed": 121,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We are asked:",
+    "Given x + y = 10, find minimum of x^2 + y^2.",
+    "That's a classic: minimize sum of squares given sum fixed.",
+    "Use x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy.",
+    "So minimize x^2 + y^2 means maximize xy.",
+    "For fixed sum 10,",
+    "product maximized when x=y=5.",
+    "Then xy=25, so x^2+y^2=100-2*25=100-50=50.",
+    "Alternatively, directly: minimize sum of squares occurs when x=y=5.",
+    "Then x^2+y^2=25+25=50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"1\", 7, \"4\"]"
+}

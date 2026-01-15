@@ -1,0 +1,29 @@
+{
+  "cot_content": "Mary and stool no longer need shoes means they are already dressed? She had enough shoes for herself and stool. Now need chair. If she had enough for herself and stool, that was 2 persons -> 2 pairs? For chair maybe no shoes? So extra shoes 0? Probably 0.",
+  "response_content": "0",
+  "sentences": [
+    "Mary and stool no longer need shoes means they are already dressed?",
+    "She had enough shoes for herself and stool.",
+    "Now need chair.",
+    "If she had enough for herself and stool, that was 2 persons -> 2 pairs?",
+    "For chair maybe no shoes?",
+    "So extra shoes 0?",
+    "Probably 0."
+  ],
+  "seed": 177,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes means they are already dressed?",
+    "She had enough shoes for herself and stool.",
+    "Now need chair.",
+    "If she had enough for herself and stool,",
+    "that was 2 persons -> 2 pairs?",
+    "For chair maybe no shoes?",
+    "So extra shoes 0?",
+    "Probably 0."
+  ],
+  "correctness": true
+}

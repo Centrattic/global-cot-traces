@@ -1,0 +1,40 @@
+{
+  "cot_content": "We need to interpret. There are 4 creatures: Albert? Actually Albert rescues. The group: Carl, Bobby, Sammy. They are in well. Constraints: Carl can't sit in bucket with a snail. Sammy wants a few moments all to herself. So probably we need to get majority (i.e., 2 of them) out. How many pulls? We can take one creature at a time? Bucket can hold perhaps one? But rule: can't take Carl with snail. So if we take Carl, can't bring Sammy. But we can take Sammy alone, then later Carl and Bobby together? Is Bobby allowed with snail? Yes Bobby beetle fine. So we can pull up bucket twice: first pull Sammy alone, second pull Carl and Bobby together. That rescues majority (3). So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to interpret. There are 4 creatures: Albert? Actually Albert rescues. The group: Carl, Bobby, Sammy. They are in well. Constraints: Carl can't sit in bucket with a snail. Sammy wants a few moments all to herself. So probably we need to get majority (i.e., 2 of them) out. How many pulls? We can take one creature at a time? Bucket can hold perhaps one? But rule: can't take Carl with snail. So if we take Carl, can't bring Sammy. But we can take Sammy alone, then later Carl and Bobby together? Is Bobby allowed with snail? Yes Bobby beetle fine. So we can pull up bucket twice: first pull Sammy alone, second pull Carl and Bobby together. That rescues majority (3). So answer 2."
+  ],
+  "seed": 285,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to interpret.",
+    "There are 4 creatures: Albert?",
+    "Actually Albert rescues.",
+    "The group: Carl,",
+    "Bobby, Sammy.",
+    "They are in well.",
+    "Constraints: Carl can't sit in bucket with a snail.",
+    "Sammy wants a few moments all to herself.",
+    "So probably we need to get majority (i.e.,",
+    "2 of them) out.",
+    "How many pulls?",
+    "We can take one creature at a time?",
+    "Bucket can hold perhaps one?",
+    "But rule: can't take Carl with snail.",
+    "So if we take Carl,",
+    "can't bring Sammy.",
+    "But we can take Sammy alone,",
+    "then later Carl and Bobby together?",
+    "Is Bobby allowed with snail?",
+    "Yes Bobby beetle fine.",
+    "So we can pull up bucket twice:",
+    "first pull Sammy alone,",
+    "second pull Carl and Bobby together.",
+    "That rescues majority (3).",
+    "So answer 2."
+  ],
+  "correctness": true
+}

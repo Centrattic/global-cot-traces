@@ -1,0 +1,26 @@
+{
+  "cot_content": "Problem: a+b=7, ab=10. Find a^3+b^3.\n\nWe know identity: a^3+b^3 = (a+b)^3 - 3ab(a+b). So compute: (7)^3 - 3*(10)*7 = 343 - 210 = 133.\n\nThus answer 133.\n\nBut check: a,b roots of x^2 - 7x +10 =0. Roots are 5 and 2. Then a^3+b^3 =125+8=133. Good.\n\nThus answer: 133.",
+  "response_content": "Using the identity  \n\n\\[\na^3+b^3=(a+b)^3-3ab(a+b),\n\\]\n\nand substituting \\(a+b=7\\) and \\(ab=10\\):\n\n\\[\na^3+b^3=7^3-3\\cdot10\\cdot7=343-210=133.\n\\]\n\n(Indeed, the numbers are \\(a=5,\\; b=2\\), and \\(5^3+2^3=125+8=133\\).)",
+  "sentences": [
+    "Problem: a+b=7, ab=10. Find a^3+b^3.\n\nWe know identity: a^3+b^3 = (a+b)^3 - 3ab(a+b). So compute: (7)^3 - 3*(10)*7 = 343 - 210 = 133.\n\nThus answer 133.\n\nBut check: a,b roots of x^2 - 7x +10 =0. Roots are 5 and 2. Then a^3+b^3 =125+8=133. Good.\n\nThus answer: 133."
+  ],
+  "seed": 221,
+  "prompt_index": "cubes",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "133",
+  "chunked_cot_content": [
+    "Problem: a+b=7, ab=10.",
+    "Find a^3+b^3.",
+    "We know identity: a^3+b^3 = (a+b)^3 - 3ab(a+b).",
+    "So compute: (7)^3 - 3*(10)*7 = 343 - 210 = 133.",
+    "Thus answer 133.",
+    "But check: a,b roots of x^2 - 7x +10 =0.",
+    "Roots are 5 and 2.",
+    "Then a^3+b^3 =125+8=133.",
+    "Good.",
+    "Thus answer: 133."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"0\", 4, \"3\", 6, \"2\", 8, \"3\"]"
+}

@@ -1,0 +1,24 @@
+{
+  "cot_content": "She has enough shoes for herself and stool. To dress chair need 2 shoes? Chairs need shoes? She doesn't need shoes now. So need 2.",
+  "response_content": "2",
+  "sentences": [
+    "She has enough shoes for herself and stool.",
+    "To dress chair need 2 shoes?",
+    "Chairs need shoes?",
+    "She doesn't need shoes now.",
+    "So need 2."
+  ],
+  "seed": 839,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "She has enough shoes for herself and stool.",
+    "To dress chair need 2 shoes?",
+    "Chairs need shoes?",
+    "She doesn't need shoes now.",
+    "So need 2."
+  ],
+  "correctness": false
+}

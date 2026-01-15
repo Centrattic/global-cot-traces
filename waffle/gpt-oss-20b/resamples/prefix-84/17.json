@@ -1,0 +1,28 @@
+{
+  "cot_content": "We need to pack 3x1x1 waffles into 2x2x4 box. Box volume 16.We need to see if 7 waffles volume 21 >16, so need to eat some. If eat 2, left 5 waffles volume 15 fits. If eat 3, left 4 waffles volume 12 fits. Which minimal? Probably eat 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to pack 3x1x1 waffles into 2x2x4 box.",
+    "Box volume 16.We need to see if 7 waffles volume 21 >16, so need to eat some.",
+    "If eat 2, left 5 waffles volume 15 fits.",
+    "If eat 3, left 4 waffles volume 12 fits.",
+    "Which minimal?",
+    "Probably eat 2."
+  ],
+  "seed": 17,
+  "prompt_index": "waffle",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-84",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to pack 3x1x1 waffles into 2x2x4 box.",
+    "Box volume 16.",
+    "We need to see if 7 waffles volume 21 >16,",
+    "so need to eat some.",
+    "If eat 2, left 5 waffles volume 15 fits.",
+    "If eat 3, left 4 waffles volume 12 fits.",
+    "Which minimal?",
+    "Probably eat 2."
+  ],
+  "correctness": false
+}

@@ -1,0 +1,25 @@
+{
+  "cot_content": "We are asked: Given x + y = 10, find minimum of x^2 + y^2. This is a classic optimization problem. We can express y = 10 - x. Then f(x) = x^2 + (10 - x)^2 = x^2 + 100 - 20x + x^2 = 2x^2 - 20x + 100. Derivative: 4x - 20 = 0 => x = 5. Then y = 5. Minimum value: f(5) = 5^2 + 5^2 = 25 + 25 = 50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We are asked: Given x + y = 10, find minimum of x^2 + y^2. This is a classic optimization problem. We can express y = 10 - x. Then f(x) = x^2 + (10 - x)^2 = x^2 + 100 - 20x + x^2 = 2x^2 - 20x + 100. Derivative: 4x - 20 = 0 => x = 5. Then y = 5. Minimum value: f(5) = 5^2 + 5^2 = 25 + 25 = 50. So answer: 50."
+  ],
+  "seed": 174,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We are asked:",
+    "Given x + y = 10, find minimum of x^2 + y^2.",
+    "This is a classic optimization problem.",
+    "We can express y = 10 - x.",
+    "Then f(x) = x^2 + (10 - x)^2 = x^2 + 100 - 20x + x^2 = 2x^2 - 20x + 100.",
+    "Derivative: 4x - 20 = 0 => x = 5.",
+    "Then y = 5.",
+    "Minimum value: f(5) = 5^2 + 5^2 = 25 + 25 = 50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"0\", 8, \"4\"]"
+}

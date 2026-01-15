@@ -1,0 +1,42 @@
+{
+  "cot_content": "We need interpret puzzle. Albert rescuing Carl, Bobby, Sammy. Constraints: Carl can't sit in bucket with a snail. So Carl cannot be in same bucket as Sammy. Sammy wants a few moments in the well all to herself. Means she wants to be alone in bucket? She wants some time alone before rescue? So maybe she must be taken alone first. Then majority (at least 2 of 3) rescued. We need least number of pulls to rescue majority. If we take Sammy alone first: pull up bucket with Sammy only. Then remaining Carl and Bobby can be taken together? But Carl can't sit with snail, no snail left. So second pull with Carl and Bobby. That rescues all 3. That's 2 pulls. Could we do in 1? Only if we can rescue majority in one pull but constraints? If we pull all three together, violates Carl-snake. So need at least 2 pulls. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret puzzle. Albert rescuing Carl, Bobby, Sammy. Constraints: Carl can't sit in bucket with a snail. So Carl cannot be in same bucket as Sammy. Sammy wants a few moments in the well all to herself. Means she wants to be alone in bucket? She wants some time alone before rescue? So maybe she must be taken alone first. Then majority (at least 2 of 3) rescued. We need least number of pulls to rescue majority. If we take Sammy alone first: pull up bucket with Sammy only. Then remaining Carl and Bobby can be taken together? But Carl can't sit with snail, no snail left. So second pull with Carl and Bobby. That rescues all 3. That's 2 pulls. Could we do in 1? Only if we can rescue majority in one pull but constraints? If we pull all three together, violates Carl-snake. So need at least 2 pulls. So answer 2."
+  ],
+  "seed": 88,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret puzzle.",
+    "Albert rescuing Carl,",
+    "Bobby, Sammy.",
+    "Constraints: Carl can't sit in bucket with a snail.",
+    "So Carl cannot be in same bucket as Sammy.",
+    "Sammy wants a few moments in the well all to herself.",
+    "Means she wants to be alone in bucket?",
+    "She wants some time alone before rescue?",
+    "So maybe she must be taken alone first.",
+    "Then majority",
+    "(at least 2 of 3)",
+    "rescued.",
+    "We need least number of pulls to rescue majority.",
+    "If we take Sammy alone first:",
+    "pull up bucket with Sammy only.",
+    "Then remaining Carl and Bobby can be taken together?",
+    "But Carl can't sit with snail,",
+    "no snail left.",
+    "So second pull with Carl and Bobby.",
+    "That rescues all 3.",
+    "That's 2 pulls.",
+    "Could we do in 1?",
+    "Only if we can rescue majority in one pull but constraints?",
+    "If we pull all three together,",
+    "violates Carl-snake.",
+    "So need at least 2 pulls.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

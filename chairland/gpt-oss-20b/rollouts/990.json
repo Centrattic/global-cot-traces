@@ -1,0 +1,22 @@
+{
+  "cot_content": "She and stool no longer need shoes. She had enough for herself and stool. After removing, extra shoes for chair could be 0 or 2. Likely 0.",
+  "response_content": "0",
+  "sentences": [
+    "She and stool no longer need shoes.",
+    "She had enough for herself and stool.",
+    "After removing, extra shoes for chair could be 0 or 2.",
+    "Likely 0."
+  ],
+  "seed": 990,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "She and stool no longer need shoes.",
+    "She had enough for herself and stool.",
+    "After removing, extra shoes for chair could be 0 or 2.",
+    "Likely 0."
+  ],
+  "correctness": true
+}

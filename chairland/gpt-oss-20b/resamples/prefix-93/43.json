@@ -1,0 +1,38 @@
+{
+  "cot_content": "Mary and stool already have shoes, so extra for chair?We need to determine if chair needs extra shoes. Mary and stool no longer need shoes. So chair might need? If chair already has shoes? Not specified. In chairland everything wears shoes. Mary has enough shoes for herself and stool. How many extra for chair? If chair already has shoes? Not given. Likely 0.",
+  "response_content": "0",
+  "sentences": [
+    "Mary and stool already have shoes, so extra for chair?We need to determine if chair needs extra shoes.",
+    "Mary and stool no longer need shoes.",
+    "So chair might need?",
+    "If chair already has shoes?",
+    "Not specified.",
+    "In chairland everything wears shoes.",
+    "Mary has enough shoes for herself and stool.",
+    "How many extra for chair?",
+    "If chair already has shoes?",
+    "Not given.",
+    "Likely 0."
+  ],
+  "seed": 43,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-93",
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "so extra for chair?",
+    "We need to determine if chair needs extra shoes.",
+    "Mary and stool no longer need shoes.",
+    "So chair might need?",
+    "If chair already has shoes?",
+    "Not specified.",
+    "In chairland everything wears shoes.",
+    "Mary has enough shoes for herself and stool.",
+    "How many extra for chair?",
+    "If chair already has shoes?",
+    "Not given.",
+    "Likely 0."
+  ],
+  "correctness": true
+}

@@ -1,0 +1,35 @@
+{
+  "cot_content": "We need interpret: Albert pulls bucket up, carrying rescue. He can bring some together? Constraints: Carl can't sit with snail. So Carl and Sammy cannot be in same bucket. Sammy wants a few moments alone. So she wants to be alone? So we need rescue majority of group: group of 3? majority means at least 2. So need rescue at least 2 of them. But constraints: can't bring Carl with Sammy. So we could bring Carl and Bobby together, then later bring Sammy. That's two pulls. Could we do one pull? If we bring all 3 together, violates Carl-snail constraint. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: Albert pulls bucket up, carrying rescue. He can bring some together? Constraints: Carl can't sit with snail. So Carl and Sammy cannot be in same bucket. Sammy wants a few moments alone. So she wants to be alone? So we need rescue majority of group: group of 3? majority means at least 2. So need rescue at least 2 of them. But constraints: can't bring Carl with Sammy. So we could bring Carl and Bobby together, then later bring Sammy. That's two pulls. Could we do one pull? If we bring all 3 together, violates Carl-snail constraint. So answer 2."
+  ],
+  "seed": 39,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "Albert pulls bucket up,",
+    "carrying rescue.",
+    "He can bring some together?",
+    "Constraints: Carl can't sit with snail.",
+    "So Carl and Sammy cannot be in same bucket.",
+    "Sammy wants a few moments alone.",
+    "So she wants to be alone?",
+    "So we need rescue majority of group:",
+    "group of 3?",
+    "majority means at least 2.",
+    "So need rescue at least 2 of them.",
+    "But constraints: can't bring Carl with Sammy.",
+    "So we could bring Carl and Bobby together,",
+    "then later bring Sammy.",
+    "That's two pulls.",
+    "Could we do one pull?",
+    "If we bring all 3 together,",
+    "violates Carl-snail constraint.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

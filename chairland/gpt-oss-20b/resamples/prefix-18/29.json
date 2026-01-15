@@ -1,0 +1,27 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair needs shoes.We need compute extra shoes needed to dress chair. Mary has enough shoes for herself and stool. So how many shoes chair needs? If chair needs shoes, presumably two shoes. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair needs shoes.We need compute extra shoes needed to dress chair.",
+    "Mary has enough shoes for herself and stool.",
+    "So how many shoes chair needs?",
+    "If chair needs shoes, presumably two shoes.",
+    "So answer 2."
+  ],
+  "seed": 29,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-18",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair needs shoes.",
+    "We need compute extra shoes needed to dress chair.",
+    "Mary has enough shoes for herself and stool.",
+    "So how many shoes chair needs?",
+    "If chair needs shoes,",
+    "presumably two shoes.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

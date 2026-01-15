@@ -1,0 +1,33 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair.We need determine if chair needs shoes. In chairland everything wears shoes. Mary and stool no longer need shoes, so chair does. She has enough shoes to dress herself and stool. How many extra shoes needed for chair? She has enough for her and stool, but not for chair, so needs 2 extra shoes. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair.We need determine if chair needs shoes.",
+    "In chairland everything wears shoes.",
+    "Mary and stool no longer need shoes, so chair does.",
+    "She has enough shoes to dress herself and stool.",
+    "How many extra shoes needed for chair?",
+    "She has enough for her and stool, but not for chair, so needs 2 extra shoes.",
+    "So answer 2."
+  ],
+  "seed": 10,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-76",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair.",
+    "We need determine if chair needs shoes.",
+    "In chairland everything wears shoes.",
+    "Mary and stool no longer need shoes,",
+    "so chair does.",
+    "She has enough shoes to dress herself and stool.",
+    "How many extra shoes needed for chair?",
+    "She has enough for her and stool,",
+    "but not for chair,",
+    "so needs 2 extra shoes.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

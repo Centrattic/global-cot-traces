@@ -1,0 +1,50 @@
+{
+  "timestamp": "2025-12-27T17:36:55.994099",
+  "flowchart_name": "config-waffle-prediction_1000_flowchart",
+  "correlations": {
+    "current": {
+      "correlation": 0.645781552560759,
+      "p_value": 4.172794465202141e-25,
+      "n_points": 201
+    },
+    "strict_substring": {
+      "correlation": 0.4601248784310998,
+      "p_value": 5.606200954526055e-12,
+      "n_points": 202
+    },
+    "unweighted": {
+      "correlation": 0.6301982661939756,
+      "p_value": 1.5526480205142406e-23,
+      "n_points": 200
+    },
+    "ignore_entropy": {
+      "correlation": 0.4488113804147783,
+      "p_value": 2.0983726530137884e-11,
+      "n_points": 202
+    },
+    "no_balance": {
+      "correlation": 0.645781552560759,
+      "p_value": 4.172794465202141e-25,
+      "n_points": 201
+    },
+    "no_sliding": {
+      "correlation": 0.5762140899177741,
+      "p_value": 3.5557462868495e-19,
+      "n_points": 201
+    },
+    "use_all_rollouts": {
+      "correlation": 0.5245175741305654,
+      "p_value": 1.1280280359978531e-15,
+      "n_points": 202
+    }
+  },
+  "ablation_methods": [
+    "current",
+    "strict_substring",
+    "unweighted",
+    "ignore_entropy",
+    "no_balance",
+    "no_sliding",
+    "use_all_rollouts"
+  ]
+}

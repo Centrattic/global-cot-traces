@@ -1,0 +1,18 @@
+{
+  "cot_content": "We have $a + b = 7$ and $ab = 10$.\n\nWe want",
+  "response_content": "",
+  "sentences": [
+    "We have $a + b = 7$ and $ab = 10$.\n\nWe want"
+  ],
+  "seed": 210,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "We have $a + b = 7$ and $ab = 10$.",
+    "We want"
+  ],
+  "correctness": false,
+  "multi_algorithm": "None"
+}

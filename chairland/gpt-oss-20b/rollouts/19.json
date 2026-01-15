@@ -1,0 +1,37 @@
+{
+  "cot_content": "Mary has shoes for herself and stool. She can use them. She no longer needs shoes for herself and stool => she can give all shoes away. For chair need? She has none left? But she had enough for herself and stool. She can give those away. Chair needs shoes. She has none. So need 2 extra shoes. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary has shoes for herself and stool.",
+    "She can use them.",
+    "She no longer needs shoes for herself and stool => she can give all shoes away.",
+    "For chair need?",
+    "She has none left?",
+    "But she had enough for herself and stool.",
+    "She can give those away.",
+    "Chair needs shoes.",
+    "She has none.",
+    "So need 2 extra shoes.",
+    "Output 2."
+  ],
+  "seed": 19,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary has shoes for herself and stool.",
+    "She can use them.",
+    "She no longer needs shoes for herself and stool =>",
+    "she can give all shoes away.",
+    "For chair need?",
+    "She has none left?",
+    "But she had enough for herself and stool.",
+    "She can give those away.",
+    "Chair needs shoes.",
+    "She has none.",
+    "So need 2 extra shoes.",
+    "Output 2."
+  ],
+  "correctness": false
+}

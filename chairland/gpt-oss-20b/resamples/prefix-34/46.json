@@ -1,0 +1,18 @@
+{
+  "cot_content": "We need interpret. Mary has enough shoes to dress up herself and her stool.",
+  "response_content": "0",
+  "sentences": [
+    "We need interpret.",
+    "Mary has enough shoes to dress up herself and her stool."
+  ],
+  "seed": 46,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-34",
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need interpret.",
+    "Mary has enough shoes to dress up herself and her stool."
+  ],
+  "correctness": true
+}

@@ -1,0 +1,39 @@
+{
+  "cot_content": "We need interpret puzzle: They are in a well. Albert has bucket to pull up. Conditions: Carl cannot sit in a bucket with a snail. So cannot rescue Carl and Sammy together. Sammy wants a few moments alone: implies she wants to be rescued alone? So must pull bucket twice: first pull Sammy alone, then pull the rest? But majority of group: group of 3. Majority is 2. So need rescue at least 2. Could we pull bucket twice: first pull up Sammy alone, then pull up Carl and Bobby together. That satisfies Carl not with snail, Sammy alone. So 2 pulls. Could we do 1? If we pull all three together, violates Carl with snail. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret puzzle: They are in a well. Albert has bucket to pull up. Conditions: Carl cannot sit in a bucket with a snail. So cannot rescue Carl and Sammy together. Sammy wants a few moments alone: implies she wants to be rescued alone? So must pull bucket twice: first pull Sammy alone, then pull the rest? But majority of group: group of 3. Majority is 2. So need rescue at least 2. Could we pull bucket twice: first pull up Sammy alone, then pull up Carl and Bobby together. That satisfies Carl not with snail, Sammy alone. So 2 pulls. Could we do 1? If we pull all three together, violates Carl with snail. So answer 2."
+  ],
+  "seed": 110,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret puzzle:",
+    "They are in a well.",
+    "Albert has bucket to pull up.",
+    "Conditions: Carl cannot sit in a bucket with a snail.",
+    "So cannot rescue Carl and Sammy together.",
+    "Sammy wants a few moments alone:",
+    "implies she wants to be rescued alone?",
+    "So must pull bucket twice:",
+    "first pull Sammy alone,",
+    "then pull the rest?",
+    "But majority of group:",
+    "group of 3.",
+    "Majority is 2.",
+    "So need rescue at least 2.",
+    "Could we pull bucket twice:",
+    "first pull up Sammy alone,",
+    "then pull up Carl and Bobby together.",
+    "That satisfies Carl not with snail,",
+    "Sammy alone.",
+    "So 2 pulls.",
+    "Could we do 1?",
+    "If we pull all three together,",
+    "violates Carl with snail.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

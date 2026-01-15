@@ -1,0 +1,30 @@
+{
+  "cot_content": "We have 4 individuals: Albert (rescue guy), Carl, Bobby, Sammy. Conditions: Carl can't sit in a bucket with a snail. Sammy wants a few moments in the well all to herself. \"Rescue the majority of the group\" meaning at least 3 of 4? Majority of 4 is 3. So need to rescue at least 3. Need minimize pulls. Likely 2 pulls. You can take Bobby and Carl together (no snail). Then later take Sammy alone. That's 2 pulls. 1 pull impossible because you can't take all 3 together due snail restriction. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have 4 individuals: Albert (rescue guy), Carl, Bobby, Sammy. Conditions: Carl can't sit in a bucket with a snail. Sammy wants a few moments in the well all to herself. \"Rescue the majority of the group\" meaning at least 3 of 4? Majority of 4 is 3. So need to rescue at least 3. Need minimize pulls. Likely 2 pulls. You can take Bobby and Carl together (no snail). Then later take Sammy alone. That's 2 pulls. 1 pull impossible because you can't take all 3 together due snail restriction. So answer 2."
+  ],
+  "seed": 193,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have 4 individuals:",
+    "Albert (rescue guy),",
+    "Carl, Bobby, Sammy.",
+    "Conditions: Carl can't sit in a bucket with a snail.",
+    "Sammy wants a few moments in the well all to herself.",
+    "\"Rescue the majority of the group\" meaning at least 3 of 4?",
+    "Majority of 4 is 3.",
+    "So need to rescue at least 3.",
+    "Need minimize pulls.",
+    "Likely 2 pulls.",
+    "You can take Bobby and Carl together (no snail).",
+    "Then later take Sammy alone.",
+    "That's 2 pulls.",
+    "1 pull impossible because you can't take all 3 together due snail restriction.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

@@ -1,0 +1,27 @@
+{
+  "cot_content": "We need to solve: given x + y = 10, find minimum of x^2 + y^2. This is a classic optimization: For fixed sum, sum of squares minimized when x = y = 5. Then x^2 + y^2 = 5^2 + 5^2 = 25 + 25 = 50. So answer: 50.\n\nWe are told: Return only the answer, which is one number. So just \"50\".",
+  "response_content": "50",
+  "sentences": [
+    "We need to solve: given x + y = 10, find minimum of x^2 + y^2. This is a classic optimization: For fixed sum, sum of squares minimized when x = y = 5. Then x^2 + y^2 = 5^2 + 5^2 = 25 + 25 = 50. So answer: 50.\n\nWe are told: Return only the answer, which is one number. So just \"50\"."
+  ],
+  "seed": 19,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to solve:",
+    "given x + y = 10, find minimum of x^2 + y^2.",
+    "This is a classic optimization:",
+    "For fixed sum,",
+    "sum of squares minimized when x = y = 5.",
+    "Then x^2 + y^2 = 5^2 + 5^2 = 25 + 25 = 50.",
+    "So answer: 50.",
+    "We are told:",
+    "Return only the answer,",
+    "which is one number.",
+    "So just \"50\"."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

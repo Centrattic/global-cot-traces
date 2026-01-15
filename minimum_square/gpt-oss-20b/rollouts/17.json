@@ -1,0 +1,28 @@
+{
+  "cot_content": "We need to find minimum of x^2 + y^2 given x + y = 10. Classic. Use method: minimize sum of squares given sum fixed. For real numbers, the minimum occurs when x = y = 5. Then sum of squares = 5^2 + 5^2 = 50. Alternatively, use Lagrange multiplier: minimize f = x^2 + y^2 subject to x + y = 10. Then gradient: 2x = λ, 2y = λ => x = y. Then x + y = 10 => 2x = 10 => x = 5, y = 5. f=50. So answer is 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to find minimum of x^2 + y^2 given x + y = 10. Classic. Use method: minimize sum of squares given sum fixed. For real numbers, the minimum occurs when x = y = 5. Then sum of squares = 5^2 + 5^2 = 50. Alternatively, use Lagrange multiplier: minimize f = x^2 + y^2 subject to x + y = 10. Then gradient: 2x = λ, 2y = λ => x = y. Then x + y = 10 => 2x = 10 => x = 5, y = 5. f=50. So answer is 50."
+  ],
+  "seed": 17,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to find minimum of x^2 + y^2 given x + y = 10.",
+    "Classic.",
+    "Use method: minimize sum of squares given sum fixed.",
+    "For real numbers,",
+    "the minimum occurs when x = y = 5.",
+    "Then sum of squares = 5^2 + 5^2 = 50.",
+    "Alternatively, use Lagrange multiplier:",
+    "minimize f = x^2 + y^2 subject to x + y = 10.",
+    "Then gradient: 2x = λ, 2y = λ => x = y.",
+    "Then x + y = 10 => 2x = 10 => x = 5, y = 5.",
+    "f=50.",
+    "So answer is 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\", 7, \"2\", 12, \"4\"]"
+}

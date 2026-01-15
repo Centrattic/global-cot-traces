@@ -1,0 +1,39 @@
+{
+  "cot_content": "Mary and stool already have shoes, but they no longer need them. Chair needs shoes; extra shoes needed = 2 or 0.We need decide. She has enough shoes to dress herself and stool. That means she has at least 2 shoes? She has enough to dress her and stool: possibly 4? But she doesn't need them. Chair needs shoes: need 2 shoes. If she has shoes left? She has enough shoes: maybe she has at least 2 remaining. So extra shoes needed = 0.",
+  "response_content": "0",
+  "sentences": [
+    "Mary and stool already have shoes, but they no longer need them.",
+    "Chair needs shoes; extra shoes needed = 2 or 0.We need decide.",
+    "She has enough shoes to dress herself and stool.",
+    "That means she has at least 2 shoes?",
+    "She has enough to dress her and stool: possibly 4?",
+    "But she doesn't need them.",
+    "Chair needs shoes: need 2 shoes.",
+    "If she has shoes left?",
+    "She has enough shoes: maybe she has at least 2 remaining.",
+    "So extra shoes needed = 0."
+  ],
+  "seed": 92,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-16",
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "but they no longer need them.",
+    "Chair needs shoes;",
+    "extra shoes needed = 2 or 0.",
+    "We need decide.",
+    "She has enough shoes to dress herself and stool.",
+    "That means she has at least 2 shoes?",
+    "She has enough to dress her and stool: possibly 4?",
+    "But she doesn't need them.",
+    "Chair needs shoes:",
+    "need 2 shoes.",
+    "If she has shoes left?",
+    "She has enough shoes:",
+    "maybe she has at least 2 remaining.",
+    "So extra shoes needed = 0."
+  ],
+  "correctness": true
+}

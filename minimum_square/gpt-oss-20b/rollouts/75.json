@@ -1,0 +1,32 @@
+{
+  "cot_content": "We are asked: Given x + y = 10, find minimum of x^2 + y^2. Classic: For given sum, sum of squares minimized when x=y=5. Then x^2+y^2 = 5^2+5^2=25+25=50. So answer is 50. However, check: In general, x^2 + y^2 = (x+y)^2 - 2xy => = 100 - 2xy. To minimize, maximize xy. For fixed sum, product maximized when equal. So xy max = (10/2)^2 = 25. Then 100 - 2*25 = 100 - 50 = 50. Yes. So answer: 50.\n\nReturn only number: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We are asked: Given x + y = 10, find minimum of x^2 + y^2. Classic: For given sum, sum of squares minimized when x=y=5. Then x^2+y^2 = 5^2+5^2=25+25=50. So answer is 50. However, check: In general, x^2 + y^2 = (x+y)^2 - 2xy => = 100 - 2xy. To minimize, maximize xy. For fixed sum, product maximized when equal. So xy max = (10/2)^2 = 25. Then 100 - 2*25 = 100 - 50 = 50. Yes. So answer: 50.\n\nReturn only number: 50."
+  ],
+  "seed": 75,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We are asked:",
+    "Given x + y = 10, find minimum of x^2 + y^2.",
+    "Classic: For given sum,",
+    "sum of squares minimized when x=y=5.",
+    "Then x^2+y^2 = 5^2+5^2=25+25=50.",
+    "So answer is 50.",
+    "However, check: In general,",
+    "x^2 + y^2 = (x+y)^2 - 2xy => = 100 - 2xy.",
+    "To minimize, maximize xy.",
+    "For fixed sum,",
+    "product maximized when equal.",
+    "So xy max = (10/2)^2 = 25.",
+    "Then 100 - 2*25 = 100 - 50 = 50.",
+    "Yes.",
+    "So answer: 50.",
+    "Return only number: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\", 8, \"1\", 15, \"4\"]"
+}

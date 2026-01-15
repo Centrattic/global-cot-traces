@@ -1,0 +1,30 @@
+{
+  "cot_content": "We need to minimize x^2 + y^2 subject to x + y = 10. Classic problem: minimize sum of squares given fixed sum. For real numbers. Use that (x + y)^2 = x^2 + y^2 + 2xy = 100 => x^2 + y^2 = 100 - 2xy. So minimize x^2 + y^2 corresponds to maximizing xy. But given sum fixed, maximum product occurs when x = y = 5. Then xy = 25. So x^2 + y^2 = 100 - 2*25 = 100 - 50 = 50. Alternatively directly compute: x^2 + y^2 = (x + y)^2 - 2xy = 100 - 2xy. Max xy = (sum/2)^2 = 25. So min sum squares = 50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to minimize x^2 + y^2 subject to x + y = 10. Classic problem: minimize sum of squares given fixed sum. For real numbers. Use that (x + y)^2 = x^2 + y^2 + 2xy = 100 => x^2 + y^2 = 100 - 2xy. So minimize x^2 + y^2 corresponds to maximizing xy. But given sum fixed, maximum product occurs when x = y = 5. Then xy = 25. So x^2 + y^2 = 100 - 2*25 = 100 - 50 = 50. Alternatively directly compute: x^2 + y^2 = (x + y)^2 - 2xy = 100 - 2xy. Max xy = (sum/2)^2 = 25. So min sum squares = 50. So answer: 50."
+  ],
+  "seed": 28,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to minimize x^2 + y^2 subject to x + y = 10.",
+    "Classic problem: minimize sum of squares given fixed sum.",
+    "For real numbers.",
+    "Use that (x + y)^2 = x^2 + y^2 + 2xy = 100 => x^2 + y^2 = 100 - 2xy.",
+    "So minimize x^2 + y^2 corresponds to maximizing xy.",
+    "But given sum fixed,",
+    "maximum product occurs when x = y = 5.",
+    "Then xy = 25.",
+    "So x^2 + y^2 = 100 - 2*25 = 100 - 50 = 50.",
+    "Alternatively directly compute:",
+    "x^2 + y^2 = (x + y)^2 - 2xy = 100 - 2xy.",
+    "Max xy = (sum/2)^2 = 25.",
+    "So min sum squares = 50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"1\", 7, \"4\", 11, \"1\", 14, \"4\"]"
+}

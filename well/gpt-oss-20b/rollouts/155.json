@@ -1,0 +1,39 @@
+{
+  "cot_content": "We need interpret: Albert rescues Carl, Bobby, Sammy. Constraints: Carl can't sit in bucket with a snail (Sammy). Sammy wants a few moments in the well all to herself - meaning she must be alone? So need number of bucket pulls to rescue majority (at least 2). We can pull up bucket multiple times. Initially all three are in well? He can pull up bucket containing some. If he pulls up with Sammy alone, that's one pull. Then remaining two (Carl and Bobby) can be pulled together? But Carl cannot be with snail, but snail is gone. So second pull. That's two pulls. Could we do in one? Maybe pull all three together? But violates rule. So least is 2. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: Albert rescues Carl, Bobby, Sammy. Constraints: Carl can't sit in bucket with a snail (Sammy). Sammy wants a few moments in the well all to herself - meaning she must be alone? So need number of bucket pulls to rescue majority (at least 2). We can pull up bucket multiple times. Initially all three are in well? He can pull up bucket containing some. If he pulls up with Sammy alone, that's one pull. Then remaining two (Carl and Bobby) can be pulled together? But Carl cannot be with snail, but snail is gone. So second pull. That's two pulls. Could we do in one? Maybe pull all three together? But violates rule. So least is 2. Output 2."
+  ],
+  "seed": 155,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "Albert rescues Carl,",
+    "Bobby, Sammy.",
+    "Constraints: Carl can't sit in bucket with a snail (Sammy).",
+    "Sammy wants a few moments in the well all to herself - meaning she must be alone?",
+    "So need number of bucket pulls to rescue majority",
+    "(at least 2).",
+    "We can pull up bucket multiple times.",
+    "Initially all three are in well?",
+    "He can pull up bucket containing some.",
+    "If he pulls up with Sammy alone,",
+    "that's one pull.",
+    "Then remaining two",
+    "(Carl and Bobby)",
+    "can be pulled together?",
+    "But Carl cannot be with snail,",
+    "but snail is gone.",
+    "So second pull.",
+    "That's two pulls.",
+    "Could we do in one?",
+    "Maybe pull all three together?",
+    "But violates rule.",
+    "So least is 2.",
+    "Output 2."
+  ],
+  "correctness": true
+}

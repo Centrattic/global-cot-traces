@@ -1,0 +1,38 @@
+{
+  "cot_content": "We have 4 creatures: Carl, Bobby, Sammy. Albert pulls bucket up. Constraints: Carl can't sit in bucket with a snail (so cannot be in same bucket as Sammy). Sammy wants a few moments alone, meaning she wants to be rescued separately? Likely she wants a bucket alone. Need majority of group rescued (at least 3). Minimum pulls? If pull 1: can rescue 3 but Carl can't with Sammy. So cannot rescue Carl and Sammy together. Also Sammy wants alone, so if we pull one bucket, we could bring Bobby and Carl together, but Sammy left. That's 2 rescued, not majority. If we pull 2 times: first pull Bobby and Carl, second pull Sammy alone. That's 3. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have 4 creatures: Carl, Bobby, Sammy. Albert pulls bucket up. Constraints: Carl can't sit in bucket with a snail (so cannot be in same bucket as Sammy). Sammy wants a few moments alone, meaning she wants to be rescued separately? Likely she wants a bucket alone. Need majority of group rescued (at least 3). Minimum pulls? If pull 1: can rescue 3 but Carl can't with Sammy. So cannot rescue Carl and Sammy together. Also Sammy wants alone, so if we pull one bucket, we could bring Bobby and Carl together, but Sammy left. That's 2 rescued, not majority. If we pull 2 times: first pull Bobby and Carl, second pull Sammy alone. That's 3. So answer 2."
+  ],
+  "seed": 55,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have 4 creatures:",
+    "Carl, Bobby, Sammy.",
+    "Albert pulls bucket up.",
+    "Constraints: Carl can't sit in bucket with a snail",
+    "(so cannot be in same bucket as Sammy).",
+    "Sammy wants a few moments alone,",
+    "meaning she wants to be rescued separately?",
+    "Likely she wants a bucket alone.",
+    "Need majority of group rescued",
+    "(at least 3).",
+    "Minimum pulls?",
+    "If pull 1: can rescue 3 but Carl can't with Sammy.",
+    "So cannot rescue Carl and Sammy together.",
+    "Also Sammy wants alone,",
+    "so if we pull one bucket,",
+    "we could bring Bobby and Carl together,",
+    "but Sammy left.",
+    "That's 2 rescued, not majority.",
+    "If we pull 2 times:",
+    "first pull Bobby and Carl,",
+    "second pull Sammy alone.",
+    "That's 3.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

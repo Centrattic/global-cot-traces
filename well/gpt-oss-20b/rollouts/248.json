@@ -1,0 +1,39 @@
+{
+  "cot_content": "We need interpret: 3 animals: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail. So bucket cannot contain both Carl and Sammy together. Also Sammy wants a few moments in the well all to herself. That likely means Sammy must be rescued alone? So need separate trips. We want majority of group rescued: majority of 3 = 2. So at least 2 rescued. Least pulls? If we rescue Sammy alone (1 pull). Then remaining two: Carl and Bobby. They can go together. But bucket can hold both? No snail issue. So second pull. So total 2 pulls. Could we do 1 pull? If we could rescue all three together, violates snail condition. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: 3 animals: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail. So bucket cannot contain both Carl and Sammy together. Also Sammy wants a few moments in the well all to herself. That likely means Sammy must be rescued alone? So need separate trips. We want majority of group rescued: majority of 3 = 2. So at least 2 rescued. Least pulls? If we rescue Sammy alone (1 pull). Then remaining two: Carl and Bobby. They can go together. But bucket can hold both? No snail issue. So second pull. So total 2 pulls. Could we do 1 pull? If we could rescue all three together, violates snail condition. So answer 2."
+  ],
+  "seed": 248,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "3 animals: Carl (cricket),",
+    "Bobby (beetle), Sammy (snail).",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "So bucket cannot contain both Carl and Sammy together.",
+    "Also Sammy wants a few moments in the well all to herself.",
+    "That likely means Sammy must be rescued alone?",
+    "So need separate trips.",
+    "We want majority of group rescued:",
+    "majority of 3 = 2.",
+    "So at least 2 rescued.",
+    "Least pulls?",
+    "If we rescue Sammy alone (1 pull).",
+    "Then remaining two:",
+    "Carl and Bobby.",
+    "They can go together.",
+    "But bucket can hold both?",
+    "No snail issue.",
+    "So second pull.",
+    "So total 2 pulls.",
+    "Could we do 1 pull?",
+    "If we could rescue all three together,",
+    "violates snail condition.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

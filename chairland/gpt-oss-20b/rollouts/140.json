@@ -1,0 +1,42 @@
+{
+  "cot_content": "We need context: In chairland, everything wears shoes. Mary has enough shoes to dress up herself and her stool. How many extra shoes will she need to dress up her chair? She and stool no longer need shoes. So she already had shoes for herself and stool. She wants to dress chair. She needs extra shoes = 2 or 0. If she has enough for herself and stool, maybe she had 2 pairs? She has enough shoes to dress up herself and stool. She wants chair. If she had 2 pairs already? She needs 0 more? Likely answer 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need context: In chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "How many extra shoes will she need to dress up her chair?",
+    "She and stool no longer need shoes.",
+    "So she already had shoes for herself and stool.",
+    "She wants to dress chair.",
+    "She needs extra shoes = 2 or 0.",
+    "If she has enough for herself and stool, maybe she had 2 pairs?",
+    "She has enough shoes to dress up herself and stool.",
+    "She wants chair.",
+    "If she had 2 pairs already?",
+    "She needs 0 more?",
+    "Likely answer 0."
+  ],
+  "seed": 140,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need context:",
+    "In chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "How many extra shoes will she need to dress up her chair?",
+    "She and stool no longer need shoes.",
+    "So she already had shoes for herself and stool.",
+    "She wants to dress chair.",
+    "She needs extra shoes = 2 or 0.",
+    "If she has enough for herself and stool,",
+    "maybe she had 2 pairs?",
+    "She has enough shoes to dress up herself and stool.",
+    "She wants chair.",
+    "If she had 2 pairs already?",
+    "She needs 0 more?",
+    "Likely answer 0."
+  ],
+  "correctness": true
+}

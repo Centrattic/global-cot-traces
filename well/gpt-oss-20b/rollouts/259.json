@@ -1,0 +1,33 @@
+{
+  "cot_content": "We need to parse: Albert rescues Carl, Bobby, Sammy. Carl can't sit in a bucket with a snail. So Carl cannot be with Sammy in bucket. Sammy wants a few moments in the well all to herself => she needs to be alone? So we need to get majority of group (i.e., at least 2 of 3). We can do minimal pulls. Plan: Pull bucket with Sammy alone first (pull 1). Then pull bucket with Carl and Bobby together (pull 2). That's two pulls. Can we do in 1? Can't because bucket can hold maybe multiple? But Carl can't be with snail. So can't get all three in one bucket. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to parse: Albert rescues Carl, Bobby, Sammy. Carl can't sit in a bucket with a snail. So Carl cannot be with Sammy in bucket. Sammy wants a few moments in the well all to herself => she needs to be alone? So we need to get majority of group (i.e., at least 2 of 3). We can do minimal pulls. Plan: Pull bucket with Sammy alone first (pull 1). Then pull bucket with Carl and Bobby together (pull 2). That's two pulls. Can we do in 1? Can't because bucket can hold maybe multiple? But Carl can't be with snail. So can't get all three in one bucket. So answer 2."
+  ],
+  "seed": 259,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to parse:",
+    "Albert rescues Carl,",
+    "Bobby, Sammy.",
+    "Carl can't sit in a bucket with a snail.",
+    "So Carl cannot be with Sammy in bucket.",
+    "Sammy wants a few moments in the well all to herself =>",
+    "she needs to be alone?",
+    "So we need to get majority of group (i.e.,",
+    "at least 2 of 3).",
+    "We can do minimal pulls.",
+    "Plan: Pull bucket with Sammy alone first (pull 1).",
+    "Then pull bucket with Carl and Bobby together (pull 2).",
+    "That's two pulls.",
+    "Can we do in 1?",
+    "Can't because bucket can hold maybe multiple?",
+    "But Carl can't be with snail.",
+    "So can't get all three in one bucket.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

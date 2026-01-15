@@ -1,0 +1,27 @@
+{
+  "cot_content": "We need to deduce answer: Mary had enough shoes to dress herself and her stool. So she had enough for 2 entities. Now she doesn't need shoes for her and stool, so extra shoes needed for chair? If she had exactly enough for two, then none left. So answer 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to deduce answer: Mary had enough shoes to dress herself and her stool.",
+    "So she had enough for 2 entities.",
+    "Now she doesn't need shoes for her and stool, so extra shoes needed for chair?",
+    "If she had exactly enough for two, then none left.",
+    "So answer 0."
+  ],
+  "seed": 284,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to deduce answer:",
+    "Mary had enough shoes to dress herself and her stool.",
+    "So she had enough for 2 entities.",
+    "Now she doesn't need shoes for her and stool,",
+    "so extra shoes needed for chair?",
+    "If she had exactly enough for two,",
+    "then none left.",
+    "So answer 0."
+  ],
+  "correctness": true
+}

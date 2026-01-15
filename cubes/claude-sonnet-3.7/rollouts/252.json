@@ -1,0 +1,17 @@
+{
+  "cot_content": "I'll solve for $a^3 + b^3$ given $a+b",
+  "response_content": "",
+  "sentences": [
+    "I'll solve for $a^3 + b^3$ given $a+b"
+  ],
+  "seed": 252,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "I'll solve for $a^3 + b^3$ given $a+b"
+  ],
+  "correctness": false,
+  "multi_algorithm": "None"
+}

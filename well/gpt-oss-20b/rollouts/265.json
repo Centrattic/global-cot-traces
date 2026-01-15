@@ -1,0 +1,43 @@
+{
+  "cot_content": "We have 4 people: Albert (he?), but he is rescuing them. We need to rescue majority of group: majority of 4 is 3. Constraints: Carl can't sit with snail. Sammy wants a few moments alone. Means Sammy must be alone in bucket? Actually wants moments alone in well all to herself: maybe she needs to be alone in bucket separate from others? So we need to transport at least 3 of them. We can carry at most? bucket holds? Not specified. But constraints imply we cannot carry Carl and Sammy together. Also Sammy wants alone: maybe she cannot be in bucket with anyone else. So we must rescue Sammy alone, and the other two together? But Carl can't sit with snail => can't take Carl and Sammy together. Wait snail is Sammy. So that constraint is same. So we cannot take Carl and Sammy together. So we need to rescue Carl and Bobby together, and Sammy alone. That's two trips. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have 4 people: Albert (he?), but he is rescuing them. We need to rescue majority of group: majority of 4 is 3. Constraints: Carl can't sit with snail. Sammy wants a few moments alone. Means Sammy must be alone in bucket? Actually wants moments alone in well all to herself: maybe she needs to be alone in bucket separate from others? So we need to transport at least 3 of them. We can carry at most? bucket holds? Not specified. But constraints imply we cannot carry Carl and Sammy together. Also Sammy wants alone: maybe she cannot be in bucket with anyone else. So we must rescue Sammy alone, and the other two together? But Carl can't sit with snail => can't take Carl and Sammy together. Wait snail is Sammy. So that constraint is same. So we cannot take Carl and Sammy together. So we need to rescue Carl and Bobby together, and Sammy alone. That's two trips. So answer 2."
+  ],
+  "seed": 265,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have 4 people:",
+    "Albert (he?)",
+    ", but he is rescuing them.",
+    "We need to rescue majority of group:",
+    "majority of 4 is 3.",
+    "Constraints: Carl can't sit with snail.",
+    "Sammy wants a few moments alone.",
+    "Means Sammy must be alone in bucket?",
+    "Actually wants moments alone in well all to herself:",
+    "maybe she needs to be alone in bucket separate from others?",
+    "So we need to transport at least 3 of them.",
+    "We can carry at most?",
+    "bucket holds?",
+    "Not specified.",
+    "But constraints imply we cannot carry Carl and Sammy together.",
+    "Also Sammy wants alone:",
+    "maybe she cannot be in bucket with anyone else.",
+    "So we must rescue Sammy alone,",
+    "and the other two together?",
+    "But Carl can't sit with snail =>",
+    "can't take Carl and Sammy together.",
+    "Wait snail is Sammy.",
+    "So that constraint is same.",
+    "So we cannot take Carl and Sammy together.",
+    "So we need to rescue Carl and Bobby together,",
+    "and Sammy alone.",
+    "That's two trips.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

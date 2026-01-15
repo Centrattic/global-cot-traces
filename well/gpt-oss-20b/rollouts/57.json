@@ -1,0 +1,34 @@
+{
+  "cot_content": "We need interpret puzzle: Albert pulls up bucket to rescue majority of group? There are 4? Actually Carl, Bobby, Sammy. That's 3. Majority = at least 2. Constraints: Carl can't sit in a bucket with a snail, so can't be with Sammy. Sammy wants a few moments alone. So we need rescue majority (2) with minimal pulls. We can rescue at least 2: choose Carl and Bobby together? They can share bucket. But Sammy alone? She wants alone so she cannot be with others. So we can rescue Carl and Bobby together in one pull. That's majority (2 of 3). So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We need interpret puzzle: Albert pulls up bucket to rescue majority of group? There are 4? Actually Carl, Bobby, Sammy. That's 3. Majority = at least 2. Constraints: Carl can't sit in a bucket with a snail, so can't be with Sammy. Sammy wants a few moments alone. So we need rescue majority (2) with minimal pulls. We can rescue at least 2: choose Carl and Bobby together? They can share bucket. But Sammy alone? She wants alone so she cannot be with others. So we can rescue Carl and Bobby together in one pull. That's majority (2 of 3). So answer 1."
+  ],
+  "seed": 57,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We need interpret puzzle:",
+    "Albert pulls up bucket to rescue majority of group?",
+    "There are 4?",
+    "Actually Carl, Bobby, Sammy.",
+    "That's 3.",
+    "Majority = at least 2.",
+    "Constraints: Carl can't sit in a bucket with a snail,",
+    "so can't be with Sammy.",
+    "Sammy wants a few moments alone.",
+    "So we need rescue majority (2) with minimal pulls.",
+    "We can rescue at least 2:",
+    "choose Carl and Bobby together?",
+    "They can share bucket.",
+    "But Sammy alone?",
+    "She wants alone so she cannot be with others.",
+    "So we can rescue Carl and Bobby together in one pull.",
+    "That's majority",
+    "(2 of 3).",
+    "So answer 1."
+  ],
+  "correctness": false
+}

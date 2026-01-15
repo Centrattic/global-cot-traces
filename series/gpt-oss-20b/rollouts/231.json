@@ -1,0 +1,28 @@
+{
+  "cot_content": "We need to decide if series sum_{n=1}^∞ n^2/(n^3+1) converges. The general term a_n = n^2/(n^3+1). For large n, denominator ~ n^3, so a_n ~ n^2 / n^3 = 1/n. So behaves like harmonic series. Since harmonic diverges, the series diverges. But need check if any subtlety? Asymptotic: n^2/(n^3+1) = 1/(n + 1/n^2). Actually n^2/(n^3+1) = 1/(n + 1/n^2). For large n, it's ~ 1/n. So diverges. Thus answer: 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to decide if series sum_{n=1}^∞ n^2/(n^3+1) converges. The general term a_n = n^2/(n^3+1). For large n, denominator ~ n^3, so a_n ~ n^2 / n^3 = 1/n. So behaves like harmonic series. Since harmonic diverges, the series diverges. But need check if any subtlety? Asymptotic: n^2/(n^3+1) = 1/(n + 1/n^2). Actually n^2/(n^3+1) = 1/(n + 1/n^2). For large n, it's ~ 1/n. So diverges. Thus answer: 0."
+  ],
+  "seed": 231,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to decide if series sum_{n=1}^∞ n^2/(n^3+1) converges.",
+    "The general term a_n = n^2/(n^3+1).",
+    "For large n, denominator ~ n^3, so a_n ~ n^2 / n^3 = 1/n.",
+    "So behaves like harmonic series.",
+    "Since harmonic diverges,",
+    "the series diverges.",
+    "But need check if any subtlety?",
+    "Asymptotic: n^2/(n^3+1) = 1/(n + 1/n^2).",
+    "Actually n^2/(n^3+1) = 1/(n + 1/n^2).",
+    "For large n, it's ~ 1/n.",
+    "So diverges.",
+    "Thus answer: 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\", 8, \"D\"]"
+}

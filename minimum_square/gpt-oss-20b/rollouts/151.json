@@ -1,0 +1,28 @@
+{
+  "cot_content": "We need to minimize x^2 + y^2 subject to x + y = 10. This is standard: For given sum, the sum of squares minimized when numbers are equal: x = y = 5. Then sum squares = 5^2 + 5^2 = 50. So answer 50. Confirm: using Lagrange: f = x^2 + y^2, constraint g = x + y - 10 = 0. Lagrange: ∇f = λ∇g => 2x = λ, 2y = λ => 2x = 2y => x = y. Then x + x = 10 => x = 5, y = 5. f = 25 + 25 = 50. So minimum 50. Return just \"50\".",
+  "response_content": "50",
+  "sentences": [
+    "We need to minimize x^2 + y^2 subject to x + y = 10. This is standard: For given sum, the sum of squares minimized when numbers are equal: x = y = 5. Then sum squares = 5^2 + 5^2 = 50. So answer 50. Confirm: using Lagrange: f = x^2 + y^2, constraint g = x + y - 10 = 0. Lagrange: ∇f = λ∇g => 2x = λ, 2y = λ => 2x = 2y => x = y. Then x + x = 10 => x = 5, y = 5. f = 25 + 25 = 50. So minimum 50. Return just \"50\"."
+  ],
+  "seed": 151,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to minimize x^2 + y^2 subject to x + y = 10.",
+    "This is standard:",
+    "For given sum,",
+    "the sum of squares minimized when numbers are equal: x = y = 5.",
+    "Then sum squares = 5^2 + 5^2 = 50.",
+    "So answer 50.",
+    "Confirm: using Lagrange: f = x^2 + y^2, constraint g = x + y - 10 = 0.",
+    "Lagrange: ∇f = λ∇g => 2x = λ, 2y = λ => 2x = 2y => x = y.",
+    "Then x + x = 10 => x = 5, y = 5.",
+    "f = 25 + 25 = 50.",
+    "So minimum 50.",
+    "Return just \"50\"."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\", 8, \"2\", 10, \"4\"]"
+}

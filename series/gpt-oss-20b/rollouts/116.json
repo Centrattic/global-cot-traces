@@ -1,0 +1,26 @@
+{
+  "cot_content": "We need to determine convergence of sum_{n=1}^∞ n^2/(n^3+1). As n large, n^2/(n^3+1) ~ n^2/n^3 = 1/n. So terms asymptotic to 1/n. Sum diverges like harmonic series. So diverges. So answer: 0.\n\nCheck if any subtlety: For large n, n^3+1 ~ n^3, so term ~ 1/n. So series diverges. So output 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to determine convergence of sum_{n=1}^∞ n^2/(n^3+1). As n large, n^2/(n^3+1) ~ n^2/n^3 = 1/n. So terms asymptotic to 1/n. Sum diverges like harmonic series. So diverges. So answer: 0.\n\nCheck if any subtlety: For large n, n^3+1 ~ n^3, so term ~ 1/n. So series diverges. So output 0."
+  ],
+  "seed": 116,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to determine convergence of sum_{n=1}^∞ n^2/(n^3+1).",
+    "As n large, n^2/(n^3+1) ~ n^2/n^3 = 1/n.",
+    "So terms asymptotic to 1/n.",
+    "Sum diverges like harmonic series.",
+    "So diverges.",
+    "So answer: 0.",
+    "Check if any subtlety:",
+    "For large n, n^3+1 ~ n^3, so term ~ 1/n.",
+    "So series diverges.",
+    "So output 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\", 8, \"D\"]"
+}

@@ -1,0 +1,21 @@
+{
+  "cot_content": "We need interpretation: She has enough shoes to dress herself and her stool. Now she no longer needs shoes for herself and stool. How many extra shoes for chair?",
+  "response_content": "2",
+  "sentences": [
+    "We need interpretation: She has enough shoes to dress herself and her stool.",
+    "Now she no longer needs shoes for herself and stool.",
+    "How many extra shoes for chair?"
+  ],
+  "seed": 51,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-89",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpretation:",
+    "She has enough shoes to dress herself and her stool.",
+    "Now she no longer needs shoes for herself and stool.",
+    "How many extra shoes for chair?"
+  ],
+  "correctness": false
+}

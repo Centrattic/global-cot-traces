@@ -1,0 +1,24 @@
+{
+  "cot_content": "We need packing. Box 2x2x4 volume=16. Waffles 3x1x1 volume=3. Seven waffles volume=21. Need to leave remaining volume <=16.",
+  "response_content": "2",
+  "sentences": [
+    "We need packing.",
+    "Box 2x2x4 volume=16.",
+    "Waffles 3x1x1 volume=3.",
+    "Seven waffles volume=21.",
+    "Need to leave remaining volume <=16."
+  ],
+  "seed": 91,
+  "prompt_index": "waffle",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-61",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need packing.",
+    "Box 2x2x4 volume=16.",
+    "Waffles 3x1x1 volume=3.",
+    "Seven waffles volume=21.",
+    "Need to leave remaining volume <=16."
+  ],
+  "correctness": false
+}

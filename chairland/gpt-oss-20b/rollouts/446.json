@@ -1,0 +1,21 @@
+{
+  "cot_content": "She and stool no longer need shoes, so only chair needs. Shoes count? Probably 2.",
+  "response_content": "2",
+  "sentences": [
+    "She and stool no longer need shoes, so only chair needs.",
+    "Shoes count?",
+    "Probably 2."
+  ],
+  "seed": 446,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "She and stool no longer need shoes,",
+    "so only chair needs.",
+    "Shoes count?",
+    "Probably 2."
+  ],
+  "correctness": false
+}

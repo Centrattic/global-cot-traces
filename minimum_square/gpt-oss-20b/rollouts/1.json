@@ -1,0 +1,23 @@
+{
+  "cot_content": "We have two real numbers x and y satisfying x + y = 10. We want minimize x^2 + y^2. For any real, the sum of squares given sum constant is minimized when x=y=5. Then x^2+y^2=2*25=50. Indeed minimum is 50. So answer 50.",
+  "response_content": "50",
+  "sentences": [
+    "We have two real numbers x and y satisfying x + y = 10. We want minimize x^2 + y^2. For any real, the sum of squares given sum constant is minimized when x=y=5. Then x^2+y^2=2*25=50. Indeed minimum is 50. So answer 50."
+  ],
+  "seed": 1,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We have two real numbers x and y satisfying x + y = 10.",
+    "We want minimize x^2 + y^2.",
+    "For any real,",
+    "the sum of squares given sum constant is minimized when x=y=5.",
+    "Then x^2+y^2=2*25=50.",
+    "Indeed minimum is 50.",
+    "So answer 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

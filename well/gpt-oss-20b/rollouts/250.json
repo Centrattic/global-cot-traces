@@ -1,0 +1,32 @@
+{
+  "cot_content": "We need interpret puzzle. Group: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl cannot sit in a bucket with a snail. So Carl cannot be in same bucket with Sammy. Sammy wants a few moments in the well all to herself. Means Sammy must be alone in bucket? She wants some time alone. So she cannot be with others. So she must be rescued alone. Then others can be rescued together? But Carl cannot be with snail: so if we rescue Carl and Bobby together, fine. So we need at least two trips: one for Sammy alone, one for Carl and Bobby together. So least number of pulls is 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret puzzle. Group: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl cannot sit in a bucket with a snail. So Carl cannot be in same bucket with Sammy. Sammy wants a few moments in the well all to herself. Means Sammy must be alone in bucket? She wants some time alone. So she cannot be with others. So she must be rescued alone. Then others can be rescued together? But Carl cannot be with snail: so if we rescue Carl and Bobby together, fine. So we need at least two trips: one for Sammy alone, one for Carl and Bobby together. So least number of pulls is 2."
+  ],
+  "seed": 250,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret puzzle.",
+    "Group: Carl (cricket),",
+    "Bobby (beetle), Sammy (snail).",
+    "Constraints: Carl cannot sit in a bucket with a snail.",
+    "So Carl cannot be in same bucket with Sammy.",
+    "Sammy wants a few moments in the well all to herself.",
+    "Means Sammy must be alone in bucket?",
+    "She wants some time alone.",
+    "So she cannot be with others.",
+    "So she must be rescued alone.",
+    "Then others can be rescued together?",
+    "But Carl cannot be with snail:",
+    "so if we rescue Carl and Bobby together, fine.",
+    "So we need at least two trips:",
+    "one for Sammy alone,",
+    "one for Carl and Bobby together.",
+    "So least number of pulls is 2."
+  ],
+  "correctness": true
+}

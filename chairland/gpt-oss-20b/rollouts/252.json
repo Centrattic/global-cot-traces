@@ -1,0 +1,37 @@
+{
+  "cot_content": "We need compute? She has shoes: enough for herself and stool. She will remove shoes from herself and stool? They no longer need shoes. She wants to dress chair. How many extra shoes needed? She has some shoes total equal to 2 (for her and stool). She removes those, so none left. To dress chair need 2 shoes. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need compute?",
+    "She has shoes: enough for herself and stool.",
+    "She will remove shoes from herself and stool?",
+    "They no longer need shoes.",
+    "She wants to dress chair.",
+    "How many extra shoes needed?",
+    "She has some shoes total equal to 2 (for her and stool).",
+    "She removes those, so none left.",
+    "To dress chair need 2 shoes.",
+    "So answer 2."
+  ],
+  "seed": 252,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need compute?",
+    "She has shoes:",
+    "enough for herself and stool.",
+    "She will remove shoes from herself and stool?",
+    "They no longer need shoes.",
+    "She wants to dress chair.",
+    "How many extra shoes needed?",
+    "She has some shoes total equal to 2",
+    "(for her and stool).",
+    "She removes those,",
+    "so none left.",
+    "To dress chair need 2 shoes.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

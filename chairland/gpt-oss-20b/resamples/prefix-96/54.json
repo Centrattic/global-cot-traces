@@ -1,0 +1,26 @@
+{
+  "cot_content": "We need to think:Mary has? The riddle: \"In Chairland, everything wears shoes. Mary has enough shoes to dress up herself and her stool. How many extra shoes will she…\". Likely answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to think:Mary has?",
+    "The riddle: \"In Chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "How many extra shoes will she…\".",
+    "Likely answer 2."
+  ],
+  "seed": 54,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-96",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to think:Mary has?",
+    "The riddle: \"In Chairland,",
+    "everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "How many extra shoes will she…\"",
+    ".",
+    "Likely answer 2."
+  ],
+  "correctness": false
+}

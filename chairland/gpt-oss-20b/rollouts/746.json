@@ -1,0 +1,35 @@
+{
+  "cot_content": "We have Mary and stool each had shoes, now they don't need shoes. Initially Mary had shoes, stool had shoes. She wants to dress chair. How many extra shoes needed? Probably none because she already has enough? But maybe chair needs shoes too. She has enough shoes for herself and stool, but she no longer needs them. So extra shoes needed for chair: 0? Output 0.",
+  "response_content": "0",
+  "sentences": [
+    "We have Mary and stool each had shoes, now they don't need shoes.",
+    "Initially Mary had shoes, stool had shoes.",
+    "She wants to dress chair.",
+    "How many extra shoes needed?",
+    "Probably none because she already has enough?",
+    "But maybe chair needs shoes too.",
+    "She has enough shoes for herself and stool, but she no longer needs them.",
+    "So extra shoes needed for chair: 0?",
+    "Output 0."
+  ],
+  "seed": 746,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We have Mary and stool each had shoes,",
+    "now they don't need shoes.",
+    "Initially Mary had shoes,",
+    "stool had shoes.",
+    "She wants to dress chair.",
+    "How many extra shoes needed?",
+    "Probably none because she already has enough?",
+    "But maybe chair needs shoes too.",
+    "She has enough shoes for herself and stool,",
+    "but she no longer needs them.",
+    "So extra shoes needed for chair: 0?",
+    "Output 0."
+  ],
+  "correctness": true
+}

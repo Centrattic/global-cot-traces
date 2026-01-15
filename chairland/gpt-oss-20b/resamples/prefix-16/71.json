@@ -1,0 +1,43 @@
+{
+  "cot_content": "Mary and stool already have shoes, but they no longer need them. Chair needs shoes; extra shoes needed = 2 or 0.We need decide 0 or 2. Chair needs shoes, but Mary has enough shoes to dress herself and stool. She has enough to dress herself already, and stool. We need extra for chair. If Mary has shoes for herself and stool, that's 4 shoes? each has 2? She has enough shoes: for herself 2, for stool 2. That totals 4. Chair needs 2 more? So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool already have shoes, but they no longer need them.",
+    "Chair needs shoes; extra shoes needed = 2 or 0.We need decide 0 or 2.",
+    "Chair needs shoes, but Mary has enough shoes to dress herself and stool.",
+    "She has enough to dress herself already, and stool.",
+    "We need extra for chair.",
+    "If Mary has shoes for herself and stool, that's 4 shoes?",
+    "each has 2?",
+    "She has enough shoes: for herself 2, for stool 2.",
+    "That totals 4.",
+    "Chair needs 2 more?",
+    "So answer 2."
+  ],
+  "seed": 71,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-16",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "but they no longer need them.",
+    "Chair needs shoes;",
+    "extra shoes needed = 2 or 0.",
+    "We need decide 0 or 2.",
+    "Chair needs shoes,",
+    "but Mary has enough shoes to dress herself and stool.",
+    "She has enough to dress herself already,",
+    "and stool.",
+    "We need extra for chair.",
+    "If Mary has shoes for herself and stool,",
+    "that's 4 shoes?",
+    "each has 2?",
+    "She has enough shoes:",
+    "for herself 2, for stool 2.",
+    "That totals 4.",
+    "Chair needs 2 more?",
+    "So answer 2."
+  ],
+  "correctness": false
+}

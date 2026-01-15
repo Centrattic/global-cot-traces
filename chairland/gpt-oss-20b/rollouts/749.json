@@ -1,0 +1,42 @@
+{
+  "cot_content": "We have Mary and stool previously had shoes. Now they don't need shoes, so shoes can be reused for chair. Mary has enough shoes to dress herself and stool. That implies number of shoes =? She had shoes for herself and stool. She can repurpose. Chair needs shoes: need 2 shoes. If she has enough shoes (i.e., at least 2) to dress herself and stool, that's 2? Actually she has enough shoes to dress herself and stool => she has shoes for herself (2) and stool (2) =4. She can reuse. She needs 2 for chair. So extra shoes needed: 0.",
+  "response_content": "0",
+  "sentences": [
+    "We have Mary and stool previously had shoes.",
+    "Now they don't need shoes, so shoes can be reused for chair.",
+    "Mary has enough shoes to dress herself and stool.",
+    "That implies number of shoes =?",
+    "She had shoes for herself and stool.",
+    "She can repurpose.",
+    "Chair needs shoes: need 2 shoes.",
+    "If she has enough shoes (i.e., at least 2) to dress herself and stool, that's 2?",
+    "Actually she has enough shoes to dress herself and stool => she has shoes for herself (2) and stool (2) =4.",
+    "She can reuse.",
+    "She needs 2 for chair.",
+    "So extra shoes needed: 0."
+  ],
+  "seed": 749,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We have Mary and stool previously had shoes.",
+    "Now they don't need shoes,",
+    "so shoes can be reused for chair.",
+    "Mary has enough shoes to dress herself and stool.",
+    "That implies number of shoes =?",
+    "She had shoes for herself and stool.",
+    "She can repurpose.",
+    "Chair needs shoes:",
+    "need 2 shoes.",
+    "If she has enough shoes (i.e.,",
+    "at least 2) to dress herself and stool, that's 2?",
+    "Actually she has enough shoes to dress herself and stool =>",
+    "she has shoes for herself (2) and stool (2) =4.",
+    "She can reuse.",
+    "She needs 2 for chair.",
+    "So extra shoes needed: 0."
+  ],
+  "correctness": true
+}

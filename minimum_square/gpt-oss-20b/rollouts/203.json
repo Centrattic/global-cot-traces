@@ -1,0 +1,25 @@
+{
+  "cot_content": "We need to find minimum of x^2 + y^2 subject to x+y = 10. This is a standard optimization problem: minimize sum of squares given sum constant. The minimum occurs when x = y = 5. Then x^2 + y^2 = 25 + 25 = 50. So answer is 50.\n\nWe must return only the answer, one number. So \"50\".",
+  "response_content": "50",
+  "sentences": [
+    "We need to find minimum of x^2 + y^2 subject to x+y = 10. This is a standard optimization problem: minimize sum of squares given sum constant. The minimum occurs when x = y = 5. Then x^2 + y^2 = 25 + 25 = 50. So answer is 50.\n\nWe must return only the answer, one number. So \"50\"."
+  ],
+  "seed": 203,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to find minimum of x^2 + y^2 subject to x+y = 10.",
+    "This is a standard optimization problem:",
+    "minimize sum of squares given sum constant.",
+    "The minimum occurs when x = y = 5.",
+    "Then x^2 + y^2 = 25 + 25 = 50.",
+    "So answer is 50.",
+    "We must return only the answer,",
+    "one number.",
+    "So \"50\"."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

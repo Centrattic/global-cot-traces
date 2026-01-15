@@ -1,0 +1,32 @@
+{
+  "cot_content": "We have 4 animals: Albert, Carl, Bobby, Sammy. Albert pulls bucket up. Conditions: Carl can't sit in bucket with a snail (Sammy). So Carl and Sammy cannot be together. Sammy wants a few moments in the well all to herself – meaning Sammy must be alone when pulled? So we need to rescue majority (at least 3). We need minimum pulls. Likely 2 pulls: first pull Sammy alone, then pull others together? But Carl cannot with Sammy, so sequence: Pull Sammy alone (1). Then pull Albert, Carl, Bobby together (2). That rescues 3. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have 4 animals: Albert, Carl, Bobby, Sammy. Albert pulls bucket up. Conditions: Carl can't sit in bucket with a snail (Sammy). So Carl and Sammy cannot be together. Sammy wants a few moments in the well all to herself – meaning Sammy must be alone when pulled? So we need to rescue majority (at least 3). We need minimum pulls. Likely 2 pulls: first pull Sammy alone, then pull others together? But Carl cannot with Sammy, so sequence: Pull Sammy alone (1). Then pull Albert, Carl, Bobby together (2). That rescues 3. So answer 2."
+  ],
+  "seed": 125,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have 4 animals:",
+    "Albert, Carl, Bobby, Sammy.",
+    "Albert pulls bucket up.",
+    "Conditions: Carl can't sit in bucket with a snail (Sammy).",
+    "So Carl and Sammy cannot be together.",
+    "Sammy wants a few moments in the well all to herself – meaning Sammy must be alone when pulled?",
+    "So we need to rescue majority",
+    "(at least 3).",
+    "We need minimum pulls.",
+    "Likely 2 pulls: first pull Sammy alone,",
+    "then pull others together?",
+    "But Carl cannot with Sammy,",
+    "so sequence: Pull Sammy alone (1).",
+    "Then pull Albert,",
+    "Carl, Bobby together (2).",
+    "That rescues 3.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

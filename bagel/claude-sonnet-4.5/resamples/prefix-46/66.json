@@ -1,0 +1,20 @@
+{
+  "cot_content": "A bagel has one hole in the middle (the characteristic hole that makes it a bagel). When I place the bagel flat on a table and make a vertical cut through it,",
+  "response_content": "2",
+  "sentences": [
+    "A bagel has one hole in the middle (the characteristic hole that makes it a bagel).",
+    "When I place the bagel flat on a table and make a vertical cut through it,"
+  ],
+  "seed": 66,
+  "prompt_index": "bagel",
+  "model": "claude-sonnet-4.5",
+  "prefix_index": "prefix-46",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "A bagel has one hole in the middle",
+    "(the characteristic hole that makes it a bagel).",
+    "When I place the bagel flat on a table and make a vertical cut through it,"
+  ],
+  "correctness": false,
+  "resampled": "prefix-46"
+}

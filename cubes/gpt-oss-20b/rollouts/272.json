@@ -1,0 +1,27 @@
+{
+  "cot_content": "We are asked: Given a + b = 7, ab = 10, find a^3 + b^3. This is straightforward: a^3 + b^3 = (a + b)^3 - 3ab(a + b). Let's compute: (7)^3 = 343. 3*10*7 = 210. So 343 - 210 = 133. So answer is 133.\n\nBut maybe they want details? But likely answer is 133. The problem is simple. So answer 133.",
+  "response_content": "\\[\na^3+b^3=(a+b)^3-3ab(a+b)\n\\]\n\nPlugging in \\(a+b=7\\) and \\(ab=10\\):\n\n\\[\n(7)^3-3(10)(7)=343-210=133\n\\]\n\n\\[\n\\boxed{133}\n\\]",
+  "sentences": [
+    "We are asked: Given a + b = 7, ab = 10, find a^3 + b^3. This is straightforward: a^3 + b^3 = (a + b)^3 - 3ab(a + b). Let's compute: (7)^3 = 343. 3*10*7 = 210. So 343 - 210 = 133. So answer is 133.\n\nBut maybe they want details? But likely answer is 133. The problem is simple. So answer 133."
+  ],
+  "seed": 272,
+  "prompt_index": "cubes",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "133",
+  "chunked_cot_content": [
+    "We are asked:",
+    "Given a + b = 7, ab = 10, find a^3 + b^3.",
+    "This is straightforward: a^3 + b^3 = (a + b)^3 - 3ab(a + b).",
+    "Let's compute: (7)^3 = 343.",
+    "3*10*7 = 210.",
+    "So 343 - 210 = 133.",
+    "So answer is 133.",
+    "But maybe they want details?",
+    "But likely answer is 133.",
+    "The problem is simple.",
+    "So answer 133."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"3\"]"
+}

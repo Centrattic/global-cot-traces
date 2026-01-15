@@ -1,0 +1,37 @@
+{
+  "cot_content": "We have 3 animals: Carl, Bobby, Sammy. Constraints: Carl can't sit with a snail (Sammy). So Carl not with Sammy in same bucket. Sammy wants a few moments alone, so need to rescue her separately? Majority of group: 3, majority is 2. We need to rescue majority of group. So need to get at least 2 animals. But constraints: can't have Carl with Sammy. So to get majority (2) we can rescue Bobby and Carl together? Is that allowed? Bobby is beetle, no restriction. So bucket can hold Bobby and Carl. That's 2. Sammy left. So only one pull? But need to bring them up? You can bring Bobby and Carl in one pull. So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We have 3 animals: Carl, Bobby, Sammy. Constraints: Carl can't sit with a snail (Sammy). So Carl not with Sammy in same bucket. Sammy wants a few moments alone, so need to rescue her separately? Majority of group: 3, majority is 2. We need to rescue majority of group. So need to get at least 2 animals. But constraints: can't have Carl with Sammy. So to get majority (2) we can rescue Bobby and Carl together? Is that allowed? Bobby is beetle, no restriction. So bucket can hold Bobby and Carl. That's 2. Sammy left. So only one pull? But need to bring them up? You can bring Bobby and Carl in one pull. So answer 1."
+  ],
+  "seed": 85,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We have 3 animals:",
+    "Carl, Bobby, Sammy.",
+    "Constraints: Carl can't sit with a snail (Sammy).",
+    "So Carl not with Sammy in same bucket.",
+    "Sammy wants a few moments alone,",
+    "so need to rescue her separately?",
+    "Majority of group:",
+    "3, majority is 2.",
+    "We need to rescue majority of group.",
+    "So need to get at least 2 animals.",
+    "But constraints: can't have Carl with Sammy.",
+    "So to get majority (2) we can rescue Bobby and Carl together?",
+    "Is that allowed?",
+    "Bobby is beetle,",
+    "no restriction.",
+    "So bucket can hold Bobby and Carl.",
+    "That's 2.",
+    "Sammy left.",
+    "So only one pull?",
+    "But need to bring them up?",
+    "You can bring Bobby and Carl in one pull.",
+    "So answer 1."
+  ],
+  "correctness": false
+}

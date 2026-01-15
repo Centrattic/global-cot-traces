@@ -1,0 +1,39 @@
+{
+  "cot_content": "Mary and stool already have shoes, now they don't need. Chair needs shoes.We need determine if Mary has enough shoes to dress chair. She has enough shoes for herself and stool. She has enough for chair? It says she has enough shoes to dress up herself and her stool. That implies she has exactly enough for two? But need for chair maybe extra. If she has exactly enough for two, she needs 2 more for chair. If she has more than needed? unclear. Likely answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool already have shoes, now they don't need.",
+    "Chair needs shoes.We need determine if Mary has enough shoes to dress chair.",
+    "She has enough shoes for herself and stool.",
+    "She has enough for chair?",
+    "It says she has enough shoes to dress up herself and her stool.",
+    "That implies she has exactly enough for two?",
+    "But need for chair maybe extra.",
+    "If she has exactly enough for two, she needs 2 more for chair.",
+    "If she has more than needed?",
+    "unclear.",
+    "Likely answer 2."
+  ],
+  "seed": 1,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-21",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "now they don't need.",
+    "Chair needs shoes.",
+    "We need determine if Mary has enough shoes to dress chair.",
+    "She has enough shoes for herself and stool.",
+    "She has enough for chair?",
+    "It says she has enough shoes to dress up herself and her stool.",
+    "That implies she has exactly enough for two?",
+    "But need for chair maybe extra.",
+    "If she has exactly enough for two,",
+    "she needs 2 more for chair.",
+    "If she has more than needed?",
+    "unclear.",
+    "Likely answer 2."
+  ],
+  "correctness": false
+}

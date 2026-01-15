@@ -1,0 +1,32 @@
+{
+  "cot_content": "Mary and stool already have shoes, so extra for chair?We need decide if extra shoes needed: if Mary and stool no longer need shoes, chair still needs shoes. Mary has enough shoes to dress herself and stool, so she has enough for chair? She has enough shoes to dress up herself and stool. That implies she has shoes for her and stool. Chair needs shoes, so she needs extra. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool already have shoes, so extra for chair?We need decide if extra shoes needed: if Mary and stool no longer need shoes, chair still needs shoes.",
+    "Mary has enough shoes to dress herself and stool, so she has enough for chair?",
+    "She has enough shoes to dress up herself and stool.",
+    "That implies she has shoes for her and stool.",
+    "Chair needs shoes, so she needs extra.",
+    "So answer 2."
+  ],
+  "seed": 35,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-93",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "so extra for chair?",
+    "We need decide if extra shoes needed:",
+    "if Mary and stool no longer need shoes,",
+    "chair still needs shoes.",
+    "Mary has enough shoes to dress herself and stool,",
+    "so she has enough for chair?",
+    "She has enough shoes to dress up herself and stool.",
+    "That implies she has shoes for her and stool.",
+    "Chair needs shoes,",
+    "so she needs extra.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

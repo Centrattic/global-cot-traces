@@ -1,0 +1,27 @@
+{
+  "cot_content": "We need to determine convergence of series sum_{n=1}^∞ n^2/(n^3+1). For large n, term ~ n^2 / n^3 = 1/n. So behaves like harmonic series, diverges. But need to confirm? For large n, n^3+1 ~ n^3, so term ~ 1/n. Since harmonic diverges, the series diverges. But check possibility of cancellation? No, terms positive. So diverges. So answer 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to determine convergence of series sum_{n=1}^∞ n^2/(n^3+1). For large n, term ~ n^2 / n^3 = 1/n. So behaves like harmonic series, diverges. But need to confirm? For large n, n^3+1 ~ n^3, so term ~ 1/n. Since harmonic diverges, the series diverges. But check possibility of cancellation? No, terms positive. So diverges. So answer 0."
+  ],
+  "seed": 66,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to determine convergence of series sum_{n=1}^∞ n^2/(n^3+1).",
+    "For large n, term ~ n^2 / n^3 = 1/n.",
+    "So behaves like harmonic series, diverges.",
+    "But need to confirm?",
+    "For large n, n^3+1 ~ n^3, so term ~ 1/n.",
+    "Since harmonic diverges,",
+    "the series diverges.",
+    "But check possibility of cancellation?",
+    "No, terms positive.",
+    "So diverges.",
+    "So answer 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\", 5, \"D\"]"
+}

@@ -1,0 +1,33 @@
+{
+  "cot_content": "We need least pulls to rescue majority: group of 4? Albert, Carl, Bobby, Sammy. Majority is >2, so at least 3. Constraints: Carl can't sit with snail. So Carl and Sammy cannot be together. Sammy wants few moments alone so she cannot be with others? Means she wants to be alone in bucket. So she must be rescued alone. So we need to rescue Sammy alone (one pull). Then rescue other three together? But Carl can't sit with snail (Sammy), okay. So after Sammy out, remaining are Albert, Carl, Bobby. They can go together. That's second pull. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need least pulls to rescue majority: group of 4? Albert, Carl, Bobby, Sammy. Majority is >2, so at least 3. Constraints: Carl can't sit with snail. So Carl and Sammy cannot be together. Sammy wants few moments alone so she cannot be with others? Means she wants to be alone in bucket. So she must be rescued alone. So we need to rescue Sammy alone (one pull). Then rescue other three together? But Carl can't sit with snail (Sammy), okay. So after Sammy out, remaining are Albert, Carl, Bobby. They can go together. That's second pull. So answer 2."
+  ],
+  "seed": 168,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need least pulls to rescue majority:",
+    "group of 4?",
+    "Albert, Carl, Bobby, Sammy.",
+    "Majority is >2, so at least 3.",
+    "Constraints: Carl can't sit with snail.",
+    "So Carl and Sammy cannot be together.",
+    "Sammy wants few moments alone so she cannot be with others?",
+    "Means she wants to be alone in bucket.",
+    "So she must be rescued alone.",
+    "So we need to rescue Sammy alone (one pull).",
+    "Then rescue other three together?",
+    "But Carl can't sit with snail (Sammy), okay.",
+    "So after Sammy out,",
+    "remaining are Albert,",
+    "Carl, Bobby.",
+    "They can go together.",
+    "That's second pull.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

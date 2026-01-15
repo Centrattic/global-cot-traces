@@ -1,0 +1,26 @@
+{
+  "cot_content": "We need interpret puzzle. We have Albert rescuing Carl the cricket, Bobby the beetle, and Sammy the snail from bottom of well. Constraints: Carl can't sit in a bucket with a snail, and Sammy wants a few moments in the well all to herself. We need least number of times Albert will have to pull up the bucket to rescue majority of group. Majority of 3 is 2? So we need rescue at least 2 of them. Constraints might force 2 pulls. Likely answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret puzzle. We have Albert rescuing Carl the cricket, Bobby the beetle, and Sammy the snail from bottom of well. Constraints: Carl can't sit in a bucket with a snail, and Sammy wants a few moments in the well all to herself. We need least number of times Albert will have to pull up the bucket to rescue majority of group. Majority of 3 is 2? So we need rescue at least 2 of them. Constraints might force 2 pulls. Likely answer 2."
+  ],
+  "seed": 288,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret puzzle.",
+    "We have Albert rescuing Carl the cricket,",
+    "Bobby the beetle,",
+    "and Sammy the snail from bottom of well.",
+    "Constraints: Carl can't sit in a bucket with a snail,",
+    "and Sammy wants a few moments in the well all to herself.",
+    "We need least number of times Albert will have to pull up the bucket to rescue majority of group.",
+    "Majority of 3 is 2?",
+    "So we need rescue at least 2 of them.",
+    "Constraints might force 2 pulls.",
+    "Likely answer 2."
+  ],
+  "correctness": true
+}

@@ -1,0 +1,31 @@
+{
+  "cot_content": "We need number of extra shoes to dress chair. She has enough shoes for herself and stool, but no longer need them. So she has shoes for herself and stool removed, so shoes left? She needs to dress chair. If she has enough for herself and stool, that's 2 pairs? She needs 2 shoes for chair. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need number of extra shoes to dress chair.",
+    "She has enough shoes for herself and stool, but no longer need them.",
+    "So she has shoes for herself and stool removed, so shoes left?",
+    "She needs to dress chair.",
+    "If she has enough for herself and stool, that's 2 pairs?",
+    "She needs 2 shoes for chair.",
+    "So answer 2."
+  ],
+  "seed": 794,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need number of extra shoes to dress chair.",
+    "She has enough shoes for herself and stool,",
+    "but no longer need them.",
+    "So she has shoes for herself and stool removed,",
+    "so shoes left?",
+    "She needs to dress chair.",
+    "If she has enough for herself and stool,",
+    "that's 2 pairs?",
+    "She needs 2 shoes for chair.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

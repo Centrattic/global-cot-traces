@@ -1,0 +1,20 @@
+{
+  "cot_content": "We have box 2x2x4=16 volume. Each waffle 3x1x1=3 volume. 7 waffles volume 21.",
+  "response_content": "3",
+  "sentences": [
+    "We have box 2x2x4=16 volume.",
+    "Each waffle 3x1x1=3 volume.",
+    "7 waffles volume 21."
+  ],
+  "seed": 96,
+  "prompt_index": "waffle",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-83",
+  "processed_response_content": "3",
+  "chunked_cot_content": [
+    "We have box 2x2x4=16 volume.",
+    "Each waffle 3x1x1=3 volume.",
+    "7 waffles volume 21."
+  ],
+  "correctness": true
+}

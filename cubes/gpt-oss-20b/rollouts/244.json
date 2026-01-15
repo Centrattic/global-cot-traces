@@ -1,0 +1,27 @@
+{
+  "cot_content": "We are asked: Given a+b = 7, ab = 10, find a^3 + b^3.\n\nWe know formula: a^3+b^3 = (a+b)^3 - 3ab(a+b). So compute: (7)^3 - 3*10*7 = 343 - 210 = 133. So answer 133.\n\nBut let's double-check if any constraints: a,b are real? They could be complex. But formula holds for any. So answer 133.\n\nLet's produce final answer.",
+  "response_content": "Using the identity  \n\n\\[\na^3+b^3=(a+b)^3-3ab(a+b),\n\\]\n\nplug in the given values:\n\n\\[\n\\begin{aligned}\na^3+b^3 &= 7^3 - 3\\cdot 10 \\cdot 7  \\\\\n        &= 343 - 210 \\\\\n        &= 133.\n\\end{aligned}\n\\]\n\n\\[\n\\boxed{133}\n\\]",
+  "sentences": [
+    "We are asked: Given a+b = 7, ab = 10, find a^3 + b^3.\n\nWe know formula: a^3+b^3 = (a+b)^3 - 3ab(a+b). So compute: (7)^3 - 3*10*7 = 343 - 210 = 133. So answer 133.\n\nBut let's double-check if any constraints: a,b are real? They could be complex. But formula holds for any. So answer 133.\n\nLet's produce final answer."
+  ],
+  "seed": 244,
+  "prompt_index": "cubes",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "133",
+  "chunked_cot_content": [
+    "We are asked:",
+    "Given a+b = 7, ab = 10, find a^3 + b^3.",
+    "We know formula: a^3+b^3 = (a+b)^3 - 3ab(a+b).",
+    "So compute: (7)^3 - 3*10*7 = 343 - 210 = 133.",
+    "So answer 133.",
+    "But let's double-check if any constraints:",
+    "a,b are real?",
+    "They could be complex.",
+    "But formula holds for any.",
+    "So answer 133.",
+    "Let's produce final answer."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"0\", 4, \"3\"]"
+}

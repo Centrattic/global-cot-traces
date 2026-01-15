@@ -1,0 +1,50 @@
+{
+  "timestamp": "2025-12-26T21:13:15.824245",
+  "flowchart_name": "config-bagel-prediction_1000_sentences_flowchart",
+  "correlations": {
+    "current": {
+      "correlation": 0.7578436568680419,
+      "p_value": 6.210823193286752e-16,
+      "n_points": 79
+    },
+    "strict_substring": {
+      "correlation": 0.7044348274479859,
+      "p_value": 2.1719726836512354e-13,
+      "n_points": 81
+    },
+    "unweighted": {
+      "correlation": 0.7596580457355151,
+      "p_value": 3.1192194882249384e-16,
+      "n_points": 80
+    },
+    "ignore_entropy": {
+      "correlation": 0.7908388850228675,
+      "p_value": 1.6041264744414956e-18,
+      "n_points": 81
+    },
+    "no_balance": {
+      "correlation": 0.7582566265546283,
+      "p_value": 5.865583821287335e-16,
+      "n_points": 79
+    },
+    "no_sliding": {
+      "correlation": 0.7582973339120198,
+      "p_value": 5.832573660080339e-16,
+      "n_points": 79
+    },
+    "use_all_rollouts": {
+      "correlation": 0.7945239765492037,
+      "p_value": 8.582779206566476e-19,
+      "n_points": 81
+    }
+  },
+  "ablation_methods": [
+    "current",
+    "strict_substring",
+    "unweighted",
+    "ignore_entropy",
+    "no_balance",
+    "no_sliding",
+    "use_all_rollouts"
+  ]
+}

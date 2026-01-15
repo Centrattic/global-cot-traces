@@ -1,0 +1,31 @@
+{
+  "cot_content": "We need interpret problem: rescuing group: Albert pulls bucket up from well. There are 4 creatures? Actually Albert, Carl, Bobby, Sammy. He pulls bucket up to rescue majority of group. Majority of group means more than half? group size maybe 4? Majority >2 so need at least 3. But constraints: Carl can't sit in bucket with a snail. So Carl and Sammy cannot be together. Sammy wants a few moments alone. So maybe need to rescue Sammy alone first, then rest. So at least 2 pulls. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret problem: rescuing group: Albert pulls bucket up from well. There are 4 creatures? Actually Albert, Carl, Bobby, Sammy. He pulls bucket up to rescue majority of group. Majority of group means more than half? group size maybe 4? Majority >2 so need at least 3. But constraints: Carl can't sit in bucket with a snail. So Carl and Sammy cannot be together. Sammy wants a few moments alone. So maybe need to rescue Sammy alone first, then rest. So at least 2 pulls. So answer 2."
+  ],
+  "seed": 166,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret problem:",
+    "rescuing group: Albert pulls bucket up from well.",
+    "There are 4 creatures?",
+    "Actually Albert, Carl,",
+    "Bobby, Sammy.",
+    "He pulls bucket up to rescue majority of group.",
+    "Majority of group means more than half?",
+    "group size maybe 4?",
+    "Majority >2 so need at least 3.",
+    "But constraints: Carl can't sit in bucket with a snail.",
+    "So Carl and Sammy cannot be together.",
+    "Sammy wants a few moments alone.",
+    "So maybe need to rescue Sammy alone first,",
+    "then rest.",
+    "So at least 2 pulls.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

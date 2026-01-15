@@ -1,0 +1,35 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair.We need to decide how many extra shoes for chair. The chair needs shoes because everything wears shoes. Mary and stool no longer need shoes. Mary has enough shoes for herself and stool. So she has shoes for herself and stool. The chair needs shoes. How many extra shoes? Likely 2 shoes (one for each foot). So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair.We need to decide how many extra shoes for chair.",
+    "The chair needs shoes because everything wears shoes.",
+    "Mary and stool no longer need shoes.",
+    "Mary has enough shoes for herself and stool.",
+    "So she has shoes for herself and stool.",
+    "The chair needs shoes.",
+    "How many extra shoes?",
+    "Likely 2 shoes (one for each foot).",
+    "So answer 2."
+  ],
+  "seed": 32,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-76",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair.",
+    "We need to decide how many extra shoes for chair.",
+    "The chair needs shoes because everything wears shoes.",
+    "Mary and stool no longer need shoes.",
+    "Mary has enough shoes for herself and stool.",
+    "So she has shoes for herself and stool.",
+    "The chair needs shoes.",
+    "How many extra shoes?",
+    "Likely 2 shoes",
+    "(one for each foot).",
+    "So answer 2."
+  ],
+  "correctness": false
+}

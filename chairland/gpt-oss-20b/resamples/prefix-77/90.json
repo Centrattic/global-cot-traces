@@ -1,0 +1,26 @@
+{
+  "cot_content": "We need to interpret scenario:We have Mary and her stool have shoes, but they don't need them. Chair needs shoes. How many extra shoes? Might be 2 or 0. Probably 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to interpret scenario:We have Mary and her stool have shoes, but they don't need them.",
+    "Chair needs shoes.",
+    "How many extra shoes?",
+    "Might be 2 or 0.",
+    "Probably 2."
+  ],
+  "seed": 90,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-77",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to interpret scenario:",
+    "We have Mary and her stool have shoes,",
+    "but they don't need them.",
+    "Chair needs shoes.",
+    "How many extra shoes?",
+    "Might be 2 or 0.",
+    "Probably 2."
+  ],
+  "correctness": false
+}

@@ -1,0 +1,29 @@
+{
+  "cot_content": "We need logic. Three rescued: Carl, Bobby, Sammy. Constraints: Carl can't sit in bucket with snail. So Carl and Sammy cannot be together in bucket. Sammy wants a few moments alone: so she must be alone in bucket? She wants some time alone, but probably means she needs to be pulled up separately. So we need at least 2 pulls: one for Sammy alone, one for Carl and Bobby together (since Bobby can with either). So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need logic. Three rescued: Carl, Bobby, Sammy. Constraints: Carl can't sit in bucket with snail. So Carl and Sammy cannot be together in bucket. Sammy wants a few moments alone: so she must be alone in bucket? She wants some time alone, but probably means she needs to be pulled up separately. So we need at least 2 pulls: one for Sammy alone, one for Carl and Bobby together (since Bobby can with either). So answer 2."
+  ],
+  "seed": 159,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need logic.",
+    "Three rescued: Carl,",
+    "Bobby, Sammy.",
+    "Constraints: Carl can't sit in bucket with snail.",
+    "So Carl and Sammy cannot be together in bucket.",
+    "Sammy wants a few moments alone:",
+    "so she must be alone in bucket?",
+    "She wants some time alone,",
+    "but probably means she needs to be pulled up separately.",
+    "So we need at least 2 pulls:",
+    "one for Sammy alone,",
+    "one for Carl and Bobby together",
+    "(since Bobby can with either).",
+    "So answer 2."
+  ],
+  "correctness": true
+}

@@ -1,0 +1,34 @@
+{
+  "cot_content": "We need total shoes originally? She has enough to dress herself and stool. Now she doesn't need them. She wants to dress chair. How many extra shoes? If each thing needs 2 shoes? She had 4 shoes. Now she needs 2 for chair. Extra 2. So output 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need total shoes originally?",
+    "She has enough to dress herself and stool.",
+    "Now she doesn't need them.",
+    "She wants to dress chair.",
+    "How many extra shoes?",
+    "If each thing needs 2 shoes?",
+    "She had 4 shoes.",
+    "Now she needs 2 for chair.",
+    "Extra 2.",
+    "So output 2."
+  ],
+  "seed": 235,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need total shoes originally?",
+    "She has enough to dress herself and stool.",
+    "Now she doesn't need them.",
+    "She wants to dress chair.",
+    "How many extra shoes?",
+    "If each thing needs 2 shoes?",
+    "She had 4 shoes.",
+    "Now she needs 2 for chair.",
+    "Extra 2.",
+    "So output 2."
+  ],
+  "correctness": false
+}

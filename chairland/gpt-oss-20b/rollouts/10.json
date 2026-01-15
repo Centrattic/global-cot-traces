@@ -1,0 +1,37 @@
+{
+  "cot_content": "We need to infer logic: Mary has enough shoes to dress herself and her stool. She already has those. She no longer needs shoes for herself and stool. How many extra shoes to dress chair? Could be 0 or 2. Likely chairs need 2 shoes? But she has enough for herself and stool already, maybe they used 4 shoes? If chairs need 2, she has none left. So need 2 extra. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to infer logic: Mary has enough shoes to dress herself and her stool.",
+    "She already has those.",
+    "She no longer needs shoes for herself and stool.",
+    "How many extra shoes to dress chair?",
+    "Could be 0 or 2.",
+    "Likely chairs need 2 shoes?",
+    "But she has enough for herself and stool already, maybe they used 4 shoes?",
+    "If chairs need 2, she has none left.",
+    "So need 2 extra.",
+    "So answer 2."
+  ],
+  "seed": 10,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to infer logic:",
+    "Mary has enough shoes to dress herself and her stool.",
+    "She already has those.",
+    "She no longer needs shoes for herself and stool.",
+    "How many extra shoes to dress chair?",
+    "Could be 0 or 2.",
+    "Likely chairs need 2 shoes?",
+    "But she has enough for herself and stool already,",
+    "maybe they used 4 shoes?",
+    "If chairs need 2,",
+    "she has none left.",
+    "So need 2 extra.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

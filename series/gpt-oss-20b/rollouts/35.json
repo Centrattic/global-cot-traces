@@ -1,0 +1,25 @@
+{
+  "cot_content": "We need to analyze the series sum_{n=1}^\\infty n^2/(n^3+1). Does it converge? For large n, n^3+1 ~ n^3, so term ~ n^2/n^3 = 1/n. So behaves like harmonic series, diverges. Let's check more precisely: For large n, n^2/(n^3+1) ~ 1/n. The harmonic series diverges. So the series diverges. Thus answer 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to analyze the series sum_{n=1}^\\infty n^2/(n^3+1). Does it converge? For large n, n^3+1 ~ n^3, so term ~ n^2/n^3 = 1/n. So behaves like harmonic series, diverges. Let's check more precisely: For large n, n^2/(n^3+1) ~ 1/n. The harmonic series diverges. So the series diverges. Thus answer 0."
+  ],
+  "seed": 35,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to analyze the series sum_{n=1}^\\infty n^2/(n^3+1).",
+    "Does it converge?",
+    "For large n, n^3+1 ~ n^3, so term ~ n^2/n^3 = 1/n.",
+    "So behaves like harmonic series, diverges.",
+    "Let's check more precisely:",
+    "For large n, n^2/(n^3+1) ~ 1/n.",
+    "The harmonic series diverges.",
+    "So the series diverges.",
+    "Thus answer 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\", 6, \"D\", 7, \"B\"]"
+}

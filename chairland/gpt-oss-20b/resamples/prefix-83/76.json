@@ -1,0 +1,38 @@
+{
+  "cot_content": "We have scenario: In chairland, everything wears shoes. Mary has enough shoes to dress up herself and her stool.Only 2 or 0. If she has enough for herself and stool, but chair needs? She already has shoes for herself and stool. If chair needs shoes, maybe she needs 2 more. But if she already has enough? The problem says she has enough shoes to dress up herself and her stool. But chair? She may need extra 2. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have scenario: In chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.Only 2 or 0.",
+    "If she has enough for herself and stool, but chair needs?",
+    "She already has shoes for herself and stool.",
+    "If chair needs shoes, maybe she needs 2 more.",
+    "But if she already has enough?",
+    "The problem says she has enough shoes to dress up herself and her stool.",
+    "But chair?",
+    "She may need extra 2.",
+    "So answer 2."
+  ],
+  "seed": 76,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-83",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have scenario:",
+    "In chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "Only 2 or 0.",
+    "If she has enough for herself and stool,",
+    "but chair needs?",
+    "She already has shoes for herself and stool.",
+    "If chair needs shoes,",
+    "maybe she needs 2 more.",
+    "But if she already has enough?",
+    "The problem says she has enough shoes to dress up herself and her stool.",
+    "But chair?",
+    "She may need extra 2.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

@@ -1,0 +1,18 @@
+{
+  "cot_content": "We want to find $a^3 + b^3$. We know $a +",
+  "response_content": "",
+  "sentences": [
+    "We want to find $a^3 + b^3$. We know $a +"
+  ],
+  "seed": 181,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "We want to find $a^3 + b^3$.",
+    "We know $a +"
+  ],
+  "correctness": false,
+  "multi_algorithm": "None"
+}

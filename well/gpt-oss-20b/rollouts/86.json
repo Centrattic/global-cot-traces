@@ -1,0 +1,41 @@
+{
+  "cot_content": "We have 4 individuals: Albert (he's rescuing). Carl, Bobby, Sammy. Constraints: Carl can't sit in a bucket with a snail (so cannot be with Sammy). Sammy wants a few moments in the well all to herself (so she must be alone in bucket). We want rescue majority of group: majority of 4 is >2, so at least 3. We need minimal pulls. We can pull bucket up, drop some, bring up. We can rescue at most 1 per pull? But can multiple? We can place bucket with some. Constraint: cannot have Carl with Sammy. So we can rescue Sammy alone first. That is one pull. Then we have Carl and Bobby left. They can be together. So second pull rescues them. So answer 2. Could we do 1? No because can't rescue all 4 because Sammy must alone. So 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have 4 individuals: Albert (he's rescuing). Carl, Bobby, Sammy. Constraints: Carl can't sit in a bucket with a snail (so cannot be with Sammy). Sammy wants a few moments in the well all to herself (so she must be alone in bucket). We want rescue majority of group: majority of 4 is >2, so at least 3. We need minimal pulls. We can pull bucket up, drop some, bring up. We can rescue at most 1 per pull? But can multiple? We can place bucket with some. Constraint: cannot have Carl with Sammy. So we can rescue Sammy alone first. That is one pull. Then we have Carl and Bobby left. They can be together. So second pull rescues them. So answer 2. Could we do 1? No because can't rescue all 4 because Sammy must alone. So 2."
+  ],
+  "seed": 86,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have 4 individuals:",
+    "Albert (he's rescuing).",
+    "Carl, Bobby, Sammy.",
+    "Constraints: Carl can't sit in a bucket with a snail",
+    "(so cannot be with Sammy).",
+    "Sammy wants a few moments in the well all to herself",
+    "(so she must be alone in bucket).",
+    "We want rescue majority of group:",
+    "majority of 4 is >2,",
+    "so at least 3.",
+    "We need minimal pulls.",
+    "We can pull bucket up,",
+    "drop some, bring up.",
+    "We can rescue at most 1 per pull?",
+    "But can multiple?",
+    "We can place bucket with some.",
+    "Constraint: cannot have Carl with Sammy.",
+    "So we can rescue Sammy alone first.",
+    "That is one pull.",
+    "Then we have Carl and Bobby left.",
+    "They can be together.",
+    "So second pull rescues them.",
+    "So answer 2.",
+    "Could we do 1?",
+    "No because can't rescue all 4 because Sammy must alone.",
+    "So 2."
+  ],
+  "correctness": true
+}

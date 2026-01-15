@@ -1,0 +1,34 @@
+{
+  "cot_content": "The problem: Given x + y = 10, find minimum of x^2 + y^2. Standard. For real numbers, minimize sum of squares given sum fixed. Use that (x+y)^2 = x^2 + y^2 + 2xy => So x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy. To minimize x^2 + y^2, maximize xy. For fixed sum, product is maximized when x = y = 5. Then xy=25. So min sum squares = 100 - 2*25 = 100 - 50 = 50. Alternatively, directly: x^2 + y^2 = (x - y)^2/2 + 50? Actually, or expand: (x -5)^2 + (y-5)^2 + 50? Let's quickly check: Let x = 5 + t, y = 5 - t. Then sum squares: (5+t)^2+(5-t)^2 = 25+10t+t^2+25-10t+t^2 = 50+2t^2. Minimum when t=0 => 50. So answer 50.",
+  "response_content": "50",
+  "sentences": [
+    "The problem: Given x + y = 10, find minimum of x^2 + y^2. Standard. For real numbers, minimize sum of squares given sum fixed. Use that (x+y)^2 = x^2 + y^2 + 2xy => So x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy. To minimize x^2 + y^2, maximize xy. For fixed sum, product is maximized when x = y = 5. Then xy=25. So min sum squares = 100 - 2*25 = 100 - 50 = 50. Alternatively, directly: x^2 + y^2 = (x - y)^2/2 + 50? Actually, or expand: (x -5)^2 + (y-5)^2 + 50? Let's quickly check: Let x = 5 + t, y = 5 - t. Then sum squares: (5+t)^2+(5-t)^2 = 25+10t+t^2+25-10t+t^2 = 50+2t^2. Minimum when t=0 => 50. So answer 50."
+  ],
+  "seed": 42,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "The problem: Given x + y = 10,",
+    "find minimum of x^2 + y^2.",
+    "Standard.",
+    "For real numbers,",
+    "minimize sum of squares given sum fixed.",
+    "Use that (x+y)^2 = x^2 + y^2 + 2xy =>",
+    "So x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy.",
+    "To minimize x^2 + y^2, maximize xy.",
+    "For fixed sum,",
+    "product is maximized when x = y = 5.",
+    "Then xy=25.",
+    "So min sum squares = 100 - 2*25 = 100 - 50 = 50.",
+    "Alternatively, directly: x^2 + y^2 = (x - y)^2/2 + 50?",
+    "Actually, or expand: (x -5)^2 + (y-5)^2 + 50?",
+    "Let's quickly check: Let x = 5 + t, y = 5 - t.",
+    "Then sum squares: (5+t)^2+(5-t)^2 = 25+10t+t^2+25-10t+t^2 = 50+2t^2.",
+    "Minimum when t=0 => 50.",
+    "So answer 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"1\", 10, \"4\"]"
+}

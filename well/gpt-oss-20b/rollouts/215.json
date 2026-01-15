@@ -1,0 +1,42 @@
+{
+  "cot_content": "We need minimize pulls. Need majority of group: 4? Actually group: Albert, Carl, Bobby, Sammy? Wait Albert rescuing them. Majority of group meaning majority of rescuees? The group is Carl, Bobby, Sammy? That's 3. Majority = 2. Need to rescue at least 2. Constraints: Carl can't sit in bucket with snail. So can't have Carl and Sammy together. Sammy wants a few moments alone. So maybe need to rescue Sammy separately? Could do: First pull: take Bobby alone. Second pull: take Sammy alone. That rescues 2. So 2 pulls. Could we do 1 pull? Maybe take Bobby and Sammy? but Sammy wants alone. Could she be with Bobby? She wants few moments alone, so maybe not. So least is 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need minimize pulls. Need majority of group: 4? Actually group: Albert, Carl, Bobby, Sammy? Wait Albert rescuing them. Majority of group meaning majority of rescuees? The group is Carl, Bobby, Sammy? That's 3. Majority = 2. Need to rescue at least 2. Constraints: Carl can't sit in bucket with snail. So can't have Carl and Sammy together. Sammy wants a few moments alone. So maybe need to rescue Sammy separately? Could do: First pull: take Bobby alone. Second pull: take Sammy alone. That rescues 2. So 2 pulls. Could we do 1 pull? Maybe take Bobby and Sammy? but Sammy wants alone. Could she be with Bobby? She wants few moments alone, so maybe not. So least is 2."
+  ],
+  "seed": 215,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need minimize pulls.",
+    "Need majority of group: 4?",
+    "Actually group: Albert,",
+    "Carl, Bobby, Sammy?",
+    "Wait Albert rescuing them.",
+    "Majority of group meaning majority of rescuees?",
+    "The group is Carl,",
+    "Bobby, Sammy?",
+    "That's 3.",
+    "Majority = 2.",
+    "Need to rescue at least 2.",
+    "Constraints: Carl can't sit in bucket with snail.",
+    "So can't have Carl and Sammy together.",
+    "Sammy wants a few moments alone.",
+    "So maybe need to rescue Sammy separately?",
+    "Could do: First pull:",
+    "take Bobby alone.",
+    "Second pull: take Sammy alone.",
+    "That rescues 2.",
+    "So 2 pulls.",
+    "Could we do 1 pull?",
+    "Maybe take Bobby and Sammy?",
+    "but Sammy wants alone.",
+    "Could she be with Bobby?",
+    "She wants few moments alone,",
+    "so maybe not.",
+    "So least is 2."
+  ],
+  "correctness": true
+}

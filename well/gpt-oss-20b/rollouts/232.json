@@ -1,0 +1,33 @@
+{
+  "cot_content": "We need interpret: Albert rescuing Carl the cricket, Bobby the beetle, Sammy the snail from bottom of well. Constraints: Carl can't sit in a bucket with a snail, and Sammy wants a few moments in the well all to herself. We want least number of times Albert will have to pull up the bucket to rescue majority of the group. Majority of group = 2 of 3. So we need get at least 2 out. Constraints: Carl can't be with snail in bucket. So can't bring Carl and Sammy together. But can bring Carl with Bobby. Also Sammy wants a few moments alone: so maybe she must be alone? So need at least one trip for Sammy alone, and one trip for Carl+Bobby. So 2 trips. Thus answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: Albert rescuing Carl the cricket, Bobby the beetle, Sammy the snail from bottom of well. Constraints: Carl can't sit in a bucket with a snail, and Sammy wants a few moments in the well all to herself. We want least number of times Albert will have to pull up the bucket to rescue majority of the group. Majority of group = 2 of 3. So we need get at least 2 out. Constraints: Carl can't be with snail in bucket. So can't bring Carl and Sammy together. But can bring Carl with Bobby. Also Sammy wants a few moments alone: so maybe she must be alone? So need at least one trip for Sammy alone, and one trip for Carl+Bobby. So 2 trips. Thus answer 2."
+  ],
+  "seed": 232,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "Albert rescuing Carl the cricket,",
+    "Bobby the beetle,",
+    "Sammy the snail from bottom of well.",
+    "Constraints: Carl can't sit in a bucket with a snail,",
+    "and Sammy wants a few moments in the well all to herself.",
+    "We want least number of times Albert will have to pull up the bucket to rescue majority of the group.",
+    "Majority of group = 2 of 3.",
+    "So we need get at least 2 out.",
+    "Constraints: Carl can't be with snail in bucket.",
+    "So can't bring Carl and Sammy together.",
+    "But can bring Carl with Bobby.",
+    "Also Sammy wants a few moments alone:",
+    "so maybe she must be alone?",
+    "So need at least one trip for Sammy alone,",
+    "and one trip for Carl+Bobby.",
+    "So 2 trips.",
+    "Thus answer 2."
+  ],
+  "correctness": true
+}

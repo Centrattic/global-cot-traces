@@ -1,0 +1,34 @@
+{
+  "cot_content": "We need to interpret. In chairland, everything wears shoes.We have Mary, stool, chair. Mary and stool already have shoes. Need extra for chair. If each item needs two shoes? They say output 2 or 0. If chair already has shoes? No. So need 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to interpret.",
+    "In chairland, everything wears shoes.We have Mary, stool, chair.",
+    "Mary and stool already have shoes.",
+    "Need extra for chair.",
+    "If each item needs two shoes?",
+    "They say output 2 or 0.",
+    "If chair already has shoes?",
+    "No.",
+    "So need 2."
+  ],
+  "seed": 19,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-70",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to interpret.",
+    "In chairland, everything wears shoes.",
+    "We have Mary,",
+    "stool, chair.",
+    "Mary and stool already have shoes.",
+    "Need extra for chair.",
+    "If each item needs two shoes?",
+    "They say output 2 or 0.",
+    "If chair already has shoes?",
+    "No.",
+    "So need 2."
+  ],
+  "correctness": false
+}

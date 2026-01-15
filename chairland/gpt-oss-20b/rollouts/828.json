@@ -1,0 +1,30 @@
+{
+  "cot_content": "Mary and stool currently have shoes. She will remove? She no longer needs shoes. So she and stool have 0 shoes. Chair currently has 0? Need shoes. Each object needs 2 shoes? So need 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool currently have shoes.",
+    "She will remove?",
+    "She no longer needs shoes.",
+    "So she and stool have 0 shoes.",
+    "Chair currently has 0?",
+    "Need shoes.",
+    "Each object needs 2 shoes?",
+    "So need 2."
+  ],
+  "seed": 828,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool currently have shoes.",
+    "She will remove?",
+    "She no longer needs shoes.",
+    "So she and stool have 0 shoes.",
+    "Chair currently has 0?",
+    "Need shoes.",
+    "Each object needs 2 shoes?",
+    "So need 2."
+  ],
+  "correctness": false
+}

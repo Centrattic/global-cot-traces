@@ -1,0 +1,23 @@
+{
+  "cot_content": "We need to find a^3 + b^3 given a+b=7 and ab=10. Use formula: a^3 + b^3 = (a+b)^3 - 3ab(a+b). Compute: (7)^3 = 343. Subtract 3*10*7 = 210. 343-210 = 133. So answer 133. Ensure reasoning.",
+  "response_content": "We can use the identity  \n\n\\[\na^{3}+b^{3}=(a+b)^{3}-3ab(a+b).\n\\]\n\nGiven  \n\\[\na+b = 7,\\qquad ab = 10,\n\\]\n\nplug these into the identity:\n\n\\[\na^{3}+b^{3}=7^{3}-3\\cdot10\\cdot7\n=343-210\n=133.\n\\]\n\n\\[\n\\boxed{133}\n\\]",
+  "sentences": [
+    "We need to find a^3 + b^3 given a+b=7 and ab=10. Use formula: a^3 + b^3 = (a+b)^3 - 3ab(a+b). Compute: (7)^3 = 343. Subtract 3*10*7 = 210. 343-210 = 133. So answer 133. Ensure reasoning."
+  ],
+  "seed": 129,
+  "prompt_index": "cubes",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "133",
+  "chunked_cot_content": [
+    "We need to find a^3 + b^3 given a+b=7 and ab=10.",
+    "Use formula: a^3 + b^3 = (a+b)^3 - 3ab(a+b).",
+    "Compute: (7)^3 = 343.",
+    "Subtract 3*10*7 = 210.",
+    "343-210 = 133.",
+    "So answer 133.",
+    "Ensure reasoning."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"0\", 5, \"3\"]"
+}

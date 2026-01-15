@@ -1,0 +1,32 @@
+{
+  "cot_content": "We need interpret puzzle. They want majority of the group rescued. Group: Carl, Bobby, Sammy. Majority means at least 2. Albert pulls bucket up each time. Constraints: Carl can't sit in a bucket with a snail (Sammy). And Sammy wants a few moments in the well all to herself. So Sammy must be rescued alone first? She wants moments alone, so she must be taken out alone. Then remaining two (Carl and Bobby) can be together. So need two pulls: first pull to bring Sammy alone, second pull to bring Carl and Bobby. Thus answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret puzzle. They want majority of the group rescued. Group: Carl, Bobby, Sammy. Majority means at least 2. Albert pulls bucket up each time. Constraints: Carl can't sit in a bucket with a snail (Sammy). And Sammy wants a few moments in the well all to herself. So Sammy must be rescued alone first? She wants moments alone, so she must be taken out alone. Then remaining two (Carl and Bobby) can be together. So need two pulls: first pull to bring Sammy alone, second pull to bring Carl and Bobby. Thus answer 2."
+  ],
+  "seed": 99,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret puzzle.",
+    "They want majority of the group rescued.",
+    "Group: Carl, Bobby, Sammy.",
+    "Majority means at least 2.",
+    "Albert pulls bucket up each time.",
+    "Constraints: Carl can't sit in a bucket with a snail (Sammy).",
+    "And Sammy wants a few moments in the well all to herself.",
+    "So Sammy must be rescued alone first?",
+    "She wants moments alone,",
+    "so she must be taken out alone.",
+    "Then remaining two",
+    "(Carl and Bobby)",
+    "can be together.",
+    "So need two pulls:",
+    "first pull to bring Sammy alone,",
+    "second pull to bring Carl and Bobby.",
+    "Thus answer 2."
+  ],
+  "correctness": true
+}

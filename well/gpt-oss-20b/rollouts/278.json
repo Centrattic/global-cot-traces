@@ -1,0 +1,35 @@
+{
+  "cot_content": "We need interpret: group: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments in well all to herself. So likely need to rescue majority (at least 2). Pull up bucket times. We can rescue two at once? But Carl and Sammy can't together. So need separate trips. Bobby can go with either. So first pull up Bobby and Sammy alone (Sammy wants alone). Second pull up Bobby and Carl? But Bobby already used? He can go again? Pull up bucket means each trip. So need 2 trips. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: group: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments in well all to herself. So likely need to rescue majority (at least 2). Pull up bucket times. We can rescue two at once? But Carl and Sammy can't together. So need separate trips. Bobby can go with either. So first pull up Bobby and Sammy alone (Sammy wants alone). Second pull up Bobby and Carl? But Bobby already used? He can go again? Pull up bucket means each trip. So need 2 trips. Output 2."
+  ],
+  "seed": 278,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "group: Carl (cricket),",
+    "Bobby (beetle), Sammy (snail).",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "Sammy wants a few moments in well all to herself.",
+    "So likely need to rescue majority",
+    "(at least 2).",
+    "Pull up bucket times.",
+    "We can rescue two at once?",
+    "But Carl and Sammy can't together.",
+    "So need separate trips.",
+    "Bobby can go with either.",
+    "So first pull up Bobby and Sammy alone",
+    "(Sammy wants alone).",
+    "Second pull up Bobby and Carl?",
+    "But Bobby already used?",
+    "He can go again?",
+    "Pull up bucket means each trip.",
+    "So need 2 trips.",
+    "Output 2."
+  ],
+  "correctness": true
+}

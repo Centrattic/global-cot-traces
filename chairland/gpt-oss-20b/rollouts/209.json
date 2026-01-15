@@ -1,0 +1,22 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair needs shoes. She has enough for herself and stool, but not chair. So need 2 extra shoes.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair needs shoes.",
+    "She has enough for herself and stool, but not chair.",
+    "So need 2 extra shoes."
+  ],
+  "seed": 209,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair needs shoes.",
+    "She has enough for herself and stool,",
+    "but not chair.",
+    "So need 2 extra shoes."
+  ],
+  "correctness": false
+}

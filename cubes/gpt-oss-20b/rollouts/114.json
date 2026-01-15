@@ -1,0 +1,26 @@
+{
+  "cot_content": "We are asked: Given a+b=7, ab=10, find a^3 + b^3. Standard identity: a^3 + b^3 = (a+b)^3 - 3ab(a+b). Plug values: (7)^3 - 3*10*7 = 343 - 210 = 133. So answer: 133.\n\nDouble-check: (a+b)^3 = a^3 + b^3 + 3ab(a+b). So a^3+b^3 = (a+b)^3 - 3ab(a+b). Yes. So answer 133.\n\nThus output 133.",
+  "response_content": "\\(a^3+b^3 = (a+b)^3 - 3ab(a+b) = 7^3 - 3\\cdot10\\cdot7 = 343 - 210 = 133\\).",
+  "sentences": [
+    "We are asked: Given a+b=7, ab=10, find a^3 + b^3. Standard identity: a^3 + b^3 = (a+b)^3 - 3ab(a+b). Plug values: (7)^3 - 3*10*7 = 343 - 210 = 133. So answer: 133.\n\nDouble-check: (a+b)^3 = a^3 + b^3 + 3ab(a+b). So a^3+b^3 = (a+b)^3 - 3ab(a+b). Yes. So answer 133.\n\nThus output 133."
+  ],
+  "seed": 114,
+  "prompt_index": "cubes",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "133",
+  "chunked_cot_content": [
+    "We are asked:",
+    "Given a+b=7, ab=10, find a^3 + b^3.",
+    "Standard identity: a^3 + b^3 = (a+b)^3 - 3ab(a+b).",
+    "Plug values: (7)^3 - 3*10*7 = 343 - 210 = 133.",
+    "So answer: 133.",
+    "Double-check: (a+b)^3 = a^3 + b^3 + 3ab(a+b).",
+    "So a^3+b^3 = (a+b)^3 - 3ab(a+b).",
+    "Yes.",
+    "So answer 133.",
+    "Thus output 133."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"0\", 4, \"3\", 6, \"0\", 9, \"3\"]"
+}

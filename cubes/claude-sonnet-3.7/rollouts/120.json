@@ -1,0 +1,29 @@
+{
+  "cot_content": "Let's compute $a^3 + b^3$. There's a formula we can use here:\n\n$a^3 + b^3 = (a+b)^3 - 3ab(a+b)$\n\nWe're given that $a+b = 7$ and $ab = 10$.\n\nSo we have \n\\begin{align}\na^3 + b^3 &= (a+b)^3 - 3ab(a+b)\\\\\n&= (7)^3 - 3(10)(7)\\\\\n&= 343 - 210\\\\\n&= 133\n\\end{align}\n\nLet me double-check with a different approach.\n\nWe also have the formula $a^3 + b^3 = (a+b)(a^2 - ab + b^2)$.\n\nGiven $a+b=7",
+  "response_content": "",
+  "sentences": [
+    "Let's compute $a^3 + b^3$. There's a formula we can use here:\n\n$a^3 + b^3 = (a+b)^3 - 3ab(a+b)$\n\nWe're given that $a+b = 7$ and $ab = 10$.\n\nSo we have \n\\begin{align}\na^3 + b^3 &= (a+b)^3 - 3ab(a+b)\\\\\n&= (7)^3 - 3(10)(7)\\\\\n&= 343 - 210\\\\\n&= 133\n\\end{align}\n\nLet me double-check with a different approach.\n\nWe also have the formula $a^3 + b^3 = (a+b)(a^2 - ab + b^2)$.\n\nGiven $a+b=7"
+  ],
+  "seed": 120,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "Let's compute $a^3 + b^3$.",
+    "There's a formula we can use here:",
+    "$a^3 + b^3 = (a+b)^3 - 3ab(a+b)$",
+    "We're given that $a+b = 7$ and $ab = 10$.",
+    "So we have",
+    "\\begin{align}",
+    "a^3 + b^3 &= (a+b)^3 - 3ab(a+b)\\\\",
+    "&= (7)^3 - 3(10)(7)\\\\ &= 343 - 210\\\\ &= 133",
+    "\\end{align}",
+    "Let me double-check with a different approach.",
+    "We also have the formula $a^3 + b^3 = (a+b)(a^2 - ab + b^2)",
+    "$.",
+    "Given $a+b=7"
+  ],
+  "correctness": false,
+  "multi_algorithm": "[\"0\", 8, \"3\", 11, \"1\"]"
+}

@@ -1,0 +1,37 @@
+{
+  "cot_content": "We need interpret. Mary has enough shoes to dress herself and stool. Now they no longer need shoes, so shoes can be used elsewhere. How many extra shoes will she need to dress up chair? She has enough shoes for herself and stool originally. So original needed shoes count: Mary + stool. Now they don't need shoes, so those shoes free. Chair? Possibly needs shoes same as others? So she would need 2 shoes for chair?",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret.",
+    "Mary has enough shoes to dress herself and stool.",
+    "Now they no longer need shoes, so shoes can be used elsewhere.",
+    "How many extra shoes will she need to dress up chair?",
+    "She has enough shoes for herself and stool originally.",
+    "So original needed shoes count: Mary + stool.",
+    "Now they don't need shoes, so those shoes free.",
+    "Chair?",
+    "Possibly needs shoes same as others?",
+    "So she would need 2 shoes for chair?"
+  ],
+  "seed": 98,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-54",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret.",
+    "Mary has enough shoes to dress herself and stool.",
+    "Now they no longer need shoes,",
+    "so shoes can be used elsewhere.",
+    "How many extra shoes will she need to dress up chair?",
+    "She has enough shoes for herself and stool originally.",
+    "So original needed shoes count:",
+    "Mary + stool.",
+    "Now they don't need shoes,",
+    "so those shoes free.",
+    "Chair?",
+    "Possibly needs shoes same as others?",
+    "So she would need 2 shoes for chair?"
+  ],
+  "correctness": false
+}

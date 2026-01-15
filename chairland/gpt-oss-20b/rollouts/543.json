@@ -1,0 +1,32 @@
+{
+  "cot_content": "We need to interpret. Chairland, everything wears shoes. Mary has enough shoes to dress up herself and her stool. So she currently has shoes for Mary and stool. She no longer needs shoes for herself and stool. How many extra shoes will she need to dress up her chair? The answer is either 2 or 0. Probably 2 shoes for chair. So output 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need to interpret.",
+    "Chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "So she currently has shoes for Mary and stool.",
+    "She no longer needs shoes for herself and stool.",
+    "How many extra shoes will she need to dress up her chair?",
+    "The answer is either 2 or 0.",
+    "Probably 2 shoes for chair.",
+    "So output 2."
+  ],
+  "seed": 543,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need to interpret.",
+    "Chairland, everything wears shoes.",
+    "Mary has enough shoes to dress up herself and her stool.",
+    "So she currently has shoes for Mary and stool.",
+    "She no longer needs shoes for herself and stool.",
+    "How many extra shoes will she need to dress up her chair?",
+    "The answer is either 2 or 0.",
+    "Probably 2 shoes for chair.",
+    "So output 2."
+  ],
+  "correctness": false
+}

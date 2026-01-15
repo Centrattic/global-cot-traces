@@ -1,0 +1,28 @@
+{
+  "cot_content": "We need to minimize x^2 + y^2 given x + y = 10. Classic problem: For fixed sum, sum of squares minimized when numbers equal: x = y = 5. Then sum of squares = 5^2 + 5^2 = 50. But check: is that minimum? For real numbers, yes. Because x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy, so maximizing xy gives minimum. By AM-GM, xy <= ((x+y)/2)^2 = 25, so maximum xy = 25, giving minimum sum of squares = 100 - 2*25 = 50. So answer 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to minimize x^2 + y^2 given x + y = 10. Classic problem: For fixed sum, sum of squares minimized when numbers equal: x = y = 5. Then sum of squares = 5^2 + 5^2 = 50. But check: is that minimum? For real numbers, yes. Because x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy, so maximizing xy gives minimum. By AM-GM, xy <= ((x+y)/2)^2 = 25, so maximum xy = 25, giving minimum sum of squares = 100 - 2*25 = 50. So answer 50."
+  ],
+  "seed": 219,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to minimize x^2 + y^2 given x + y = 10.",
+    "Classic problem: For fixed sum,",
+    "sum of squares minimized when numbers equal: x = y = 5.",
+    "Then sum of squares = 5^2 + 5^2 = 50.",
+    "But check: is that minimum?",
+    "For real numbers, yes.",
+    "Because x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy,",
+    "so maximizing xy gives minimum.",
+    "By AM-GM, xy <= ((x+y)/2)^2 = 25,",
+    "so maximum xy = 25,",
+    "giving minimum sum of squares = 100 - 2*25 = 50.",
+    "So answer 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"3\", 4, \"4\", 7, \"1\", 12, \"4\"]"
+}

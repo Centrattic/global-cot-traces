@@ -1,0 +1,33 @@
+{
+  "cot_content": "We interpret: group: Carl, Bobby, Sammy. Conditions: Carl can't sit in a bucket with a snail (i.e., can't be together with Sammy). Sammy wants a few moments in the well all to herself -> she needs to be alone? She wants a few moments alone, so must be rescued separately? We need majority of group rescued. Majority of 3 is 2. So need at least 2 rescued. Constraints: cannot take Carl with Sammy. So to get 2 rescued: we could rescue Bobby and Carl together (since Bobby beetle no restriction). That's one pull. That rescues 2. That satisfies majority. So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We interpret: group: Carl, Bobby, Sammy. Conditions: Carl can't sit in a bucket with a snail (i.e., can't be together with Sammy). Sammy wants a few moments in the well all to herself -> she needs to be alone? She wants a few moments alone, so must be rescued separately? We need majority of group rescued. Majority of 3 is 2. So need at least 2 rescued. Constraints: cannot take Carl with Sammy. So to get 2 rescued: we could rescue Bobby and Carl together (since Bobby beetle no restriction). That's one pull. That rescues 2. That satisfies majority. So answer 1."
+  ],
+  "seed": 116,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We interpret: group:",
+    "Carl, Bobby, Sammy.",
+    "Conditions: Carl can't sit in a bucket with a snail (i.e.,",
+    "can't be together with Sammy).",
+    "Sammy wants a few moments in the well all to herself -> she needs to be alone?",
+    "She wants a few moments alone,",
+    "so must be rescued separately?",
+    "We need majority of group rescued.",
+    "Majority of 3 is 2.",
+    "So need at least 2 rescued.",
+    "Constraints: cannot take Carl with Sammy.",
+    "So to get 2 rescued:",
+    "we could rescue Bobby and Carl together",
+    "(since Bobby beetle no restriction).",
+    "That's one pull.",
+    "That rescues 2.",
+    "That satisfies majority.",
+    "So answer 1."
+  ],
+  "correctness": false
+}

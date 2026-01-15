@@ -1,0 +1,23 @@
+{
+  "cot_content": "We need to determine convergence of sum from n=1 to infinity of a_n = n^2/(n^3 + 1). For large n, a_n ~ n^2/n^3 = 1/n. So behaves like harmonic series. Since harmonic diverges, sum diverges. So answer 0. Provide only one number: 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to determine convergence of sum from n=1 to infinity of a_n = n^2/(n^3 + 1). For large n, a_n ~ n^2/n^3 = 1/n. So behaves like harmonic series. Since harmonic diverges, sum diverges. So answer 0. Provide only one number: 0."
+  ],
+  "seed": 146,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to determine convergence of sum from n=1 to infinity of a_n = n^2/(n^3 + 1).",
+    "For large n, a_n ~ n^2/n^3 = 1/n.",
+    "So behaves like harmonic series.",
+    "Since harmonic diverges,",
+    "sum diverges.",
+    "So answer 0.",
+    "Provide only one number: 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\"]"
+}

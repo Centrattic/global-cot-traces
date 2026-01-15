@@ -1,0 +1,40 @@
+{
+  "cot_content": "We need interpret puzzle: Albert rescues Carl the cricket, Bobby the beetle, Sammy the snail. Conditions: Carl can't sit in a bucket with a snail, and Sammy wants a few moments in the well all to herself. We want least number of times Albert will have to pull up the bucket to rescue the majority of the group. Majority of group means at least 2 of 3? So need rescue at least 2. Pull up bucket implies each pull can bring some out. But restrictions: if Carl in bucket with snail (Sammy) not allowed. So cannot rescue Carl and Sammy together. Also Sammy wants a few moments alone so maybe she wants to be alone in bucket? Maybe she must be alone for at least one pull. So scenario: first pull: pull Sammy alone -> she gets out. That counts as a pull. Then second pull: pull Carl and Bobby together (no snail). That would rescue majority (3 rescued). So 2 pulls. Could we do 1 pull? Pull all three? Not allowed due to Carl with snail. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret puzzle: Albert rescues Carl the cricket, Bobby the beetle, Sammy the snail. Conditions: Carl can't sit in a bucket with a snail, and Sammy wants a few moments in the well all to herself. We want least number of times Albert will have to pull up the bucket to rescue the majority of the group. Majority of group means at least 2 of 3? So need rescue at least 2. Pull up bucket implies each pull can bring some out. But restrictions: if Carl in bucket with snail (Sammy) not allowed. So cannot rescue Carl and Sammy together. Also Sammy wants a few moments alone so maybe she wants to be alone in bucket? Maybe she must be alone for at least one pull. So scenario: first pull: pull Sammy alone -> she gets out. That counts as a pull. Then second pull: pull Carl and Bobby together (no snail). That would rescue majority (3 rescued). So 2 pulls. Could we do 1 pull? Pull all three? Not allowed due to Carl with snail. So answer 2."
+  ],
+  "seed": 138,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret puzzle:",
+    "Albert rescues Carl the cricket,",
+    "Bobby the beetle,",
+    "Sammy the snail.",
+    "Conditions: Carl can't sit in a bucket with a snail,",
+    "and Sammy wants a few moments in the well all to herself.",
+    "We want least number of times Albert will have to pull up the bucket to rescue the majority of the group.",
+    "Majority of group means at least 2 of 3?",
+    "So need rescue at least 2.",
+    "Pull up bucket implies each pull can bring some out.",
+    "But restrictions: if Carl in bucket with snail (Sammy) not allowed.",
+    "So cannot rescue Carl and Sammy together.",
+    "Also Sammy wants a few moments alone so maybe she wants to be alone in bucket?",
+    "Maybe she must be alone for at least one pull.",
+    "So scenario: first pull:",
+    "pull Sammy alone -> she gets out.",
+    "That counts as a pull.",
+    "Then second pull:",
+    "pull Carl and Bobby together (no snail).",
+    "That would rescue majority (3 rescued).",
+    "So 2 pulls.",
+    "Could we do 1 pull?",
+    "Pull all three?",
+    "Not allowed due to Carl with snail.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

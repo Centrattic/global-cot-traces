@@ -1,0 +1,26 @@
+{
+  "cot_content": "We have x+y=10. We need min of x^2+y^2. Use formula: x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy. Since x+y fixed, minimize x^2+y^2 means maximize xy. Under real numbers, the maximum of xy given sum S is when x=y=S/2. So xy max = (S/2)^2 = (10/2)^2 = 25. Then x^2+y^2 = 100 - 2*25 = 100 - 50 = 50. Alternatively, directly: x=y=5 gives 25+25=50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We have x+y=10. We need min of x^2+y^2. Use formula: x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy. Since x+y fixed, minimize x^2+y^2 means maximize xy. Under real numbers, the maximum of xy given sum S is when x=y=S/2. So xy max = (S/2)^2 = (10/2)^2 = 25. Then x^2+y^2 = 100 - 2*25 = 100 - 50 = 50. Alternatively, directly: x=y=5 gives 25+25=50. So answer: 50."
+  ],
+  "seed": 290,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We have x+y=10.",
+    "We need min of x^2+y^2.",
+    "Use formula: x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy.",
+    "Since x+y fixed, minimize x^2+y^2 means maximize xy.",
+    "Under real numbers,",
+    "the maximum of xy given sum S is when x=y=S/2.",
+    "So xy max = (S/2)^2 = (10/2)^2 = 25.",
+    "Then x^2+y^2 = 100 - 2*25 = 100 - 50 = 50.",
+    "Alternatively, directly: x=y=5 gives 25+25=50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"1\", 9, \"4\"]"
+}

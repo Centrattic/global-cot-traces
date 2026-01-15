@@ -1,0 +1,28 @@
+{
+  "cot_content": "We need interpret: rescuing majority of group. Group: Carl, Bobby, Sammy = 3. Majority >1.5 so at least 2. Conditions: Carl can't sit in a bucket with a snail (Sammy). So cannot take Carl and Sammy together. Sammy wants a few moments in the well all to herself: meaning she needs to be alone? So must rescue Sammy separately. So need at least 2 pulls: one for Sammy alone, one for Carl and Bobby together. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: rescuing majority of group. Group: Carl, Bobby, Sammy = 3. Majority >1.5 so at least 2. Conditions: Carl can't sit in a bucket with a snail (Sammy). So cannot take Carl and Sammy together. Sammy wants a few moments in the well all to herself: meaning she needs to be alone? So must rescue Sammy separately. So need at least 2 pulls: one for Sammy alone, one for Carl and Bobby together. So answer 2."
+  ],
+  "seed": 149,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "rescuing majority of group.",
+    "Group: Carl, Bobby, Sammy = 3.",
+    "Majority >1.5 so at least 2.",
+    "Conditions: Carl can't sit in a bucket with a snail (Sammy).",
+    "So cannot take Carl and Sammy together.",
+    "Sammy wants a few moments in the well all to herself:",
+    "meaning she needs to be alone?",
+    "So must rescue Sammy separately.",
+    "So need at least 2 pulls:",
+    "one for Sammy alone,",
+    "one for Carl and Bobby together.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

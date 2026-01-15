@@ -1,0 +1,36 @@
+{
+  "cot_content": "We need minimal pulls to rescue majority (which is 3? group of 4? Actually group: Carl, Bobby, Sammy. Actually Albert rescuing Carl the cricket, Bobby the beetle, and Sammy the snail from the bottom of a deep dark well. That's 3 creatures. Majority means more than half? So majority of 3 is 2. So need to rescue at least 2. Constraints: Carl can't sit in bucket with a snail (so cannot be together with Sammy). Sammy wants a few moments alone. Likely need 2 pulls: first pull up Sammy alone, then pull up Carl and Bobby together? But Carl can't sit with snail, but Sammy alone is fine. So 2 pulls. Answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need minimal pulls to rescue majority (which is 3? group of 4? Actually group: Carl, Bobby, Sammy. Actually Albert rescuing Carl the cricket, Bobby the beetle, and Sammy the snail from the bottom of a deep dark well. That's 3 creatures. Majority means more than half? So majority of 3 is 2. So need to rescue at least 2. Constraints: Carl can't sit in bucket with a snail (so cannot be together with Sammy). Sammy wants a few moments alone. Likely need 2 pulls: first pull up Sammy alone, then pull up Carl and Bobby together? But Carl can't sit with snail, but Sammy alone is fine. So 2 pulls. Answer 2."
+  ],
+  "seed": 253,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need minimal pulls to rescue majority (which is 3?",
+    "group of 4?",
+    "Actually group: Carl,",
+    "Bobby, Sammy.",
+    "Actually Albert rescuing Carl the cricket,",
+    "Bobby the beetle,",
+    "and Sammy the snail from the bottom of a deep dark well.",
+    "That's 3 creatures.",
+    "Majority means more than half?",
+    "So majority of 3 is 2.",
+    "So need to rescue at least 2.",
+    "Constraints: Carl can't sit in bucket with a snail",
+    "(so cannot be together with Sammy).",
+    "Sammy wants a few moments alone.",
+    "Likely need 2 pulls:",
+    "first pull up Sammy alone,",
+    "then pull up Carl and Bobby together?",
+    "But Carl can't sit with snail,",
+    "but Sammy alone is fine.",
+    "So 2 pulls.",
+    "Answer 2."
+  ],
+  "correctness": true
+}

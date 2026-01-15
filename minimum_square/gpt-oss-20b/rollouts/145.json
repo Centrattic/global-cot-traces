@@ -1,0 +1,23 @@
+{
+  "cot_content": "We need to find minimum of x^2 + y^2 given x + y = 10. Classic optimization: For real numbers, minimize sum of squares given sum fixed. Use Lagrange or Cauchy: x^2 + y^2 >= (x+y)^2 / 2 = 100/2 = 50. Achieved when x=y=5. So minimal value = 50.\n\nThus answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to find minimum of x^2 + y^2 given x + y = 10. Classic optimization: For real numbers, minimize sum of squares given sum fixed. Use Lagrange or Cauchy: x^2 + y^2 >= (x+y)^2 / 2 = 100/2 = 50. Achieved when x=y=5. So minimal value = 50.\n\nThus answer: 50."
+  ],
+  "seed": 145,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to find minimum of x^2 + y^2 given x + y = 10.",
+    "Classic optimization: For real numbers,",
+    "minimize sum of squares given sum fixed.",
+    "Use Lagrange or Cauchy: x^2 + y^2 >= (x+y)^2 / 2 = 100/2 = 50.",
+    "Achieved when x=y=5.",
+    "So minimal value = 50.",
+    "Thus answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"1\", 5, \"4\"]"
+}

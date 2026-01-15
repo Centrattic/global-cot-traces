@@ -1,0 +1,27 @@
+{
+  "cot_content": "We need to determine if the infinite series sum_{n=1}^\\infty n^2/(n^3+1) converges. We need to test convergence. For large n, n^3+1 ~ n^3, so term ~ n^2 / n^3 = 1/n. So series behaves like harmonic series. Since harmonic diverges, series diverges. So answer is 0.\n\nBut let's double-check: As n -> infinity, a_n ~ 1/n, so sum diverges. Yes.\n\nThus output \"0\".",
+  "response_content": "0",
+  "sentences": [
+    "We need to determine if the infinite series sum_{n=1}^\\infty n^2/(n^3+1) converges. We need to test convergence. For large n, n^3+1 ~ n^3, so term ~ n^2 / n^3 = 1/n. So series behaves like harmonic series. Since harmonic diverges, series diverges. So answer is 0.\n\nBut let's double-check: As n -> infinity, a_n ~ 1/n, so sum diverges. Yes.\n\nThus output \"0\"."
+  ],
+  "seed": 169,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to determine if the infinite series sum_{n=1}^\\infty n^2/(n^3+1) converges.",
+    "We need to test convergence.",
+    "For large n, n^3+1 ~ n^3, so term ~ n^2 / n^3 = 1/n.",
+    "So series behaves like harmonic series.",
+    "Since harmonic diverges,",
+    "series diverges.",
+    "So answer is 0.",
+    "But let's double-check:",
+    "As n -> infinity, a_n ~ 1/n, so sum diverges.",
+    "Yes.",
+    "Thus output \"0\"."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\", 9, \"D\"]"
+}

@@ -1,0 +1,30 @@
+{
+  "cot_content": "We need to find minimum of x^2 + y^2 subject to x + y = 10. For reals, the minimum occurs when x = y = 5, giving sum of squares = 25 + 25 = 50. But let's double-check: For given sum S=10, minimize sum of squares. Use that (x + y)^2 = x^2 + 2xy + y^2. So x^2 + y^2 = (x + y)^2 - 2xy = 100 - 2xy. To minimize, maximize xy. For fixed sum, product is maximized when x=y=5 => xy=25, so sum squares = 100 - 2*25 = 100 - 50 = 50. Indeed. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to find minimum of x^2 + y^2 subject to x + y = 10. For reals, the minimum occurs when x = y = 5, giving sum of squares = 25 + 25 = 50. But let's double-check: For given sum S=10, minimize sum of squares. Use that (x + y)^2 = x^2 + 2xy + y^2. So x^2 + y^2 = (x + y)^2 - 2xy = 100 - 2xy. To minimize, maximize xy. For fixed sum, product is maximized when x=y=5 => xy=25, so sum squares = 100 - 2*25 = 100 - 50 = 50. Indeed. So answer: 50."
+  ],
+  "seed": 169,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to find minimum of x^2 + y^2 subject to x + y = 10.",
+    "For reals, the minimum occurs when x = y = 5,",
+    "giving sum of squares = 25 + 25 = 50.",
+    "But let's double-check:",
+    "For given sum S=10,",
+    "minimize sum of squares.",
+    "Use that (x + y)^2 = x^2 + 2xy + y^2.",
+    "So x^2 + y^2 = (x + y)^2 - 2xy = 100 - 2xy.",
+    "To minimize, maximize xy.",
+    "For fixed sum,",
+    "product is maximized when x=y=5 =>",
+    "xy=25, so sum squares = 100 - 2*25 = 100 - 50 = 50.",
+    "Indeed.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\", 8, \"1\", 11, \"4\"]"
+}

@@ -1,0 +1,28 @@
+{
+  "cot_content": "Mary and stool no longer need shoes. She had enough to dress herself and stool. So she used all shoes. Now chair needs shoes. She has no extra. So need 2 shoes. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes.",
+    "She had enough to dress herself and stool.",
+    "So she used all shoes.",
+    "Now chair needs shoes.",
+    "She has no extra.",
+    "So need 2 shoes.",
+    "Output 2."
+  ],
+  "seed": 290,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes.",
+    "She had enough to dress herself and stool.",
+    "So she used all shoes.",
+    "Now chair needs shoes.",
+    "She has no extra.",
+    "So need 2 shoes.",
+    "Output 2."
+  ],
+  "correctness": false
+}

@@ -1,0 +1,24 @@
+{
+  "cot_content": "We need to decide if sum_{n=1}^\\infty n^2/(n^3+1) converges. For large n, n^2/(n^3+1) ~ n^2/n^3 = 1/n. So terms ~ 1/n. Harmonic series diverges. We can test limit comparison: limit as n→∞ of (n^2/(n^3+1)) / (1/n) = limit n^2/(n^3+1) * n = n^3/(n^3+1) → 1. So diverges. So answer 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to decide if sum_{n=1}^\\infty n^2/(n^3+1) converges. For large n, n^2/(n^3+1) ~ n^2/n^3 = 1/n. So terms ~ 1/n. Harmonic series diverges. We can test limit comparison: limit as n→∞ of (n^2/(n^3+1)) / (1/n) = limit n^2/(n^3+1) * n = n^3/(n^3+1) → 1. So diverges. So answer 0."
+  ],
+  "seed": 282,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to decide if sum_{n=1}^\\infty n^2/(n^3+1) converges.",
+    "For large n, n^2/(n^3+1) ~ n^2/n^3 = 1/n.",
+    "So terms ~ 1/n.",
+    "Harmonic series diverges.",
+    "We can test limit comparison:",
+    "limit as n→∞ of (n^2/(n^3+1)) / (1/n) = limit n^2/(n^3+1) * n = n^3/(n^3+1) → 1.",
+    "So diverges.",
+    "So answer 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"B\", 3, \"D\", 4, \"B\"]"
+}

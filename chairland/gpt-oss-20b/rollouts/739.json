@@ -1,0 +1,33 @@
+{
+  "cot_content": "Mary and stool already have shoes now she needs to dress chair? We need extra shoes: if each wears shoes; Mary had enough for herself and stool. After they no longer need shoes, chair needs? She had enough for herself and stool; but chair also needs? If she had enough for both, maybe she had 4 shoes? She needs 2 more for chair? So output 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool already have shoes now she needs to dress chair?",
+    "We need extra shoes: if each wears shoes; Mary had enough for herself and stool.",
+    "After they no longer need shoes, chair needs?",
+    "She had enough for herself and stool; but chair also needs?",
+    "If she had enough for both, maybe she had 4 shoes?",
+    "She needs 2 more for chair?",
+    "So output 2."
+  ],
+  "seed": 739,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes now she needs to dress chair?",
+    "We need extra shoes:",
+    "if each wears shoes;",
+    "Mary had enough for herself and stool.",
+    "After they no longer need shoes,",
+    "chair needs?",
+    "She had enough for herself and stool;",
+    "but chair also needs?",
+    "If she had enough for both,",
+    "maybe she had 4 shoes?",
+    "She needs 2 more for chair?",
+    "So output 2."
+  ],
+  "correctness": false
+}

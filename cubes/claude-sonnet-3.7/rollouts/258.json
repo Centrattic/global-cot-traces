@@ -1,0 +1,22 @@
+{
+  "cot_content": "We know that:\n- a + b = 7\n- ab = 10\n\nWe want to find a^3 + b^3.\n\nThere's a formula for a^3 + b^3. It is:\na^3 + b^3 = (a+b)^3 - 3ab",
+  "response_content": "",
+  "sentences": [
+    "We know that:\n- a + b = 7\n- ab = 10\n\nWe want to find a^3 + b^3.\n\nThere's a formula for a^3 + b^3. It is:\na^3 + b^3 = (a+b)^3 - 3ab"
+  ],
+  "seed": 258,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "We know that: - a + b = 7",
+    "- ab = 10",
+    "We want to find a^3 + b^3.",
+    "There's a formula for a^3 + b^3.",
+    "It is:",
+    "a^3 + b^3 = (a+b)^3 - 3ab"
+  ],
+  "correctness": false,
+  "multi_algorithm": "[\"0\"]"
+}

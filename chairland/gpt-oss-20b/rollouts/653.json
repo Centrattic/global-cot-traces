@@ -1,0 +1,19 @@
+{
+  "cot_content": "She already has enough for herself and stool, so chair needs none. answer 0.",
+  "response_content": "0",
+  "sentences": [
+    "She already has enough for herself and stool, so chair needs none.",
+    "answer 0."
+  ],
+  "seed": 653,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "She already has enough for herself and stool,",
+    "so chair needs none.",
+    "answer 0."
+  ],
+  "correctness": true
+}

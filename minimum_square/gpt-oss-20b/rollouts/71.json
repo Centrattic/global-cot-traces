@@ -1,0 +1,23 @@
+{
+  "cot_content": "We have constraint x+y=10. Want minimize x^2 + y^2. It's classic: minimize sum of squares given sum. For real numbers, we find that the minimal occurs when x=y=5. Then sum of squares = 5^2+5^2 = 25+25=50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We have constraint x+y=10. Want minimize x^2 + y^2. It's classic: minimize sum of squares given sum. For real numbers, we find that the minimal occurs when x=y=5. Then sum of squares = 5^2+5^2 = 25+25=50. So answer: 50."
+  ],
+  "seed": 71,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We have constraint x+y=10.",
+    "Want minimize x^2 + y^2.",
+    "It's classic: minimize sum of squares given sum.",
+    "For real numbers,",
+    "we find that the minimal occurs when x=y=5.",
+    "Then sum of squares = 5^2+5^2 = 25+25=50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

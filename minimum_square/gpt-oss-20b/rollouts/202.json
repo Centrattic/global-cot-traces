@@ -1,0 +1,21 @@
+{
+  "cot_content": "We need minimize x^2 + y^2 subject to x + y = 10. Classic: For given sum, min occurs when x=y=5. Then sum of squares 5^2+5^2=50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need minimize x^2 + y^2 subject to x + y = 10. Classic: For given sum, min occurs when x=y=5. Then sum of squares 5^2+5^2=50. So answer: 50."
+  ],
+  "seed": 202,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need minimize x^2 + y^2 subject to x + y = 10.",
+    "Classic: For given sum,",
+    "min occurs when x=y=5.",
+    "Then sum of squares 5^2+5^2=50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

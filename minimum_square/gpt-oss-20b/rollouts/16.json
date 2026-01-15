@@ -1,0 +1,30 @@
+{
+  "cot_content": "We need to find minimum of x^2 + y^2 given x+y=10. For real numbers. Standard approach: For given sum, sum of squares minimized when numbers equal: x=y=5. Then sum of squares = 5^2+5^2 = 25+25=50. But let's double-check: Use formula: x^2 + y^2 = (x+y)^2 - 2xy. Given sum S=10, so expression = 100 - 2xy. To minimize, we maximize xy. For given sum, maximum product occurs when x=y=5, product 25. Then expression = 100 - 2*25 = 100-50=50. Minimum is 50. So answer 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to find minimum of x^2 + y^2 given x+y=10. For real numbers. Standard approach: For given sum, sum of squares minimized when numbers equal: x=y=5. Then sum of squares = 5^2+5^2 = 25+25=50. But let's double-check: Use formula: x^2 + y^2 = (x+y)^2 - 2xy. Given sum S=10, so expression = 100 - 2xy. To minimize, we maximize xy. For given sum, maximum product occurs when x=y=5, product 25. Then expression = 100 - 2*25 = 100-50=50. Minimum is 50. So answer 50."
+  ],
+  "seed": 16,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to find minimum of x^2 + y^2 given x+y=10.",
+    "For real numbers.",
+    "Standard approach: For given sum,",
+    "sum of squares minimized when numbers equal: x=y=5.",
+    "Then sum of squares = 5^2+5^2 = 25+25=50.",
+    "But let's double-check:",
+    "Use formula: x^2 + y^2 = (x+y)^2 - 2xy.",
+    "Given sum S=10, so expression = 100 - 2xy.",
+    "To minimize, we maximize xy.",
+    "For given sum,",
+    "maximum product occurs when x=y=5, product 25.",
+    "Then expression = 100 - 2*25 = 100-50=50.",
+    "Minimum is 50.",
+    "So answer 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"3\", 5, \"4\", 8, \"1\", 11, \"4\"]"
+}

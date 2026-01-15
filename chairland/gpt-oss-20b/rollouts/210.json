@@ -1,0 +1,31 @@
+{
+  "cot_content": "We have Mary and stool each had shoes initially. Now they no longer need shoes. How many extra shoes needed for chair? Likely 2 shoes per person? So if Mary had 2 shoes, stool 2, total 4. If no longer need, 0. Chair needs 2 shoes. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have Mary and stool each had shoes initially.",
+    "Now they no longer need shoes.",
+    "How many extra shoes needed for chair?",
+    "Likely 2 shoes per person?",
+    "So if Mary had 2 shoes, stool 2, total 4.",
+    "If no longer need, 0.",
+    "Chair needs 2 shoes.",
+    "So answer 2."
+  ],
+  "seed": 210,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have Mary and stool each had shoes initially.",
+    "Now they no longer need shoes.",
+    "How many extra shoes needed for chair?",
+    "Likely 2 shoes per person?",
+    "So if Mary had 2 shoes,",
+    "stool 2, total 4.",
+    "If no longer need, 0.",
+    "Chair needs 2 shoes.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

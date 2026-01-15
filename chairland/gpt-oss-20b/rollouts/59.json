@@ -1,0 +1,30 @@
+{
+  "cot_content": "Mary and stool already have shoes, but they no longer need them. So only chair needs shoes. Chair needs a pair? In chairland everything wears shoes, so chair needs shoes. How many extra shoes will she need? Probably 2 shoes (a pair). So output 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool already have shoes, but they no longer need them.",
+    "So only chair needs shoes.",
+    "Chair needs a pair?",
+    "In chairland everything wears shoes, so chair needs shoes.",
+    "How many extra shoes will she need?",
+    "Probably 2 shoes (a pair).",
+    "So output 2."
+  ],
+  "seed": 59,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes,",
+    "but they no longer need them.",
+    "So only chair needs shoes.",
+    "Chair needs a pair?",
+    "In chairland everything wears shoes,",
+    "so chair needs shoes.",
+    "How many extra shoes will she need?",
+    "Probably 2 shoes (a pair).",
+    "So output 2."
+  ],
+  "correctness": false
+}

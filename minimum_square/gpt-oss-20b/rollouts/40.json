@@ -1,0 +1,31 @@
+{
+  "cot_content": "We have constraint x+y=10. We want minimize x^2 + y^2. For real numbers. Use method: sum of squares given sum fixed. Let x = t, y = 10 - t. Then f(t)=t^2 + (10 - t)^2 = t^2 + 100 - 20t + t^2 = 2t^2 -20t +100. Vertex at t=20/(4)=5. So min value f(5)=2*25 -20*5 +100 =50 -100 +100 =50. Alternatively compute using formula: x^2+y^2 = (x+y)^2 -2xy =100 -2xy. To minimize need maximize xy. For given sum, max product occurs when x=y=5 => xy=25 => value=100 - 50 =50. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We have constraint x+y=10. We want minimize x^2 + y^2. For real numbers. Use method: sum of squares given sum fixed. Let x = t, y = 10 - t. Then f(t)=t^2 + (10 - t)^2 = t^2 + 100 - 20t + t^2 = 2t^2 -20t +100. Vertex at t=20/(4)=5. So min value f(5)=2*25 -20*5 +100 =50 -100 +100 =50. Alternatively compute using formula: x^2+y^2 = (x+y)^2 -2xy =100 -2xy. To minimize need maximize xy. For given sum, max product occurs when x=y=5 => xy=25 => value=100 - 50 =50. So answer: 50."
+  ],
+  "seed": 40,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We have constraint x+y=10.",
+    "We want minimize x^2 + y^2.",
+    "For real numbers.",
+    "Use method: sum of squares given sum fixed.",
+    "Let x = t, y = 10 - t.",
+    "Then f(t)=t^2 + (10 - t)^2 = t^2 + 100 - 20t + t^2 = 2t^2 -20t +100.",
+    "Vertex at t=20/(4)=5.",
+    "So min value f(5)=2*25 -20*5 +100 =50 -100 +100 =50.",
+    "Alternatively compute using formula:",
+    "x^2+y^2 = (x+y)^2 -2xy =100 -2xy.",
+    "To minimize need maximize xy.",
+    "For given sum,",
+    "max product occurs when x=y=5 =>",
+    "xy=25 => value=100 - 50 =50.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"0\", 11, \"1\", 13, \"4\"]"
+}

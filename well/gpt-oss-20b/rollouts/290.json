@@ -1,0 +1,35 @@
+{
+  "cot_content": "We need to interpret: group: Carl the cricket, Bobby the beetle, Sammy the snail. Constraints: Carl can't sit in a bucket with a snail. So Carl cannot be in same bucket as Sammy. Sammy wants a few moments alone in well before being rescued? So she wants to be alone in bucket? Likely she wants to be rescued alone. We need least number of pulls to rescue majority of group. Majority of 3 = 2. So need to get at least 2 out. Need avoid Carl+Sammy together. We can pull up bucket with Bobby and maybe Carl? That's 2. That rescues majority. That's 1 pull. But Sammy still in well. But majority rescued. So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We need to interpret: group: Carl the cricket, Bobby the beetle, Sammy the snail. Constraints: Carl can't sit in a bucket with a snail. So Carl cannot be in same bucket as Sammy. Sammy wants a few moments alone in well before being rescued? So she wants to be alone in bucket? Likely she wants to be rescued alone. We need least number of pulls to rescue majority of group. Majority of 3 = 2. So need to get at least 2 out. Need avoid Carl+Sammy together. We can pull up bucket with Bobby and maybe Carl? That's 2. That rescues majority. That's 1 pull. But Sammy still in well. But majority rescued. So answer 1."
+  ],
+  "seed": 290,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We need to interpret:",
+    "group: Carl the cricket,",
+    "Bobby the beetle,",
+    "Sammy the snail.",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "So Carl cannot be in same bucket as Sammy.",
+    "Sammy wants a few moments alone in well before being rescued?",
+    "So she wants to be alone in bucket?",
+    "Likely she wants to be rescued alone.",
+    "We need least number of pulls to rescue majority of group.",
+    "Majority of 3 = 2.",
+    "So need to get at least 2 out.",
+    "Need avoid Carl+Sammy together.",
+    "We can pull up bucket with Bobby and maybe Carl?",
+    "That's 2.",
+    "That rescues majority.",
+    "That's 1 pull.",
+    "But Sammy still in well.",
+    "But majority rescued.",
+    "So answer 1."
+  ],
+  "correctness": false
+}

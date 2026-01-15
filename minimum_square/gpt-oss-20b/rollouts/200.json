@@ -1,0 +1,29 @@
+{
+  "cot_content": "We have constraint x+y=10. Want minimize x^2 + y^2. This is a standard problem. x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy. To minimize, maximize xy. Under x+y fixed, maximum product occurs when x=y=5. Then xy=25. So min x^2+y^2 = 100 - 2*25 = 100-50 = 50. Alternatively use method: x^2 + y^2 = (x+y)^2 - 2xy. For fixed sum, product max at equal. So answer 50. Thus output 50.",
+  "response_content": "50",
+  "sentences": [
+    "We have constraint x+y=10. Want minimize x^2 + y^2. This is a standard problem. x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy. To minimize, maximize xy. Under x+y fixed, maximum product occurs when x=y=5. Then xy=25. So min x^2+y^2 = 100 - 2*25 = 100-50 = 50. Alternatively use method: x^2 + y^2 = (x+y)^2 - 2xy. For fixed sum, product max at equal. So answer 50. Thus output 50."
+  ],
+  "seed": 200,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We have constraint x+y=10.",
+    "Want minimize x^2 + y^2.",
+    "This is a standard problem.",
+    "x^2 + y^2 = (x+y)^2 - 2xy = 100 - 2xy.",
+    "To minimize, maximize xy.",
+    "Under x+y fixed, maximum product occurs when x=y=5.",
+    "Then xy=25.",
+    "So min x^2+y^2 = 100 - 2*25 = 100-50 = 50.",
+    "Alternatively use method: x^2 + y^2 = (x+y)^2 - 2xy.",
+    "For fixed sum,",
+    "product max at equal.",
+    "So answer 50.",
+    "Thus output 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"1\", 6, \"4\"]"
+}

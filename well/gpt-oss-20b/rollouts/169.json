@@ -1,0 +1,38 @@
+{
+  "cot_content": "We need interpret: We have Albert rescuing Carl the cricket, Bobby the beetle, and Sammy the snail from the bottom of a deep dark well. Constraint: Carl can't sit in a bucket with a snail, and Sammy wants a few moments in the well all to herself. Ask: least number of times Albert will have to pull up the bucket to rescue the majority of the group? Majority of group = at least 2 of 3? So need rescue at least 2. Need minimal pulls given constraints.\n\nWe have bucket can hold some? Probably can hold any combination except Carl+snail together. Also Sammy wants a few moments alone, so she cannot be with others in bucket? Means she needs to be alone in bucket? So she cannot be with others. So we need to rescue at least 2 of them. Options: we can rescue Bobby and Carl together? That's allowed: not snail. So one pull with Bobby and Carl. Sammy remains. That's majority rescued (2/3). So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We need interpret: We have Albert rescuing Carl the cricket, Bobby the beetle, and Sammy the snail from the bottom of a deep dark well. Constraint: Carl can't sit in a bucket with a snail, and Sammy wants a few moments in the well all to herself. Ask: least number of times Albert will have to pull up the bucket to rescue the majority of the group? Majority of group = at least 2 of 3? So need rescue at least 2. Need minimal pulls given constraints.\n\nWe have bucket can hold some? Probably can hold any combination except Carl+snail together. Also Sammy wants a few moments alone, so she cannot be with others in bucket? Means she needs to be alone in bucket? So she cannot be with others. So we need to rescue at least 2 of them. Options: we can rescue Bobby and Carl together? That's allowed: not snail. So one pull with Bobby and Carl. Sammy remains. That's majority rescued (2/3). So answer 1."
+  ],
+  "seed": 169,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "We have Albert rescuing Carl the cricket,",
+    "Bobby the beetle,",
+    "and Sammy the snail from the bottom of a deep dark well.",
+    "Constraint: Carl can't sit in a bucket with a snail,",
+    "and Sammy wants a few moments in the well all to herself.",
+    "Ask: least number of times Albert will have to pull up the bucket to rescue the majority of the group?",
+    "Majority of group = at least 2 of 3?",
+    "So need rescue at least 2.",
+    "Need minimal pulls given constraints.",
+    "We have bucket can hold some?",
+    "Probably can hold any combination except Carl+snail together.",
+    "Also Sammy wants a few moments alone,",
+    "so she cannot be with others in bucket?",
+    "Means she needs to be alone in bucket?",
+    "So she cannot be with others.",
+    "So we need to rescue at least 2 of them.",
+    "Options: we can rescue Bobby and Carl together?",
+    "That's allowed: not snail.",
+    "So one pull with Bobby and Carl.",
+    "Sammy remains.",
+    "That's majority rescued (2/3).",
+    "So answer 1."
+  ],
+  "correctness": false
+}

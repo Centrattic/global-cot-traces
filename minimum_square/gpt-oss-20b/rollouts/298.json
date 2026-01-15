@@ -1,0 +1,28 @@
+{
+  "cot_content": "We need to find minimum of x^2 + y^2 subject to x+y=10. This is a classic optimization: minimize sum of squares given fixed sum. Use either Lagrange multipliers or note that (x+y)^2 = x^2 + 2xy + y^2. Given x+y=10, so 100 = x^2 + 2xy + y^2. So x^2 + y^2 = 100 - 2xy. To minimize x^2 + y^2 we need to maximize xy. For given sum, product is maximized when x=y=5. Then xy=25. So min x^2 + y^2 = 100 - 2*25 = 100 - 50 = 50. So answer 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to find minimum of x^2 + y^2 subject to x+y=10. This is a classic optimization: minimize sum of squares given fixed sum. Use either Lagrange multipliers or note that (x+y)^2 = x^2 + 2xy + y^2. Given x+y=10, so 100 = x^2 + 2xy + y^2. So x^2 + y^2 = 100 - 2xy. To minimize x^2 + y^2 we need to maximize xy. For given sum, product is maximized when x=y=5. Then xy=25. So min x^2 + y^2 = 100 - 2*25 = 100 - 50 = 50. So answer 50."
+  ],
+  "seed": 298,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to find minimum of x^2 + y^2 subject to x+y=10.",
+    "This is a classic optimization:",
+    "minimize sum of squares given fixed sum.",
+    "Use either Lagrange multipliers or note that (x+y)^2 = x^2 + 2xy + y^2.",
+    "Given x+y=10, so 100 = x^2 + 2xy + y^2.",
+    "So x^2 + y^2 = 100 - 2xy.",
+    "To minimize x^2 + y^2 we need to maximize xy.",
+    "For given sum,",
+    "product is maximized when x=y=5.",
+    "Then xy=25.",
+    "So min x^2 + y^2 = 100 - 2*25 = 100 - 50 = 50.",
+    "So answer 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"2\", 6, \"1\", 9, \"4\"]"
+}

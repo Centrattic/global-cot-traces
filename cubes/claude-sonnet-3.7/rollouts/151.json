@@ -1,0 +1,17 @@
+{
+  "cot_content": "We need to find $a^3 + b^3$ given that $a + b = 7$",
+  "response_content": "",
+  "sentences": [
+    "We need to find $a^3 + b^3$ given that $a + b = 7$"
+  ],
+  "seed": 151,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "We need to find $a^3 + b^3$ given that $a + b = 7$"
+  ],
+  "correctness": false,
+  "multi_algorithm": "None"
+}

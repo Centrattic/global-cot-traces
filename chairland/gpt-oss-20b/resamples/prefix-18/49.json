@@ -1,0 +1,31 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair needs shoes.We need determine if chair needs shoes. She has enough shoes to dress up herself and stool. Only chair needs shoes. How many extra shoes? If chair needs shoes, she needs 2. If not, 0. Likely chair needs shoes, so 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair needs shoes.We need determine if chair needs shoes.",
+    "She has enough shoes to dress up herself and stool.",
+    "Only chair needs shoes.",
+    "How many extra shoes?",
+    "If chair needs shoes, she needs 2.",
+    "If not, 0.",
+    "Likely chair needs shoes, so 2."
+  ],
+  "seed": 49,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-18",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair needs shoes.",
+    "We need determine if chair needs shoes.",
+    "She has enough shoes to dress up herself and stool.",
+    "Only chair needs shoes.",
+    "How many extra shoes?",
+    "If chair needs shoes,",
+    "she needs 2.",
+    "If not, 0.",
+    "Likely chair needs shoes, so 2."
+  ],
+  "correctness": false
+}

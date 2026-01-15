@@ -1,0 +1,35 @@
+{
+  "cot_content": "We need minimal pulls to rescue majority (3 people). Only 4 total? Actually group: Carl, Bobby, Sammy. That's 3. Majority means at least 2? majority of group of 3 is 2. So rescue 2. Constraints: Carl can't sit in bucket with a snail. So cannot bring Carl and Sammy together. Sammy wants a few moments alone. So she wants to be alone in bucket? So we can't bring her with others? She wants alone. So we can rescue her alone. We can also rescue Bobby alone. That would be 2 pulls. Could we rescue all 3 in one pull? No because cannot have Carl with snail. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need minimal pulls to rescue majority (3 people). Only 4 total? Actually group: Carl, Bobby, Sammy. That's 3. Majority means at least 2? majority of group of 3 is 2. So rescue 2. Constraints: Carl can't sit in bucket with a snail. So cannot bring Carl and Sammy together. Sammy wants a few moments alone. So she wants to be alone in bucket? So we can't bring her with others? She wants alone. So we can rescue her alone. We can also rescue Bobby alone. That would be 2 pulls. Could we rescue all 3 in one pull? No because cannot have Carl with snail. So answer 2."
+  ],
+  "seed": 206,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need minimal pulls to rescue majority (3 people).",
+    "Only 4 total?",
+    "Actually group: Carl,",
+    "Bobby, Sammy.",
+    "That's 3.",
+    "Majority means at least 2?",
+    "majority of group of 3 is 2.",
+    "So rescue 2.",
+    "Constraints: Carl can't sit in bucket with a snail.",
+    "So cannot bring Carl and Sammy together.",
+    "Sammy wants a few moments alone.",
+    "So she wants to be alone in bucket?",
+    "So we can't bring her with others?",
+    "She wants alone.",
+    "So we can rescue her alone.",
+    "We can also rescue Bobby alone.",
+    "That would be 2 pulls.",
+    "Could we rescue all 3 in one pull?",
+    "No because cannot have Carl with snail.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

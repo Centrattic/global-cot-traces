@@ -1,0 +1,28 @@
+{
+  "cot_content": "We have constraint x + y = 10. We want minimize x^2 + y^2. Known result: for given sum, the sum of squares is minimized when x = y = sum/2. So x=y=5. Then x^2+y^2=25+25=50. So answer 50.\n\nCheck if any other nuance: x and y can be any real numbers. Yes. So minimum 50. Answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We have constraint x + y = 10. We want minimize x^2 + y^2. Known result: for given sum, the sum of squares is minimized when x = y = sum/2. So x=y=5. Then x^2+y^2=25+25=50. So answer 50.\n\nCheck if any other nuance: x and y can be any real numbers. Yes. So minimum 50. Answer: 50."
+  ],
+  "seed": 58,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We have constraint x + y = 10.",
+    "We want minimize x^2 + y^2.",
+    "Known result: for given sum,",
+    "the sum of squares is minimized when x = y = sum/2.",
+    "So x=y=5.",
+    "Then x^2+y^2=25+25=50.",
+    "So answer 50.",
+    "Check if any other nuance:",
+    "x and y can be any real numbers.",
+    "Yes.",
+    "So minimum 50.",
+    "Answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"2\", 4, \"3\", 5, \"4\"]"
+}

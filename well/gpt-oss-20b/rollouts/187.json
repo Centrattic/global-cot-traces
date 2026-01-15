@@ -1,0 +1,42 @@
+{
+  "cot_content": "We have 3 animals: Carl (cricket), Bobby (beetle), Sammy (snail). Conditions: Carl can't sit in a bucket with a snail. So cannot be with Sammy together. Sammy wants a few moments alone in the well, so she must be alone at some point? Likely she wants to be alone before being rescued. We need minimal pulls to rescue majority (i.e., at least 2 of them). We can pick order.\n\nWe can pull bucket up with one or more. If we pull once, we can rescue at most 2? But Carl and Sammy can't together. So if we pull once with Bobby and either Carl or Sammy? If we bring Bobby and Carl together, that's fine. Sammy left. Then majority rescued (2). But Sammy wants moments alone—she's still in well but alone? She is alone in well with no others. That satisfies. So one pull suffices. But does Carl can't sit with snail means cannot be in same bucket, but they are separate. So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We have 3 animals: Carl (cricket), Bobby (beetle), Sammy (snail). Conditions: Carl can't sit in a bucket with a snail. So cannot be with Sammy together. Sammy wants a few moments alone in the well, so she must be alone at some point? Likely she wants to be alone before being rescued. We need minimal pulls to rescue majority (i.e., at least 2 of them). We can pick order.\n\nWe can pull bucket up with one or more. If we pull once, we can rescue at most 2? But Carl and Sammy can't together. So if we pull once with Bobby and either Carl or Sammy? If we bring Bobby and Carl together, that's fine. Sammy left. Then majority rescued (2). But Sammy wants moments alone—she's still in well but alone? She is alone in well with no others. That satisfies. So one pull suffices. But does Carl can't sit with snail means cannot be in same bucket, but they are separate. So answer 1."
+  ],
+  "seed": 187,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We have 3 animals:",
+    "Carl (cricket), Bobby (beetle),",
+    "Sammy (snail).",
+    "Conditions: Carl can't sit in a bucket with a snail.",
+    "So cannot be with Sammy together.",
+    "Sammy wants a few moments alone in the well,",
+    "so she must be alone at some point?",
+    "Likely she wants to be alone before being rescued.",
+    "We need minimal pulls to rescue majority (i.e.,",
+    "at least 2 of them).",
+    "We can pick order.",
+    "We can pull bucket up with one or more.",
+    "If we pull once,",
+    "we can rescue at most 2?",
+    "But Carl and Sammy can't together.",
+    "So if we pull once with Bobby and either Carl or Sammy?",
+    "If we bring Bobby and Carl together,",
+    "that's fine.",
+    "Sammy left.",
+    "Then majority rescued (2).",
+    "But Sammy wants moments alone—she's still in well but alone?",
+    "She is alone in well with no others.",
+    "That satisfies.",
+    "So one pull suffices.",
+    "But does Carl can't sit with snail means cannot be in same bucket,",
+    "but they are separate.",
+    "So answer 1."
+  ],
+  "correctness": false
+}

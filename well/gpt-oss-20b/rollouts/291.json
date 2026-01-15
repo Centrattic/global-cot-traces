@@ -1,0 +1,32 @@
+{
+  "cot_content": "We need majority of group: 4? Actually Albert, Carl, Bobby, Sammy? Actually Albert not counted as part of group? group of 3? \"rescuing the majority of the group\" meaning majority of the animals? There are 3 animals. Majority = at least 2. We need to pull up bucket minimal times. Constraints: Carl can't sit with a snail, so cannot combine Carl with Sammy in same bucket. Sammy wants a few moments alone so cannot be with others? Means Sammy must go alone. So need to rescue Sammy separately (1 pull), then rescue Carl and Bobby together (2nd pull). So 2 pulls. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need majority of group: 4? Actually Albert, Carl, Bobby, Sammy? Actually Albert not counted as part of group? group of 3? \"rescuing the majority of the group\" meaning majority of the animals? There are 3 animals. Majority = at least 2. We need to pull up bucket minimal times. Constraints: Carl can't sit with a snail, so cannot combine Carl with Sammy in same bucket. Sammy wants a few moments alone so cannot be with others? Means Sammy must go alone. So need to rescue Sammy separately (1 pull), then rescue Carl and Bobby together (2nd pull). So 2 pulls. Output 2."
+  ],
+  "seed": 291,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need majority of group: 4?",
+    "Actually Albert, Carl,",
+    "Bobby, Sammy?",
+    "Actually Albert not counted as part of group?",
+    "group of 3?",
+    "\"rescuing the majority of the group\" meaning majority of the animals?",
+    "There are 3 animals.",
+    "Majority = at least 2.",
+    "We need to pull up bucket minimal times.",
+    "Constraints: Carl can't sit with a snail,",
+    "so cannot combine Carl with Sammy in same bucket.",
+    "Sammy wants a few moments alone so cannot be with others?",
+    "Means Sammy must go alone.",
+    "So need to rescue Sammy separately (1 pull),",
+    "then rescue Carl and Bobby together (2nd pull).",
+    "So 2 pulls.",
+    "Output 2."
+  ],
+  "correctness": true
+}

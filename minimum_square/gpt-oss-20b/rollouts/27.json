@@ -1,0 +1,29 @@
+{
+  "cot_content": "We need min of x^2 + y^2 given x+y=10. For real x,y. This is a classic: minimize sum of squares with fixed sum. Use that x^2+y^2 = (x+y)^2 - 2xy = 100 - 2xy. To minimize, maximize xy. For real numbers with fixed sum, product maximized when x=y=5. Then xy=25. So min value = 100 - 2*25 = 100 - 50 = 50. Or directly by symmetry: min is 2*(5)^2=50. Answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need min of x^2 + y^2 given x+y=10. For real x,y. This is a classic: minimize sum of squares with fixed sum. Use that x^2+y^2 = (x+y)^2 - 2xy = 100 - 2xy. To minimize, maximize xy. For real numbers with fixed sum, product maximized when x=y=5. Then xy=25. So min value = 100 - 2*25 = 100 - 50 = 50. Or directly by symmetry: min is 2*(5)^2=50. Answer: 50."
+  ],
+  "seed": 27,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need min of x^2 + y^2 given x+y=10.",
+    "For real x,y.",
+    "This is a classic:",
+    "minimize sum of squares with fixed sum.",
+    "Use that x^2+y^2 = (x+y)^2 - 2xy = 100 - 2xy.",
+    "To minimize, maximize xy.",
+    "For real numbers with fixed sum,",
+    "product maximized when x=y=5.",
+    "Then xy=25.",
+    "So min value = 100 - 2*25 = 100 - 50 = 50.",
+    "Or directly by symmetry:",
+    "min is 2*(5)^2=50.",
+    "Answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"1\", 8, \"4\"]"
+}

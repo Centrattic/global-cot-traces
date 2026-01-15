@@ -1,0 +1,33 @@
+{
+  "cot_content": "We need minimal pulls. Conditions: Carl cannot sit with snail in bucket. So cannot rescue Carl and Sammy together. Sammy wants a few moments in well all to herself: implies she must be alone? Means she cannot be with others. So she alone. So we need to rescue Carl and Bobby together? Actually Carl can't sit with snail, but can sit with beetle. So we can rescue Carl and Bobby together. Then rescue Sammy alone. That's two pulls. Could we do in one? If we first pull up Sammy alone: one. Then need another for Carl and Bobby. So two pulls. Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need minimal pulls. Conditions: Carl cannot sit with snail in bucket. So cannot rescue Carl and Sammy together. Sammy wants a few moments in well all to herself: implies she must be alone? Means she cannot be with others. So she alone. So we need to rescue Carl and Bobby together? Actually Carl can't sit with snail, but can sit with beetle. So we can rescue Carl and Bobby together. Then rescue Sammy alone. That's two pulls. Could we do in one? If we first pull up Sammy alone: one. Then need another for Carl and Bobby. So two pulls. Output 2."
+  ],
+  "seed": 30,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need minimal pulls.",
+    "Conditions: Carl cannot sit with snail in bucket.",
+    "So cannot rescue Carl and Sammy together.",
+    "Sammy wants a few moments in well all to herself:",
+    "implies she must be alone?",
+    "Means she cannot be with others.",
+    "So she alone.",
+    "So we need to rescue Carl and Bobby together?",
+    "Actually Carl can't sit with snail,",
+    "but can sit with beetle.",
+    "So we can rescue Carl and Bobby together.",
+    "Then rescue Sammy alone.",
+    "That's two pulls.",
+    "Could we do in one?",
+    "If we first pull up Sammy alone: one.",
+    "Then need another for Carl and Bobby.",
+    "So two pulls.",
+    "Output 2."
+  ],
+  "correctness": true
+}

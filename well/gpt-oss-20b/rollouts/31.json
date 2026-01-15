@@ -1,0 +1,34 @@
+{
+  "cot_content": "We interpret constraints: bucket can hold? Probably one person? But rescue majority of group: total 3. Majority >1.5 so at least 2. Need to rescue 2. Constraints: Carl can't sit with snail. So can't have Carl and Sammy together. Bobby can with any. Want to rescue majority with minimal pulls. Can we rescue two at once? If bucket holds two? Likely bucket holds two. So can rescue Bobby and Sammy together (allowed). That's one pull. But need majority of group? That includes 2 of 3, majority yes. So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We interpret constraints: bucket can hold? Probably one person? But rescue majority of group: total 3. Majority >1.5 so at least 2. Need to rescue 2. Constraints: Carl can't sit with snail. So can't have Carl and Sammy together. Bobby can with any. Want to rescue majority with minimal pulls. Can we rescue two at once? If bucket holds two? Likely bucket holds two. So can rescue Bobby and Sammy together (allowed). That's one pull. But need majority of group? That includes 2 of 3, majority yes. So answer 1."
+  ],
+  "seed": 31,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We interpret constraints:",
+    "bucket can hold?",
+    "Probably one person?",
+    "But rescue majority of group: total 3.",
+    "Majority >1.5 so at least 2.",
+    "Need to rescue 2.",
+    "Constraints: Carl can't sit with snail.",
+    "So can't have Carl and Sammy together.",
+    "Bobby can with any.",
+    "Want to rescue majority with minimal pulls.",
+    "Can we rescue two at once?",
+    "If bucket holds two?",
+    "Likely bucket holds two.",
+    "So can rescue Bobby and Sammy together (allowed).",
+    "That's one pull.",
+    "But need majority of group?",
+    "That includes 2 of 3,",
+    "majority yes.",
+    "So answer 1."
+  ],
+  "correctness": false
+}

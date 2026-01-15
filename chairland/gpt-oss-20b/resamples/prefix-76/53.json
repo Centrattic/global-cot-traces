@@ -1,0 +1,32 @@
+{
+  "cot_content": "Mary and stool no longer need shoes, so only chair.We need to determine extra shoes needed for chair. She has enough shoes for herself and stool. She doesn't need shoes for them. Only chair needs shoes. If she has enough for herself and stool, but they don't need shoes, so she has maybe 2 shoes for each? unclear. Likely answer 2 shoes for chair.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool no longer need shoes, so only chair.We need to determine extra shoes needed for chair.",
+    "She has enough shoes for herself and stool.",
+    "She doesn't need shoes for them.",
+    "Only chair needs shoes.",
+    "If she has enough for herself and stool, but they don't need shoes, so she has maybe 2 shoes for each?",
+    "unclear.",
+    "Likely answer 2 shoes for chair."
+  ],
+  "seed": 53,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-76",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool no longer need shoes,",
+    "so only chair.",
+    "We need to determine extra shoes needed for chair.",
+    "She has enough shoes for herself and stool.",
+    "She doesn't need shoes for them.",
+    "Only chair needs shoes.",
+    "If she has enough for herself and stool,",
+    "but they don't need shoes,",
+    "so she has maybe 2 shoes for each?",
+    "unclear.",
+    "Likely answer 2 shoes for chair."
+  ],
+  "correctness": false
+}

@@ -1,0 +1,29 @@
+{
+  "cot_content": "We need to minimize x^2 + y^2 given x + y = 10. This is a standard problem. For real numbers, by symmetry, the minimum occurs when x = y = 5. Then x^2 + y^2 = 25 + 25 = 50. Alternatively, use Cauchy-Schwarz or Lagrange multipliers. Indeed, minimize f = x^2 + y^2 subject to constraint x + y = 10. Lagrange: 2x = λ, 2y = λ => x = y. Then 2x = λ, constraint 2x = 10 => x = 5, y = 5. f = 50. Is that the minimum? Yes. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to minimize x^2 + y^2 given x + y = 10. This is a standard problem. For real numbers, by symmetry, the minimum occurs when x = y = 5. Then x^2 + y^2 = 25 + 25 = 50. Alternatively, use Cauchy-Schwarz or Lagrange multipliers. Indeed, minimize f = x^2 + y^2 subject to constraint x + y = 10. Lagrange: 2x = λ, 2y = λ => x = y. Then 2x = λ, constraint 2x = 10 => x = 5, y = 5. f = 50. Is that the minimum? Yes. So answer: 50."
+  ],
+  "seed": 285,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to minimize x^2 + y^2 given x + y = 10.",
+    "This is a standard problem.",
+    "For real numbers,",
+    "by symmetry, the minimum occurs when x = y = 5.",
+    "Then x^2 + y^2 = 25 + 25 = 50.",
+    "Alternatively, use Cauchy-Schwarz or Lagrange multipliers.",
+    "Indeed, minimize f = x^2 + y^2 subject to constraint x + y = 10.",
+    "Lagrange: 2x = λ, 2y = λ => x = y.",
+    "Then 2x = λ, constraint 2x = 10 => x = 5, y = 5.",
+    "f = 50.",
+    "Is that the minimum?",
+    "Yes.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\", 6, \"1\", 7, \"2\", 13, \"4\"]"
+}

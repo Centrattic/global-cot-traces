@@ -1,0 +1,34 @@
+{
+  "cot_content": "We have 4 creatures: Albert, Carl, Bobby, Sammy. Albert rescuing them. Constraint: Carl can't sit in a bucket with a snail. So Carl cannot be with Sammy. Sammy wants a few moments in the well all to herself: meaning she wants to be alone? So she must be rescued alone. So we need to rescue majority of group (at least 3 of 4). We have to pull bucket up multiple times. We cannot take Carl and Sammy together. We must take Sammy alone in one pull. Then we need to rescue at least 2 others together: we can take Carl and Bobby together. That's one more pull. So total pulls = 2. Can't do in 1 because all 4 can't be together due to constraint. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We have 4 creatures: Albert, Carl, Bobby, Sammy. Albert rescuing them. Constraint: Carl can't sit in a bucket with a snail. So Carl cannot be with Sammy. Sammy wants a few moments in the well all to herself: meaning she wants to be alone? So she must be rescued alone. So we need to rescue majority of group (at least 3 of 4). We have to pull bucket up multiple times. We cannot take Carl and Sammy together. We must take Sammy alone in one pull. Then we need to rescue at least 2 others together: we can take Carl and Bobby together. That's one more pull. So total pulls = 2. Can't do in 1 because all 4 can't be together due to constraint. So answer 2."
+  ],
+  "seed": 105,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We have 4 creatures:",
+    "Albert, Carl, Bobby, Sammy.",
+    "Albert rescuing them.",
+    "Constraint: Carl can't sit in a bucket with a snail.",
+    "So Carl cannot be with Sammy.",
+    "Sammy wants a few moments in the well all to herself:",
+    "meaning she wants to be alone?",
+    "So she must be rescued alone.",
+    "So we need to rescue majority of group",
+    "(at least 3 of 4).",
+    "We have to pull bucket up multiple times.",
+    "We cannot take Carl and Sammy together.",
+    "We must take Sammy alone in one pull.",
+    "Then we need to rescue at least 2 others together:",
+    "we can take Carl and Bobby together.",
+    "That's one more pull.",
+    "So total pulls = 2.",
+    "Can't do in 1 because all 4 can't be together due to constraint.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

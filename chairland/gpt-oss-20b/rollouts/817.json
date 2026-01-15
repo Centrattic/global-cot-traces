@@ -1,0 +1,40 @@
+{
+  "cot_content": "We need interpret: Mary has enough shoes to dress herself and her stool. So she has shoes for herself and stool. Now she doesn't need shoes for herself and stool. She wants to dress chair. How many extra shoes needed: 2 or 0. If she had enough shoes for herself and stool, that is two sets? Maybe each needs 2 shoes (left/right). So total 4 shoes. She can use 4 shoes for chair? Chair needs 2 shoes? Probably 2. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: Mary has enough shoes to dress herself and her stool.",
+    "So she has shoes for herself and stool.",
+    "Now she doesn't need shoes for herself and stool.",
+    "She wants to dress chair.",
+    "How many extra shoes needed: 2 or 0.",
+    "If she had enough shoes for herself and stool, that is two sets?",
+    "Maybe each needs 2 shoes (left/right).",
+    "So total 4 shoes.",
+    "She can use 4 shoes for chair?",
+    "Chair needs 2 shoes?",
+    "Probably 2.",
+    "So answer 2."
+  ],
+  "seed": 817,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "Mary has enough shoes to dress herself and her stool.",
+    "So she has shoes for herself and stool.",
+    "Now she doesn't need shoes for herself and stool.",
+    "She wants to dress chair.",
+    "How many extra shoes needed: 2 or 0.",
+    "If she had enough shoes for herself and stool,",
+    "that is two sets?",
+    "Maybe each needs 2 shoes (left/right).",
+    "So total 4 shoes.",
+    "She can use 4 shoes for chair?",
+    "Chair needs 2 shoes?",
+    "Probably 2.",
+    "So answer 2."
+  ],
+  "correctness": false
+}

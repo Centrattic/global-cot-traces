@@ -1,0 +1,29 @@
+{
+  "cot_content": "We need to determine convergence of sum_{n=1}^\\infty n^2/(n^3+1). Asymptotically n^2/(n^3+1) ~ 1/n for large n (since n^2/(n^3) = 1/n). So terms behave like 1/n, harmonic series diverges. So sum diverges. So answer 0.\n\nCheck any subtlety: The series is positive terms. For large n, 1/(n+1/n^2)?? Actually n^3+1 = n^3(1+1/n^3) ~ n^3. So ratio ~ 1/n. So diverges.\n\nThus output 0.",
+  "response_content": "0",
+  "sentences": [
+    "We need to determine convergence of sum_{n=1}^\\infty n^2/(n^3+1). Asymptotically n^2/(n^3+1) ~ 1/n for large n (since n^2/(n^3) = 1/n). So terms behave like 1/n, harmonic series diverges. So sum diverges. So answer 0.\n\nCheck any subtlety: The series is positive terms. For large n, 1/(n+1/n^2)?? Actually n^3+1 = n^3(1+1/n^3) ~ n^3. So ratio ~ 1/n. So diverges.\n\nThus output 0."
+  ],
+  "seed": 191,
+  "prompt_index": "series",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "0",
+  "chunked_cot_content": [
+    "We need to determine convergence of sum_{n=1}^\\infty n^2/(n^3+1).",
+    "Asymptotically n^2/(n^3+1) ~ 1/n for large n (since n^2/(n^3) = 1/n).",
+    "So terms behave like 1/n,",
+    "harmonic series diverges.",
+    "So sum diverges.",
+    "So answer 0.",
+    "Check any subtlety:",
+    "The series is positive terms.",
+    "For large n, 1/(n+1/n^2)??",
+    "Actually n^3+1 = n^3(1+1/n^3) ~ n^3.",
+    "So ratio ~ 1/n.",
+    "So diverges.",
+    "Thus output 0."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"D\", 4, \"B\", 11, \"D\"]"
+}

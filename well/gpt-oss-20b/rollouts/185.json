@@ -1,0 +1,35 @@
+{
+  "cot_content": "We need to interpret: Albert pulls bucket up to rescue majority of group. Group: Carl, Bobby, Sammy. Constraints: Carl can't sit in a bucket with a snail (Sammy). Sammy wants a few moments in the well all to herself. So we need to rescue majority (i.e., at least 2 of 3). We need minimal pulls. If we can take Bobby alone? That’s one pull, rescue Bobby. That's majority? 1 out of 3 is not majority. Majority means > half, so 2. So need at least 2 rescued. But constraints: can't take Carl with Sammy. But can take Carl and Bobby together? Yes. So pull up bucket with Carl and Bobby together counts as one pull, rescuing 2. So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We need to interpret: Albert pulls bucket up to rescue majority of group. Group: Carl, Bobby, Sammy. Constraints: Carl can't sit in a bucket with a snail (Sammy). Sammy wants a few moments in the well all to herself. So we need to rescue majority (i.e., at least 2 of 3). We need minimal pulls. If we can take Bobby alone? That’s one pull, rescue Bobby. That's majority? 1 out of 3 is not majority. Majority means > half, so 2. So need at least 2 rescued. But constraints: can't take Carl with Sammy. But can take Carl and Bobby together? Yes. So pull up bucket with Carl and Bobby together counts as one pull, rescuing 2. So answer 1."
+  ],
+  "seed": 185,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We need to interpret:",
+    "Albert pulls bucket up to rescue majority of group.",
+    "Group: Carl, Bobby, Sammy.",
+    "Constraints: Carl can't sit in a bucket with a snail (Sammy).",
+    "Sammy wants a few moments in the well all to herself.",
+    "So we need to rescue majority (i.e.,",
+    "at least 2 of 3).",
+    "We need minimal pulls.",
+    "If we can take Bobby alone?",
+    "That’s one pull,",
+    "rescue Bobby.",
+    "That's majority?",
+    "1 out of 3 is not majority.",
+    "Majority means > half, so 2.",
+    "So need at least 2 rescued.",
+    "But constraints: can't take Carl with Sammy.",
+    "But can take Carl and Bobby together?",
+    "Yes.",
+    "So pull up bucket with Carl and Bobby together counts as one pull, rescuing 2.",
+    "So answer 1."
+  ],
+  "correctness": false
+}

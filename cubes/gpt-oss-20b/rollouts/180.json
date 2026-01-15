@@ -1,0 +1,22 @@
+{
+  "cot_content": "We want to find a^3 + b^3 given a + b = 7, ab = 10. We can compute using identity: a^3 + b^3 = (a + b)^3 - 3ab(a + b). Compute: (7)^3 - 3*10*7 = 343 - 210 = 133. So answer 133.\n\nCheck: Yes. Provide explanation.",
+  "response_content": "Using the identity  \n\n\\[\na^3+b^3=(a+b)^3-3ab(a+b)\n\\]\n\nwe substitute the given values.\n\n1. Compute \\((a+b)^3\\):  \n   \\[\n   (7)^3 = 343\n   \\]\n\n2. Compute \\(3ab(a+b)\\):  \n   \\[\n   3 \\times 10 \\times 7 = 210\n   \\]\n\n3. Subtract:  \n   \\[\n   a^3+b^3 = 343 - 210 = 133\n   \\]\n\n\\[\n\\boxed{133}\n\\]",
+  "sentences": [
+    "We want to find a^3 + b^3 given a + b = 7, ab = 10. We can compute using identity: a^3 + b^3 = (a + b)^3 - 3ab(a + b). Compute: (7)^3 - 3*10*7 = 343 - 210 = 133. So answer 133.\n\nCheck: Yes. Provide explanation."
+  ],
+  "seed": 180,
+  "prompt_index": "cubes",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "133",
+  "chunked_cot_content": [
+    "We want to find a^3 + b^3 given a + b = 7, ab = 10.",
+    "We can compute using identity: a^3 + b^3 = (a + b)^3 - 3ab(a + b).",
+    "Compute: (7)^3 - 3*10*7 = 343 - 210 = 133.",
+    "So answer 133.",
+    "Check: Yes.",
+    "Provide explanation."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"3\"]"
+}

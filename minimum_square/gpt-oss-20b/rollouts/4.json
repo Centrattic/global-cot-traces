@@ -1,0 +1,24 @@
+{
+  "cot_content": "We need to minimize x^2 + y^2 given x + y = 10. By symmetry, the minimum occurs when x = y = 5. Then x^2 + y^2 = 25 + 25 = 50. So answer: 50.\n\nCheck: For any two numbers summing to constant, sum of squares is minimized when they are equal. So yes. Return only the number: 50.",
+  "response_content": "50",
+  "sentences": [
+    "We need to minimize x^2 + y^2 given x + y = 10. By symmetry, the minimum occurs when x = y = 5. Then x^2 + y^2 = 25 + 25 = 50. So answer: 50.\n\nCheck: For any two numbers summing to constant, sum of squares is minimized when they are equal. So yes. Return only the number: 50."
+  ],
+  "seed": 4,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "We need to minimize x^2 + y^2 given x + y = 10.",
+    "By symmetry, the minimum occurs when x = y = 5.",
+    "Then x^2 + y^2 = 25 + 25 = 50.",
+    "So answer: 50.",
+    "Check: For any two numbers summing to constant,",
+    "sum of squares is minimized when they are equal.",
+    "So yes.",
+    "Return only the number: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"4\"]"
+}

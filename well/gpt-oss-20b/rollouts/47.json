@@ -1,0 +1,37 @@
+{
+  "cot_content": "We have 3 creatures: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments alone. So we need majority of group rescued? Majority of 3 is 2. So need at least 2 rescued. We need minimal pulls. Can we rescue 2 in one pull? Bucket can hold? If bucket can hold multiple? But Carl can't with snail. So pair could be Carl+Bobby? That's fine. But Sammy wants alone moments, maybe she can be alone in bucket? But we need majority rescued, so at least 2. We can pull up bucket with Carl+Bobby together in one pull. That rescues majority. So answer 1.",
+  "response_content": "1",
+  "sentences": [
+    "We have 3 creatures: Carl (cricket), Bobby (beetle), Sammy (snail). Constraints: Carl can't sit in a bucket with a snail. Sammy wants a few moments alone. So we need majority of group rescued? Majority of 3 is 2. So need at least 2 rescued. We need minimal pulls. Can we rescue 2 in one pull? Bucket can hold? If bucket can hold multiple? But Carl can't with snail. So pair could be Carl+Bobby? That's fine. But Sammy wants alone moments, maybe she can be alone in bucket? But we need majority rescued, so at least 2. We can pull up bucket with Carl+Bobby together in one pull. That rescues majority. So answer 1."
+  ],
+  "seed": 47,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "1",
+  "chunked_cot_content": [
+    "We have 3 creatures:",
+    "Carl (cricket), Bobby (beetle),",
+    "Sammy (snail).",
+    "Constraints: Carl can't sit in a bucket with a snail.",
+    "Sammy wants a few moments alone.",
+    "So we need majority of group rescued?",
+    "Majority of 3 is 2.",
+    "So need at least 2 rescued.",
+    "We need minimal pulls.",
+    "Can we rescue 2 in one pull?",
+    "Bucket can hold?",
+    "If bucket can hold multiple?",
+    "But Carl can't with snail.",
+    "So pair could be Carl+Bobby?",
+    "That's fine.",
+    "But Sammy wants alone moments,",
+    "maybe she can be alone in bucket?",
+    "But we need majority rescued,",
+    "so at least 2.",
+    "We can pull up bucket with Carl+Bobby together in one pull.",
+    "That rescues majority.",
+    "So answer 1."
+  ],
+  "correctness": false
+}

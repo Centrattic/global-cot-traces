@@ -1,0 +1,27 @@
+{
+  "cot_content": "The problem: Given x + y = 10, find minimum of x^2 + y^2. It's a classic. For real numbers, with sum fixed, the sum of squares is minimized when x=y=5. Then x^2+y^2=5^2+5^2=50. So answer: 50. But maybe constraints? Not specified. So answer: 50.",
+  "response_content": "50",
+  "sentences": [
+    "The problem: Given x + y = 10, find minimum of x^2 + y^2. It's a classic. For real numbers, with sum fixed, the sum of squares is minimized when x=y=5. Then x^2+y^2=5^2+5^2=50. So answer: 50. But maybe constraints? Not specified. So answer: 50."
+  ],
+  "seed": 34,
+  "prompt_index": "minimum_square",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "50",
+  "chunked_cot_content": [
+    "The problem: Given x + y = 10,",
+    "find minimum of x^2 + y^2.",
+    "It's a classic.",
+    "For real numbers,",
+    "with sum fixed,",
+    "the sum of squares is minimized when x=y=5.",
+    "Then x^2+y^2=5^2+5^2=50.",
+    "So answer: 50.",
+    "But maybe constraints?",
+    "Not specified.",
+    "So answer: 50."
+  ],
+  "correctness": true,
+  "multi_algorithm": "[\"3\", 7, \"4\"]"
+}

@@ -1,0 +1,35 @@
+{
+  "cot_content": "We need interpret: 4 creatures: Carl, Bobby, Sammy. Conditions: Carl can't sit in a bucket with a snail (Sammy). Sammy wants a few moments alone. So can't rescue all together. We want majority of group: majority of 3 = 2. Minimum bucket pulls. We can rescue 2 at once (but can't with snail). So rescue Carl and Bobby together. That's one pull. Then later Sammy alone: second pull. So 2 pulls. Could we do 2 pulls? Yes. Could we do 1? No because can't get all 3 due constraints. So answer 2.",
+  "response_content": "2",
+  "sentences": [
+    "We need interpret: 4 creatures: Carl, Bobby, Sammy. Conditions: Carl can't sit in a bucket with a snail (Sammy). Sammy wants a few moments alone. So can't rescue all together. We want majority of group: majority of 3 = 2. Minimum bucket pulls. We can rescue 2 at once (but can't with snail). So rescue Carl and Bobby together. That's one pull. Then later Sammy alone: second pull. So 2 pulls. Could we do 2 pulls? Yes. Could we do 1? No because can't get all 3 due constraints. So answer 2."
+  ],
+  "seed": 94,
+  "prompt_index": "hard_well",
+  "model": "gpt-oss-20b",
+  "prefix_index": null,
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "We need interpret:",
+    "4 creatures: Carl, Bobby, Sammy.",
+    "Conditions: Carl can't sit in a bucket with a snail (Sammy).",
+    "Sammy wants a few moments alone.",
+    "So can't rescue all together.",
+    "We want majority of group:",
+    "majority of 3 = 2.",
+    "Minimum bucket pulls.",
+    "We can rescue 2 at once",
+    "(but can't with snail).",
+    "So rescue Carl and Bobby together.",
+    "That's one pull.",
+    "Then later Sammy alone:",
+    "second pull.",
+    "So 2 pulls.",
+    "Could we do 2 pulls?",
+    "Yes.",
+    "Could we do 1?",
+    "No because can't get all 3 due constraints.",
+    "So answer 2."
+  ],
+  "correctness": true
+}

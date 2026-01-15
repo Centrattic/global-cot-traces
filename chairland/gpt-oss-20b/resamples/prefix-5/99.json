@@ -1,0 +1,36 @@
+{
+  "cot_content": "Mary and stool already have shoes. She wants to dress chair,We need to decide if extra shoes needed: chair needs shoes. Mary and stool already have shoes. She has enough shoes to dress herself and stool. So she has enough to dress chair? She has enough shoes to dress self and stool; that implies she has at least 2 pairs? She needs chair shoes: another pair. So extra shoes = 2? Output 2.",
+  "response_content": "2",
+  "sentences": [
+    "Mary and stool already have shoes.",
+    "She wants to dress chair,We need to decide if extra shoes needed: chair needs shoes.",
+    "Mary and stool already have shoes.",
+    "She has enough shoes to dress herself and stool.",
+    "So she has enough to dress chair?",
+    "She has enough shoes to dress self and stool; that implies she has at least 2 pairs?",
+    "She needs chair shoes: another pair.",
+    "So extra shoes = 2?",
+    "Output 2."
+  ],
+  "seed": 99,
+  "prompt_index": "chairland_binary",
+  "model": "gpt-oss-20b",
+  "prefix_index": "prefix-5",
+  "processed_response_content": "2",
+  "chunked_cot_content": [
+    "Mary and stool already have shoes.",
+    "She wants to dress chair,",
+    "We need to decide if extra shoes needed:",
+    "chair needs shoes.",
+    "Mary and stool already have shoes.",
+    "She has enough shoes to dress herself and stool.",
+    "So she has enough to dress chair?",
+    "She has enough shoes to dress self and stool;",
+    "that implies she has at least 2 pairs?",
+    "She needs chair shoes:",
+    "another pair.",
+    "So extra shoes = 2?",
+    "Output 2."
+  ],
+  "correctness": false
+}

@@ -1,0 +1,18 @@
+{
+  "cot_content": "I need to find $a^3 + b^3$ given that $a + b = 7$ and $ab = 10$.\n\nThere's a formula for $a^3 + b^3$ in terms of $a + b$ and $",
+  "response_content": "",
+  "sentences": [
+    "I need to find $a^3 + b^3$ given that $a + b = 7$ and $ab = 10$.\n\nThere's a formula for $a^3 + b^3$ in terms of $a + b$ and $"
+  ],
+  "seed": 171,
+  "prompt_index": "cubes",
+  "model": "claude-sonnet-3.7",
+  "prefix_index": null,
+  "processed_response_content": "",
+  "chunked_cot_content": [
+    "I need to find $a^3 + b^3$ given that $a + b = 7$ and $ab = 10$.",
+    "There's a formula for $a^3 + b^3$ in terms of $a + b$ and $"
+  ],
+  "correctness": false,
+  "multi_algorithm": "None"
+}
